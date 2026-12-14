@@ -1,5 +1,5 @@
 ---
-title: "EFA, SARIMA, dan Exponential Smoothing: Penjualan Seblak Prasmanan Tandes View"
+title: "EFA, SARIMA, dan Exponential Smoothing: Penjualan Seblak Prasmanan"
 author: "Kelompok 5 / 1.	Dwi Setyaningsih (253016009) 2. Raihan Cahya Fandika (253016018) 3.	Naomi Gracia Natalia S (253016020) - Statistika Analis (INF-1318)"
 output: html_document
 ---
