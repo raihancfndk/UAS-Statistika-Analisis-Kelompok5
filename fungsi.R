@@ -1,8 +1,8 @@
 library(psych); library(forecast); library(tseries)
 
 # 1. IMPORT & PREPROCESSING -----------------------------------------------
-baca_data <- function(file_detail = "Detail_Transaksi_Seblak_Tandes_View.csv",
-                      file_menu   = "Daftar_Harga_Menu_Seblak_Tandes_View.csv") {
+baca_data <- function(file_detail = "Detail_Transaksi_Seblak.csv",
+                      file_menu   = "Daftar_Harga_Menu_Seblak.csv") {
   d <- read.csv(file_detail, fileEncoding = "UTF-8-BOM")
   m <- read.csv(file_menu, fileEncoding = "UTF-8-BOM")
   wajib <- c("Tanggal","Waktu","Qty_Item_Terbaca","Total_Transaksi_Rp","Detail_Item_Terbaca")
