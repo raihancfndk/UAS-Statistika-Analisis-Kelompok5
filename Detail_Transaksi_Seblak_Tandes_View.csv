@@ -1,0 +1,1678 @@
+ID_Faktur,Tanggal,Waktu,ID_Pelanggan,Detail_Item_Terbaca,Qty_Item_Terbaca,Total_Transaksi_Rp,Status_Pembayaran
+inv-2322,2026-10-24,12:32,1,Baso besar:1 Crabstik:1 Capcin:1 Bakso sandwich:1 Stik salmon:1,5,19500,Lunas
+inv-2323,2026-10-24,12:34,2,Cireng:2 Dimsum:2 Jamur enoki:1 Crabstik:3,8,19000,Lunas
+inv-2324,2026-10-24,12:55,3,Baso udang:1 Crabstik besar:1 Bakso koin:1 Crabstik:1 Telur:1 Dumpling ayam:2 Markuni:3 Kwetiaw:1,11,24500,Lunas
+inv-2325,2026-10-24,13:59,4,Krupuk:1 Mi kecil:1 Sosis:1 Chocolatos:1 Cikuwa:2 Cireng:1,7,16000,Lunas
+inv-2326,2026-10-24,14:01,5,Dumpling ayam:2 Mi kecil:1 Jamur enoki:2 Jamur kuping:1 Cireng isi:2 Krupuk:1,9,18000,Lunas
+inv-2327,2026-10-24,14:04,6,Jamur shimeji:1 Dumpling ayam:1 Sosis cocktail:1 Crabstik besar:2 Bakso jumbo:2,7,24500,Lunas
+inv-2328,2026-10-24,14:19,7,Baso udang:2 Krupuk:1 Chocolatos:1 Bakso sandwich:1 Telur:1 Stik salmon:1,7,18500,Lunas
+inv-2329,2026-10-24,14:21,8,Sawi:1 Sosis:1 Crabstik:1 Jamur salju:1 Ceker mercon:1 Bakso mercon:1 Cireng isi:1,7,17500,Lunas
+inv-2330,2026-10-24,14:23,9,Sawi:1 Stik salmon:1 Telur:1 Sosis cocktail:1 Bola lobster:3,7,18500,Lunas
+inv-2331,2026-10-24,14:26,10,Baso udang:1 Sosis cocktail:1 Sosis besar:2 Cuangki:2 Mi kecil:1,7,20500,Lunas
+inv-2332,2026-10-24,14:27,11,Baso udang:1 Dumpling ayam:1 Es jeruk:1 Sosis cocktail:1 Ceker:1 Crabstik besar:2,7,22500,Lunas
+inv-2333,2026-10-24,15:07,12,Baso udang:2 Krupuk:2 Markuni:2 Ceker:1,7,10000,Lunas
+inv-2334,2026-10-24,15:08,13,Krupuk:3 Kwetiaw:1 Stik salmon:2 Tempura:1,7,10000,Lunas
+inv-2335,2026-10-24,15:09,14,Baso udang:2 Krupuk:2 Sosis:1 Pilus:1,6,9000,Lunas
+inv-2336,2026-10-24,15:10,15,Baso udang:2 Krupuk:1 Mi kecil:2 Bakso tahu:1,6,8000,Lunas
+inv-2337,2026-10-24,15:15,16,Baso udang:2 Dumpling ayam:1 Jamur salju:1,4,8500,Lunas
+inv-2338,2026-10-24,15:16,17,Sawi:2 Baso udang:1 Stik salmon:1 Tempura:1,5,7000,Lunas
+inv-2339,2026-10-24,15:18,18,Baso udang:3 Sosis:1 Mi kecil:1,5,9000,Lunas
+inv-2340,2026-10-24,15:24,19,Baso udang:2 Dumpling ayam:1 Es jeruk:1 Cikuwa:2 Cireng isi:1 Mi besar:1,8,23000,Lunas
+inv-2341,2026-10-24,15:27,20,Cuangki:5 Sawi:1 Crabstik:1 Beng-beng:1 Sosis cocktail:1 Tempura:3,12,26500,Lunas
+inv-2342,2026-10-24,15:33,21,Sawi:1 Cumi mekar:1 Chocolatos:1 Bola lobster:3 Stik salmon:1 Krupuk:1,8,20500,Lunas
+inv-2343,2026-10-24,15:36,22,Sawi:1 Baso udang:2 Sosis:1 Markuni:1,5,8000,Lunas
+inv-2344,2026-10-24,15:42,23,Tempura:2 Cuangki:5,7,12000,Lunas
+inv-2345,2026-10-24,16:04,24,Baso udang:2 Dumpling ayam:1 Sosis cocktail:1 Dimsum:2 Ceker:1 Telur:2,9,24500,Lunas
+inv-2346,2026-10-24,16:05,25,Bolado:1 Dumpling ayam:2 Baso udang:2 Jamur enoki:2 Mi kecil:1,8,20000,Lunas
+inv-2347,2026-10-24,16:47,26,Mi besar:1 Jamur shimeji:1 Baso udang:1 Bolado:2 Cikuwa:2 Sawi:2,9,24000,Lunas
+inv-2348,2026-10-24,16:51,27,Jamur shimeji:1 Mi besar:1 Beng-beng:1 Bolado:3 Sosis:1 Krupuk:1,8,28000,Lunas
+inv-2349,2026-10-24,16:53,28,Mi kecil:1 Cuangki:6 Telur:1 Dimsum:1 Stik salmon:1 Bakso mercon:2 Sawi:1,13,28000,Lunas
+inv-2350,2026-10-24,16:54,29,Es teh:1 Es krim:1,2,9000,Lunas
+inv-2351,2026-10-24,16:56,30,Mi kecil:1 Cuangki:2 Cumi mekar:1 Bola lobster:1 Dimsum:1 Telur:2 Crabstik besar:3,11,28500,Lunas
+inv-2353,2026-10-24,16:59,31,Cuangki:2 Baso udang:1 Tahu bakso:1 Telur:2 Stik salmon:2,8,18500,Lunas
+inv-2354,2026-10-24,17:34,32,Sosis:1 Sawi:1 Cuangki:1 Tahu bakso:1 Bolado:1 Mi kecil:2 Pilus:3,10,17500,Lunas
+inv-2355,2026-10-24,18:36,33,Sawi:1 Mi kecil:2 Telur:1 Bakso mercon:1,5,9000,Lunas
+inv-2356,2026-10-24,18:39,34,Dumpling ayam:1 Baso udang:1 Es teh:1 Tahu bakso:1 Mi kecil:1 Tempura:1,6,13500,Lunas
+inv-2357,2026-10-24,18:41,35,Cireng:2 Kwetiaw:1 Baso udang:1 Fish roll:1 Mi besar:2 Pilus:1,8,13500,Lunas
+inv-2358,2026-10-24,18:48,36,Mi besar:1 Baso besar:1 Stik salmon:3 Ceker:1 Telur:2,8,21000,Lunas
+inv-2359,2026-10-24,18:49,37,Cumi mekar:1 Dumpling ayam:1 Es milo:1 Sawi:1,4,10500,Lunas
+inv-2360,2026-10-24,18:58,38,Bakso 2k:3 Dumpling ayam:3 Jamur salju:1 Cuangki:3 Sosis:2,12,26500,Lunas
+inv-2361,2026-10-24,19:00,39,Baso udang:1 Dumpling ayam:1 Es teh:1 Ceker mercon:2 Cikuwa:1 Ceker:1 Kwetiaw:1 Stik salmon:1 Bakso tahu:1,10,29000,Lunas
+inv-2362,2026-10-24,19:02,40,Baso udang:1 Cumi mekar:1 Bakso sandwich:1 Bakso jumbo:2 Cireng isi:3 Jamur enoki:1 Markuni:1,10,27000,Lunas
+inv-2363,2026-10-24,19:21,41,Tela-tela:1 Jasuke:1,2,10000,Lunas
+inv-2364,2026-10-24,19:53,42,Baso udang:1 Crabstik:2 Ceker:2 Cireng isi:1 Dimsum:2 Kwetiaw:2 Bola lobster:2 Jamur kuping:1 Mi kecil:1 Cireng:1,15,34000,Lunas
+inv-2365,2026-10-24,19:56,43,Baso udang:2 Cuangki:1 Jamur salju:1 Telur:1 Jamur kuping:3 Crabstik besar:2 Bola lobster:1 Cireng:1,12,26500,Lunas
+inv-2366,2026-10-24,19:57,44,Baso udang:1 Bolado:1 Jamur salju:1 Telur:1 Dimsum:3 Cikuwa:2 Cuangki:1,10,28500,Lunas
+inv-2367,2026-10-24,19:59,45,Baso udang:2 Cumi mekar:1 Es jeruk:1 Tahu bakso:1 Jamur enoki:1 Cuangki:3,9,23000,Lunas
+inv-2368,2026-10-24,20:02,46,Bakso 2k:2 Crabstik:1 Sosis cocktail:1 Cireng isi:3 Baso udang:1 Dumpling ayam:2 Dimsum:3 Kwetiaw:3 Markuni:1,17,40500,Lunas
+inv-2369,2026-10-24,20:04,47,Baso udang:3 Crabstik:1 Bakso mercon:3 Mi besar:2 Stik salmon:2 Bakso tahu:3 Krupuk:1 Cireng:1,16,31000,Lunas
+inv-2370,2026-10-24,20:09,48,Bakso 2k:1 Crabstik:1 Cumi mekar:1 Jamur kuping:3 Dumpling ayam:1 Stik salmon:2,9,20500,Lunas
+inv-2371,2026-10-24,20:10,49,Baso udang:1 Cuangki:1 Cikuwa:3 Bakso mercon:1 Pilus:3,9,19000,Lunas
+inv-2372,2026-10-24,20:26,50,Cuangki:3 Telur:1 Kwetiaw:1 Bakso koin:1 Crabstik besar:1 Krupuk:1,8,17500,Lunas
+inv-2376,2026-10-24,20:38,51,Telur:1 Cireng:1 Mi besar:1 Sosis cocktail:1 Sawi:1,5,10500,Lunas
+inv-2377,2026-10-24,21:18,52,Telur:1 Odeng:1 Crabstik:1 Cumi mekar:1 Bola lobster:1 Mi besar:3 Kwetiaw:1 Baso udang:1,10,22500,Lunas
+inv-2378,2026-10-24,22:09,53,Baso udang:2 Dimsum:1 Bolado:2,5,17000,Lunas
+inv-2379,2026-10-24,22:10,54,Dumpling ayam:5 Ekor udang:1 Bakso sandwich:1,7,22500,Lunas
+inv-2380,2026-10-25,11:13,55,Baso udang:1 Dumpling ayam:1 Bola lobster:1 Cuangki:1 Crabstik:1 Crabstik besar:1,6,16000,Lunas
+inv-2381,2026-10-25,11:16,55,Baso udang:2 Dumpling ayam:2 Mi besar:3,7,16000,Lunas
+inv-2382,2026-10-25,11:19,56,Jamur enoki:1 Baso udang:1 Chocolatos:1 Jamur salju:1 Bakso jumbo:2 Kwetiaw:1 Ceker:1 Krupuk:1,9,25500,Lunas
+inv-2383,2026-10-25,11:24,3,Baso udang:4 Bebek:1 Crabstik besar:1 Krupuk:2,8,17000,Lunas
+inv-2384,2026-10-25,12:03,57,Baso udang:2 Cumi mekar:1 Es susu:1 Mi besar:2 Cireng isi:2 Bakso tahu:2,10,20500,Lunas
+inv-2385,2026-10-25,12:08,58,Baso udang:2 Cumi mekar:1 Jamur salju:1 Crabstik besar:1 Kwetiaw:2,7,15000,Lunas
+inv-2386,2026-10-25,12:08,59,Cumi mekar:1 Dumpling ayam:1 Gooday:1 Jamur salju:1,4,12000,Lunas
+inv-2387,2026-10-25,12:09,60,Cumi mekar:1 Dumpling ayam:1 Bola lobster:2 Sawi:2,6,13500,Lunas
+inv-2389,2026-10-25,12:32,55,Baso udang:2 Cireng:1 Jamur kuping:1 Jamur enoki:3 Mi besar:1 Pilus:1,9,16000,Lunas
+inv-2395,2026-10-25,14:21,61,Baso besar:2 Jamur kuping:3 Markuni:1,6,17000,Lunas
+inv-2396,2026-10-25,14:56,62,Baso udang:3 Gooday:1 Bolado:2 Mi kecil:1,7,22000,Lunas
+inv-2397,2026-10-25,14:59,63,Jamur enoki:1 Cuangki:1 Crabstik:1 Kwetiaw:1 Ceker mercon:2 Markuni:1,7,20000,Lunas
+inv-2398,2026-10-25,15:38,64,Es teh:1 Baso udang:2 Crabstik:2 Stik salmon:1 Cuangki:3 Krupuk:1,10,23000,Lunas
+inv-2399,2026-10-25,15:50,65,Cumi mekar:1 Dumpling ayam:1 Es susu:1 Jamur enoki:3 Pilus:1,7,16500,Lunas
+inv-2400,2026-10-25,15:51,66,Dumpling ayam:2 Mi bihun:1 Gooday:1 Cikuwa:1,5,16000,Lunas
+inv-2401,2026-10-25,16:08,67,Sosis besar:2 Mi besar:1 Gooday:1 Jamur salju:1 Crabstik besar:2 Bakso tahu:2,9,26500,Lunas
+inv-2402,2026-10-25,16:11,68,Mi kecil:1 Sawi:1 Chocolatos:1 Bakso mercon:3 Bola lobster:1 Kwetiaw:2 Telur:1,10,26000,Lunas
+inv-2403,2026-10-25,16:33,69,Baso udang:3 Bakso sandwich:1 Es jeruk:1 Fish roll:1,6,18000,Lunas
+inv-2404,2026-10-25,16:34,70,Bola lobster:1 Crabstik:1 Cumi mekar:1 Stik salmon:2 Dimsum:1,6,15500,Lunas
+inv-2405,2026-10-25,16:57,71,Bola lobster:1 Cumi mekar:1 Ceker:2,4,9500,Lunas
+inv-2406,2026-10-25,17:01,72,Bolado:1 Dimsum:1 Cuangki:1 Bakso mercon:2 Crabstik:1 Dumpling ayam:1,7,22000,Lunas
+inv-2407,2026-10-25,17:02,73,Crabstik:1 Dumpling ayam:2 Dimsum:2 Bakso mercon:1 Tempura:1,7,19000,Lunas
+inv-2408,2026-10-25,17:03,73,Cuangki:1 Crabstik:1 Cireng isi:3 Jamur kuping:3 Tempura:2,10,19000,Lunas
+inv-2409,2026-10-25,17:31,74,Dumpling ayam:1 Cumi mekar:1 Capcin:1 Jamur salju:1 Stik salmon:3,7,19000,Lunas
+inv-2410,2026-10-25,17:32,75,Cumi mekar:1 Dumpling ayam:1 Beng-beng:1,3,11500,Lunas
+inv-2411,2026-10-25,17:34,76,Cuangki:4 Bakso sandwich:2 Tahu bakso:1 Sawi:1,8,18500,Lunas
+inv-2412,2026-10-25,17:35,77,Bola lobster:1 Dumpling ayam:1 Capcin:1 Kwetiaw:1 Baso udang:1 Bakso mercon:1 Cireng isi:1,7,21000,Lunas
+inv-2413,2026-10-25,17:41,78,Mi besar:1 Sawi:2 Pilus:1 Baso besar:3 Stik salmon:1 Cireng isi:1 Tempura:1 Krupuk:1,11,26000,Lunas
+inv-2414,2026-10-25,17:43,21,Baso udang:2 Bebek:1 Jamur salju:1 Cikuwa:1 Ceker:3 Sosis:1 Bakso mercon:1 Krupuk:1,11,24500,Lunas
+inv-2415,2026-10-25,17:59,79,Sawi:1 Jamur enoki:1 Baso udang:1 Fish roll:1 Bola lobster:1 Bolado:1 Cireng isi:3 Pilus:2 Tempura:1,12,24500,Lunas
+inv-2416,2026-10-25,18:00,80,Bolado:1 Baso udang:1 Cireng isi:3 Tempura:1 Cikuwa:1 Bakso tahu:1,8,18000,Lunas
+inv-2417,2026-10-25,18:01,81,Baso udang:1 Dumpling ayam:1 Capcin:1 Bakso sandwich:1 Krupuk:1,5,15500,Lunas
+inv-2418,2026-10-25,18:21,82,Baso udang:1 Dumpling ayam:1 Jamur salju:1 Cireng:1 Mi kecil:1,5,8500,Lunas
+inv-2419,2026-10-25,18:22,83,Baso udang:4 Bola lobster:1 Dimsum:1 Markuni:2,8,16000,Lunas
+inv-2420,2026-10-25,18:24,84,Cuangki:1 Dimsum:1 Ceker mercon:3 Cireng isi:2,7,24000,Lunas
+inv-2421,2026-10-25,18:48,85,Baso udang:2 Bolado:1 Bola lobster:1 Kwetiaw:2 Dimsum:3 Jamur enoki:2 Markuni:2 Stik salmon:1,14,33000,Lunas
+inv-2422,2026-10-25,18:49,86,Baso udang:1 Jamur enoki:1 Es teh:1 Bakso mercon:1 Dimsum:2 Ceker mercon:3 Mi kecil:1,10,33000,Lunas
+inv-2423,2026-10-25,19:10,87,Baso udang:4 Cuangki:3 Gooday:1 Dimsum:1 Crabstik:1 Jamur enoki:1 Crabstik besar:3 Telur:3,17,45000,Lunas
+inv-2424,2026-10-25,19:12,87,Sosis:4 Pilus:2 Sawi:2 Mi besar:2 Stik salmon:3 Bola lobster:2 Baso udang:2 Bakso jumbo:1 Jamur enoki:2 Cireng isi:2,22,45000,Lunas
+inv-2425,2026-10-25,19:13,87,Baso udang:2 Krupuk:1 Bola lobster:2 Baso besar:3 Tempura:1 Bakso mercon:1,10,30000,Lunas
+inv-2426,2026-10-25,19:19,88,Krupuk:1 Mi kecil:2 Sawi:1 Stik salmon:2 Cireng isi:2,8,12000,Lunas
+inv-2427,2026-10-25,19:20,89,Cumi mekar:1 Bakso sandwich:1,2,6000,Lunas
+inv-2428,2026-10-25,19:21,90,Cuangki:1 Crabstik:1 Bakso mercon:2,4,11000,Lunas
+inv-2429,2026-10-25,19:22,91,Dumpling ayam:1 Cumi mekar:1 Es nutrisari:1 Krupuk:2,5,11500,Lunas
+inv-2430,2026-10-25,19:33,92,Baso udang:1 Cuangki:1 Baso besar:2 Jamur enoki:1 Kwetiaw:1 Ceker:1 Krupuk:1,8,21000,Lunas
+inv-2431,2026-10-25,19:35,93,Baso udang:1 Dumpling ayam:1 Es nutrisari:1 Bakso sandwich:1 Mi kecil:3 Tempura:1,8,16500,Lunas
+inv-2432,2026-10-25,19:36,94,Baso udang:3 Krupuk:3 Mi kecil:1 Baso besar:3 Tempura:1,11,26000,Lunas
+inv-2433,2026-10-25,19:54,95,Cireng:2 Cumi mekar:1 Fish roll:1 Jamur enoki:1 Bola lobster:2,7,15000,Lunas
+inv-2434,2026-10-25,20:00,96,Baso udang:3 Bebek:1 Capcin:1 Ceker:2 Krupuk:1,8,21000,Lunas
+inv-2435,2026-10-25,20:01,96,Dimsum:1 Dumpling ayam:1 Bakso sandwich:1 Crabstik:1 Cireng isi:1,5,14500,Lunas
+inv-2436,2026-10-25,20:02,96,Cuangki:4 Jamur enoki:1 Cikuwa:2 Tempura:1,8,17000,Lunas
+inv-2437,2026-10-25,20:17,97,Bakso sandwich:1 Krupuk:1 Chocolatos:1 Sosis cocktail:1 Markuni:3 Sawi:1,8,17000,Lunas
+inv-2438,2026-10-25,20:18,98,Cireng isi:3 Cuangki:1 Telur:1 Cikuwa:1,6,14000,Lunas
+inv-2439,2026-10-25,20:19,99,Bakso sandwich:1 Bola lobster:1 Es milo:1 Tahu bakso:1 Dumpling ayam:2 Cuangki:2,8,23000,Lunas
+inv-2440,2026-10-25,20:20,100,Mi kecil:2 Markuni:2 Telur:1 Cireng isi:3,8,13000,Lunas
+inv-2441,2026-10-25,20:26,101,Bakso sandwich:1 Baso udang:1 Sosis besar:3 Cireng isi:1 Sosis:1,7,24500,Lunas
+inv-2442,2026-10-25,20:28,102,Baso udang:3 Gooday:1 Crabstik besar:2,6,17000,Lunas
+inv-2443,2026-10-25,20:30,103,Baso udang:1 Bola lobster:1 Cumi mekar:1 Telur:3 Tempura:1,7,17500,Lunas
+inv-2444,2026-10-25,20:41,104,Dimsum:3 Krupuk:1 Telur:1 Mi kecil:1,6,14000,Lunas
+inv-2445,2026-10-25,20:42,105,Baso udang:2 Cumi mekar:1 Jamur salju:1 Stik salmon:2 Jamur kuping:1 Bakso tahu:1 Jamur enoki:1,9,17000,Lunas
+inv-2446,2026-10-25,20:43,106,Baso udang:2 Cumi mekar:3 Fish roll:1,6,14000,Lunas
+inv-2447,2026-10-25,20:58,107,Baso udang:2 Dimsum:1 Bakso tahu:3,6,10000,Lunas
+inv-2448,2026-10-25,20:59,108,Baso udang:1 Cumi mekar:1 Es teh:1 Sosis cocktail:1 Crabstik:2 Crabstik besar:2 Kwetiaw:1 Jamur enoki:2,11,30000,Lunas
+inv-2449,2026-10-25,21:00,109,Baso udang:2 Bola lobster:1 Chocolatos:1 Telur:2 Bakso tahu:1,7,19000,Lunas
+inv-2450,2026-10-26,12:38,110,Dimsum:1 Cuangki:3 Jamur enoki:1 Stik salmon:2 Telur:2 Krupuk:1 Markuni:1,11,23000,Lunas
+inv-2451,2026-10-26,14:29,111,Baso udang:1 Crabstik:1 Bakso mercon:1 Jamur enoki:1 Bola lobster:1 Sawi:1,6,14000,Lunas
+inv-2452,2026-10-26,15:25,112,Baso udang:2 Cumi mekar:1 Sosis cocktail:1 Stik salmon:3 Pilus:1,8,17000,Lunas
+inv-2453,2026-10-26,15:45,113,Bakso sandwich:1 Bola lobster:1 Sosis cocktail:1 Kwetiaw:2 Cikuwa:1 Pilus:1,7,18000,Lunas
+inv-2454,2026-10-26,15:46,114,Bakso sandwich:1 Bolado:1 Beng-beng:1 Fish roll:1 Cireng:1,5,18000,Lunas
+inv-2455,2026-10-26,15:59,115,Cumi mekar:3 Cuangki:1 Jamur salju:1,5,11000,Lunas
+inv-2456,2026-10-26,16:00,116,Bakso sandwich:1 Baso udang:1 Sosis cocktail:1 Cuangki:2 Markuni:1,6,14000,Lunas
+inv-2457,2026-10-26,16:01,117,Cumi mekar:2 Jamur salju:3 Tahu bakso:1,6,12000,Lunas
+inv-2458,2026-10-26,16:22,118,Bola lobster:1 Jamur enoki:1 Capcin:1 Stik salmon:3 Kwetiaw:2 Dumpling ayam:1 Cireng:1,10,25000,Lunas
+inv-2459,2026-10-26,16:53,119,Baso udang:2 Cumi mekar:1 Sosis besar:2 Mi kecil:2 Mi besar:1,8,20500,Lunas
+inv-2460,2026-10-26,16:54,120,Baso udang:3 Dumpling ayam:1 Chocolatos:1 Fish roll:1 Stik salmon:1 Tempura:1,8,19500,Lunas
+inv-2461,2026-10-26,17:18,121,Bakso sandwich:1 Bolado:1 Bola lobster:1 Dumpling ayam:1 Cikuwa:2 Crabstik besar:3,9,29500,Lunas
+inv-2462,2026-10-26,17:19,122,Bakso sandwich:1 Bola lobster:1 Sosis cocktail:1 Bolado:1 Cuangki:1 Dimsum:2 Kwetiaw:2 Jamur enoki:1,10,29000,Lunas
+inv-2463,2026-10-26,17:19,123,Mi kecil:3 Krupuk:1 Sosis:1,5,6000,Lunas
+inv-2464,2026-10-26,17:37,124,Baso udang:1 Cumi mekar:1 Bakso mercon:3 Krupuk:1 Mi kecil:1,7,15500,Lunas
+inv-2465,2026-10-26,17:38,125,Baso udang:2 Cumi mekar:1 Bakso mercon:2 Dimsum:2 Sawi:1,8,19500,Lunas
+inv-2466,2026-10-26,18:26,126,Bakso sandwich:1 Dumpling ayam:2 Es jeruk:1 Cumi mekar:1,5,18000,Lunas
+inv-2467,2026-10-26,18:27,127,Bola lobster:1 Jamur enoki:1 Crabstik:2 Baso udang:1 Cireng:1 Markuni:1,7,15000,Lunas
+inv-2468,2026-10-26,18:41,128,Mi bihun:1 Cumi mekar:1 Capcin:1 Bakso sandwich:1 Crabstik besar:1 Dumpling ayam:1 Sawi:1,7,21000,Lunas
+inv-2469,2026-10-26,18:45,129,Baso udang:2 Cireng:3 Cumi mekar:1 Kwetiaw:2 Crabstik besar:1 Bola lobster:1,10,19500,Lunas
+inv-2470,2026-10-26,18:49,130,Baso udang:1 Bolado:1 Jamur salju:1 Ceker:2 Sosis:3,8,18500,Lunas
+inv-2471,2026-10-26,19:49,131,Cumi mekar:4 Cuangki:1 Fish roll:1 Cireng isi:3 Ceker:2 Stik salmon:3 Bakso tahu:1,15,31500,Lunas
+inv-2474,2026-10-26,20:15,132,Dumpling ayam:1 Krupuk:1 Sosis cocktail:1 Tempura:1,4,8500,Lunas
+inv-2475,2026-10-26,20:31,133,Krupuk:1 Markuni:1 Mi kecil:1 Sosis:1 Jamur kuping:3,7,11000,Lunas
+inv-2476,2026-10-26,20:32,133,Krupuk:1 Markuni:1 Mi kecil:1 Crabstik besar:3,6,12000,Lunas
+inv-2477,2026-10-26,20:34,134,Baso udang:2 Cumi mekar:1 Bakso koin:1 Cireng:3 Markuni:1,8,13000,Lunas
+inv-2478,2026-10-27,11:42,135,Markuni:1 Dimsum:1 Tahu:1 Telur:1,4,8000,Lunas
+inv-2479,2026-10-27,12:41,136,Jamur enoki:1 Sawi:1 Telur:1 Ceker mercon:3 Tempura:2,8,23000,Lunas
+inv-2480,2026-10-27,12:44,137,Jamur enoki:1 Jamur kuping:1 Chocolatos:1 Sosis cocktail:1 Baso udang:2 Ceker:2 Dumpling ayam:1,9,23500,Lunas
+inv-2481,2026-10-27,12:52,138,Sawi:2 Baso udang:2 Bola lobster:1 Stik salmon:3 Bakso tahu:1,9,16000,Lunas
+inv-2482,2026-10-27,15:31,139,Jamur enoki:1 Jamur kuping:1 Chocolatos:1 Ceker:2 Cuangki:1 Dumpling ayam:1 Sosis:1,8,20000,Lunas
+inv-2483,2026-10-27,15:34,140,Jamur enoki:1 Pilus:1 Es jeruk:1 Bakso jumbo:1 Telur:2 Cikuwa:2 Cuangki:1,9,28000,Lunas
+inv-2484,2026-10-27,15:48,141,Mi besar:1 Bakso tahu:1 Dimsum:3,5,12000,Lunas
+inv-2485,2026-10-27,15:53,142,Jamur salju:1 Jamur enoki:1 Gooday:1 Jamur kuping:2 Baso besar:1 Bolado:2 Cireng:1 Markuni:1,10,29500,Lunas
+inv-2486,2026-10-27,15:55,143,Telur:1 Jamur salju:2 Sawi:1 Chocolatos:1 Bakso koin:1 Bakso mercon:1 Mi besar:1,8,19500,Lunas
+inv-2487,2026-10-27,16:25,144,Mi kecil:1 Pilus:1 Jamur enoki:1 Dimsum:1 Crabstik besar:2 Sosis besar:1 Ceker:1 Mi besar:1 Jamur kuping:1 Krupuk:1,11,25000,Lunas
+inv-2488,2026-10-27,16:29,145,Jamur enoki:1 Bakso sandwich:1 Jamur salju:1 Cuangki:3 Ceker:3 Mi besar:2 Cireng isi:2 Krupuk:1,14,28000,Lunas
+inv-2489,2026-10-27,16:57,146,Sawi:1 Jamur kuping:1 Cikuwa:1 Jamur salju:1 Sosis besar:2 Jamur enoki:1,7,19500,Lunas
+inv-2490,2026-10-27,17:00,147,Sawi:1 Jamur salju:1 Cumi mekar:1 Gooday:1 Bakso jumbo:2,6,20000,Lunas
+inv-2491,2026-10-27,17:27,148,Jamur crispy:1,1,5000,Lunas
+inv-2492,2026-10-27,17:37,149,Jamur kuping:2 Kwetiaw:1 Sosis:1 Bakso mercon:2 Crabstik:3,9,23000,Lunas
+inv-2493,2026-10-27,17:40,150,Pilus:2 Sawi:1 Jamur kuping:1 Gooday:1 Sosis cocktail:1 Mi besar:3,9,19500,Lunas
+inv-2494,2026-10-27,17:50,151,Sawi:1 Jamur kuping:1 Pilus:1 Telur:2 Cireng isi:1 Markuni:1,7,13000,Lunas
+inv-2495,2026-10-27,17:55,152,Sawi:1 Jamur kuping:1 Crabstik:1 Dimsum:2 Cuangki:1 Pilus:1,7,15000,Lunas
+inv-2496,2026-10-27,18:20,153,Jamur enoki:1 Tahu bakso:1 Cumi mekar:1 Crabstik:1 Sosis besar:1 Crabstik besar:1 Baso udang:1,7,20000,Lunas
+inv-2497,2026-10-27,18:35,154,Sosis:1 Sawi:1 Mi kecil:1 Jamur salju:1 Ceker:1 Dimsum:3,8,16500,Lunas
+inv-2498,2026-10-27,18:41,155,Sawi:1 Sosis:1 Jamur salju:1 Bakso sandwich:1 Bakso mercon:2 Baso besar:2,8,24000,Lunas
+inv-2499,2026-10-27,18:42,156,Jamur enoki:1 Odeng:1 Mi besar:2 Kwetiaw:3 Jamur kuping:1 Krupuk:1,9,16000,Lunas
+inv-2500,2026-10-27,18:45,157,Sawi:2 Dumpling ayam:2 Telur:1 Jamur salju:1 Bakso mercon:1 Jamur enoki:2,9,19500,Lunas
+inv-2501,2026-10-27,18:48,158,Sawi:2 Telur:1 Kwetiaw:1 Bakso koin:1 Dumpling ayam:2 Krupuk:1 Markuni:1,9,17500,Lunas
+inv-2502,2026-10-27,18:51,159,Sawi:1 Jamur enoki:1 Sosis:1 Es milo:1 Dumpling ayam:2 Dimsum:1 Sosis besar:2 Krupuk:3 Tempura:1,13,32000,Lunas
+inv-2503,2026-10-27,19:17,160,Sawi:2 Jamur kuping:2 Mi besar:1 Ceker mercon:2 Bakso tahu:1,8,19000,Lunas
+inv-2504,2026-10-27,19:21,161,Cuangki:2 Jamur enoki:1 Fish roll:1 Dimsum:2 Stik salmon:1 Kwetiaw:2 Cireng isi:3,12,26500,Lunas
+inv-2505,2026-10-27,19:24,162,Pilus:2 Kwetiaw:1 Bolado:1 Cuangki:3 Crabstik:3 Jamur enoki:1,11,26000,Lunas
+inv-2506,2026-10-27,19:44,163,Cuangki:2 Kwetiaw:1 Jamur salju:1 Stik salmon:2 Bakso tahu:1,7,12500,Lunas
+inv-2507,2026-10-27,19:52,164,Jamur enoki:1 Jamur kuping:1 Chocolatos:1 Dumpling ayam:3 Kwetiaw:2 Crabstik besar:2 Ceker mercon:2,12,38000,Lunas
+inv-2508,2026-10-27,19:57,165,Jamur enoki:1 Pilus:2 Capcin:1 Baso udang:1 Crabstik besar:1 Jamur kuping:1 Cireng isi:1 Kwetiaw:1 Mi besar:2 Cuangki:1 Bakso tahu:1,13,28000,Lunas
+inv-2509,2026-10-27,20:20,166,Bakso 2k:1 Baso besar:1 Jamur kuping:2 Dimsum:1 Telur:3 Sosis besar:3,11,38000,Lunas
+inv-2510,2026-10-27,20:22,167,Jamur salju:1 Dumpling ayam:1 Jamur enoki:3 Crabstik:1 Dimsum:1 Cikuwa:2 Bola lobster:3 Tempura:1 Mi kecil:1,14,33500,Lunas
+inv-2511,2026-10-28,11:31,168,Baso udang:2 Dimsum:1 Dumpling ayam:1 Cireng isi:2,6,14000,Lunas
+inv-2512,2026-10-28,11:32,169,Baso udang:1 Bolado:1 Fish roll:1 Dimsum:2 Ceker:1 Markuni:1 Mi kecil:1,8,19500,Lunas
+inv-2513,2026-10-28,12:26,170,Baso udang:1 Cikuwa:1 Es teh:1 Telur:3 Crabstik:1 Dumpling ayam:1 Sosis:2 Cireng:1,11,29000,Lunas
+inv-2514,2026-10-28,12:27,170,Baso udang:2 Cikuwa:1 Ekor udang:1 Gooday:1 Baso besar:2 Jamur kuping:1 Sawi:1,9,29000,Lunas
+inv-2515,2026-10-28,12:33,171,Baso udang:1 Cikuwa besar:1 Jamur enoki:1 Dimsum:1 Krupuk:1 Bakso tahu:1,6,12000,Lunas
+inv-2516,2026-10-28,12:33,172,Baso udang:3 Crabstik besar:1 Jamur salju:1 Markuni:1 Bakso tahu:1,7,12500,Lunas
+inv-2517,2026-10-28,13:51,173,Bakso sandwich:1 Dumpling ayam:2 Sosis cocktail:1 Crabstik besar:1 Telur:1 Sawi:1 Bakso tahu:3 Mi kecil:1,11,24000,Lunas
+inv-2518,2026-10-28,14:13,174,Bakso sandwich:1 Cuangki:3 Jamur salju:1 Cikuwa:1 Cireng isi:1 Mi kecil:1,8,17000,Lunas
+inv-2519,2026-10-28,14:15,175,Baso udang:2 Mi kecil:1 Stik salmon:1 Cireng:1,5,8000,Lunas
+inv-2520,2026-10-28,15:05,176,Baso udang:1 Cikuwa:1 Ceker:2 Cireng isi:1 Bakso mercon:1 Mi besar:1 Jamur kuping:1 Sawi:1,9,19000,Lunas
+inv-2521,2026-10-28,15:06,177,Baso udang:1 Crabstik:1 Cireng isi:3 Crabstik besar:2 Ceker:1 Bola lobster:1,9,22000,Lunas
+inv-2522,2026-10-28,16:15,178,Cireng:3 Cireng isi:1 Mi besar:2 Kwetiaw:1,7,11000,Lunas
+inv-2523,2026-10-28,16:17,179,Krupuk:3 Cireng:1 Cireng isi:1 Telur:3 Baso udang:1 Ceker:1,10,19000,Lunas
+inv-2524,2026-10-28,16:19,180,Bolado:1 Crabstik besar:1 Es teh:1 Jamur kuping:1 Cikuwa:3 Markuni:1 Mi kecil:1,9,25000,Lunas
+inv-2525,2026-10-28,16:20,181,Bolado:1 Markuni:1 Mi kecil:1 Dumpling ayam:2 Tempura:1 Krupuk:1,7,15000,Lunas
+inv-2526,2026-10-28,16:51,182,Baso udang:2 Krupuk:1 Pilus:1,4,6000,Lunas
+inv-2527,2026-10-28,16:53,183,Baso udang:2 Krupuk:1 Bakso tahu:1 Mi besar:1,5,8000,Lunas
+inv-2528,2026-10-28,16:55,184,Baso udang:1 Cireng:1 Fish roll:1 Beng-beng:1 Kwetiaw:1 Markuni:2,7,15500,Lunas
+inv-2529,2026-10-28,17:11,185,Dumpling ayam:3 Cuangki:2 Sosis besar:3 Mi kecil:2,10,30000,Lunas
+inv-2530,2026-10-28,17:11,186,Baso udang:1 Crabstik:1 Dimsum:1 Sosis besar:1 Crabstik besar:1 Kwetiaw:1 Mi kecil:1,7,19000,Lunas
+inv-2531,2026-10-28,17:40,107,Baso udang:3 Jamur enoki:1 Mi besar:1 Dimsum:1,6,13000,Lunas
+inv-2532,2026-10-28,17:42,187,Baso udang:2 Crabstik besar:1 Bolado:3,6,22000,Lunas
+inv-2533,2026-10-28,17:52,188,Jamur salju:2 Jamur kuping:1 Es nutrisari:1 Ceker mercon:2 Mi kecil:2,8,21000,Lunas
+inv-2534,2026-10-28,17:54,189,Baso udang:2 Crabstik besar:1 Es jeruk:1 Jamur salju:1 Mi besar:2 Bakso tahu:1,8,19500,Lunas
+inv-2535,2026-10-28,18:28,190,Baso udang:2 Jamur enoki:1 Baso besar:1 Bola lobster:2 Kwetiaw:3 Krupuk:1,10,24000,Lunas
+inv-2536,2026-10-28,18:29,191,Ceker:3 Cumi mekar:1 Cireng:1,5,9500,Lunas
+inv-2537,2026-10-28,18:31,192,Bakso sandwich:1 Baso udang:1 Stik salmon:1 Baso besar:1 Mi besar:2 Cuangki:2,8,20500,Lunas
+inv-2538,2026-10-28,18:34,193,Beng-beng:1 Telur:1 Sawi:1 Mi kecil:1,4,11000,Lunas
+inv-2539,2026-10-28,18:35,194,Baso udang:2 Bakso sandwich:1 Jamur salju:1 Jamur enoki:3 Crabstik:1,8,18000,Lunas
+inv-2540,2026-10-28,18:36,195,Baso udang:2 Krupuk:1 Mi kecil:1 Ceker:1,5,8000,Lunas
+inv-2541,2026-10-28,18:37,196,Baso udang:1 Crabstik besar:1 Dumpling ayam:2 Telur:3 Stik salmon:1,8,22000,Lunas
+inv-2542,2026-10-28,18:43,197,Baso udang:3 Cumi mekar:1 Jamur kuping:1 Cikuwa:1,6,13500,Lunas
+inv-2543,2026-10-28,18:43,197,Baso udang:3 Cumi mekar:1 Telur:1 Mi besar:1,6,13500,Lunas
+inv-2544,2026-10-28,18:44,198,Baso udang:2 Crabstik besar:1 Ceker mercon:1 Bola lobster:2 Ceker:1,7,20000,Lunas
+inv-2545,2026-10-28,18:57,199,Pilus:1 Sawi:1 Sosis:1 Jamur enoki:2 Kwetiaw:2 Mi besar:1 Bakso mercon:1,9,17000,Lunas
+inv-2546,2026-10-28,18:59,200,Ekor udang:1 Baso udang:2 Jamur salju:1 Crabstik:2 Bakso tahu:3,9,18500,Lunas
+inv-2547,2026-10-28,19:31,201,Cuangki:1 Krupuk:2 Bakso mercon:2 Mi besar:1,6,12000,Lunas
+inv-2548,2026-10-28,19:32,202,Baso udang:2 Krupuk:2 Crabstik besar:1 Ceker:1 Tempura:2 Markuni:1,9,14000,Lunas
+inv-2549,2026-10-28,19:57,203,Baso udang:2 Dumpling ayam:1 Gooday:1 Bakso koin:1 Mi besar:1 Stik salmon:1,7,18500,Lunas
+inv-2550,2026-10-28,20:00,204,Baso udang:1 Crabstik besar:1 Bakso sandwich:1 Stik salmon:1 Bakso tahu:1,5,11500,Lunas
+inv-2551,2026-10-28,20:10,205,Cumi mekar:3 Cuangki:3 Jamur salju:1 Ceker:2 Jamur kuping:1 Mi kecil:1,11,22000,Lunas
+inv-2552,2026-10-28,20:17,206,Dimsum:1 Dumpling ayam:1 Fish roll:1 Crabstik:2 Crabstik besar:1 Cikuwa:3,9,26500,Lunas
+inv-2553,2026-10-28,20:24,58,Baso udang:2 Cumi mekar:1 Bakso koin:1 Krupuk:2 Markuni:2,8,13000,Lunas
+inv-2554,2026-10-28,20:25,207,Ceker:3 Cuangki:1 Capcin:1 Dumpling ayam:1 Tempura:1,7,18000,Lunas
+inv-2555,2026-10-28,20:35,208,Cumi mekar:1 Cikuwa:1 Jamur salju:1 Dimsum:3 Crabstik besar:2,8,22000,Lunas
+inv-2556,2026-10-28,22:34,209,Tempura:5 Gooday:1,6,10000,Lunas
+inv-2557,2026-10-28,22:35,210,Es teh:3,3,12000,Lunas
+inv-2558,2026-10-29,18:02,211,Dumpling ayam:1 Krupuk:1 Mi kecil:1 Sosis cocktail:1 Baso udang:1 Stik salmon:1,6,12500,Lunas
+inv-2559,2026-10-29,18:03,211,Kwetiaw:1 Krupuk:2 Odeng:1 Bakso koin:1 Jamur enoki:1 Sawi:1 Stik salmon:1,8,12500,Lunas
+inv-2560,2026-10-29,18:22,212,Krupuk:1 Mi kecil:1 Sosis:1 Es susu:1 Stik salmon:1,5,10000,Lunas
+inv-2561,2026-10-29,18:24,213,Cikuwa besar:1 Dumpling ayam:2,3,9000,Lunas
+inv-2562,2026-10-29,18:34,214,Cikuwa besar:2 Dumpling ayam:2 Es susu:1 Jamur kuping:1 Bola lobster:1 Pilus:1,8,22000,Lunas
+inv-2563,2026-10-29,19:26,215,Baso udang:3 Cikuwa:1 Chocolatos:1 Kwetiaw:2 Sawi:1 Cireng:1,9,20000,Lunas
+inv-2564,2026-10-29,19:27,216,Cikuwa:1 Dumpling ayam:1 Chocolatos:1 Bakso koin:1 Sawi:1,5,14500,Lunas
+inv-2565,2026-10-29,19:36,217,Cikuwa besar:1 Dumpling ayam:1 Es milo:1 Jamur salju:1 Stik salmon:2 Sawi:2,8,17500,Lunas
+inv-2566,2026-10-29,20:06,218,Cikuwa besar:1 Dumpling ayam:1 Jamur salju:1 Telur:1 Bola lobster:1 Bakso jumbo:2 Cireng:1,8,24500,Lunas
+inv-2567,2026-10-29,20:07,219,Markuni:1 Mi bihun:1 Sawi:1 Kwetiaw:1 Bola lobster:1 Cikuwa:1,6,12000,Lunas
+inv-2568,2026-10-29,20:26,220,Dumpling ayam:1 Markuni:1 Mi kecil:1 Bakso koin:1 Baso udang:2 Bakso tahu:1,7,12500,Lunas
+inv-2569,2026-10-30,12:16,221,Cumi mekar:1 Jamur salju:1 Capcin:1 Sawi:1 Mi kecil:1,5,12000,Lunas
+inv-2570,2026-10-30,12:17,222,Crabstik besar:1 Krupuk:2 Sawi:1 Jamur kuping:2 Stik salmon:2,8,14000,Lunas
+inv-2571,2026-10-30,12:42,223,Cumi mekar:2 Cuangki:3 Es susu:1 Crabstik:1 Kwetiaw:1 Cireng isi:1,9,22000,Lunas
+inv-2572,2026-10-30,12:46,224,Baso udang:2 Bakso sandwich:1 Cuangki:2 Crabstik:1 Jamur kuping:3 Bakso jumbo:1 Bakso mercon:2,12,31500,Lunas
+inv-2573,2026-10-30,12:47,225,Baso udang:1 Cikuwa:2 Tahu bakso:1 Crabstik:1 Stik salmon:3 Ceker:1 Dumpling ayam:1 Bola lobster:1,11,27500,Lunas
+inv-2574,2026-10-30,12:50,226,Baso udang:1 Cikuwa:1 Chocolatos:1 Bakso mercon:2 Dimsum:3,8,25000,Lunas
+inv-2575,2026-10-30,12:51,227,Baso udang:1 Cuangki:2 Baso besar:3 Cireng:2 Mi kecil:1,9,24000,Lunas
+inv-2576,2026-10-30,13:21,228,Baso udang:2 Dumpling ayam:1 Jamur salju:1 Crabstik besar:1 Ceker:2 Pilus:1,8,16500,Lunas
+inv-2577,2026-10-30,13:22,229,Crabstik:1 Cumi mekar:1 Fish roll:1 Ceker:2 Dimsum:3 Dumpling ayam:1 Jamur enoki:1,10,26000,Lunas
+inv-2578,2026-10-30,13:23,230,Baso udang:2 Dumpling ayam:1 Bakso sandwich:1 Sawi:3,7,13500,Lunas
+inv-2579,2026-10-30,13:24,231,Baso udang:2 Cuangki:1 Crabstik:1 Sosis:1 Mi besar:1 Tempura:1,7,14000,Lunas
+inv-2580,2026-10-30,13:44,232,Baso udang:2 Crabstik:1 Kwetiaw:1 Markuni:3 Cireng isi:1,8,14000,Lunas
+inv-2581,2026-10-30,13:45,211,Baso udang:2 Dumpling ayam:2 Ceker:1 Bola lobster:2 Mi kecil:3,10,21000,Lunas
+inv-2582,2026-10-30,13:45,233,Baso udang:1 Dumpling ayam:1 Stik salmon:3 Dimsum:1,6,14000,Lunas
+inv-2583,2026-10-30,13:57,234,Baso udang:2 Cumi mekar:1 Bakso koin:1 Sosis:2 Jamur kuping:1 Cuangki:2 Crabstik:1 Dimsum:1,11,25000,Lunas
+inv-2584,2026-10-30,14:01,235,Baso udang:1 Crabstik:1 Jamur salju:1 Jamur kuping:2 Crabstik besar:2,7,16500,Lunas
+inv-2585,2026-10-30,14:38,236,Baso udang:1 Dumpling ayam:1 Jamur salju:1 Krupuk:3 Cireng:1,7,10500,Lunas
+inv-2586,2026-10-30,14:57,237,Jamur enoki:1 Krupuk:1 Mi kecil:1 Cuangki:1 Sawi:3 Markuni:1,8,10000,Lunas
+inv-2587,2026-10-30,14:58,238,Baso udang:2 Krupuk:2 Mi kecil:1 Es susu:1 Pilus:1,7,12000,Lunas
+inv-2588,2026-10-30,15:19,239,Sosis besar:2 Baso besar:1 Mi besar:3,6,21000,Lunas
+inv-2589,2026-10-30,15:21,240,Bolado:1 Cikuwa besar:1 Gooday:1 Jamur salju:1 Crabstik besar:2 Baso besar:1 Stik salmon:1 Jamur kuping:2 Cireng isi:1 Bakso tahu:2,13,35500,Lunas
+inv-2590,2026-10-30,15:26,241,Cuangki:4 Dumpling ayam:3 Fish roll:1 Kwetiaw:3 Krupuk:2,13,27500,Lunas
+inv-2591,2026-10-30,15:52,242,Baso udang:3 Cikuwa besar:1 Es teh:1 Crabstik:3 Jamur kuping:1 Dimsum:1 Stik salmon:2 Krupuk:1,13,32000,Lunas
+inv-2592,2026-10-30,17:23,243,Baso udang:3 Cuangki:1 Cireng isi:1 Bakso tahu:1,6,11000,Lunas
+inv-2593,2026-10-30,17:25,243,Bakso sandwich:1 Baso udang:1 Sosis cocktail:1 Bakso mercon:2,5,15000,Lunas
+inv-2594,2026-10-30,18:16,178,Baso udang:2 Dumpling ayam:1 Sosis cocktail:1 Jamur kuping:2 Baso besar:2 Ceker:2 Bakso mercon:1 Cireng:1,12,32500,Lunas
+inv-2595,2026-10-30,19:52,244,Bakso sandwich:1 Baso udang:1 Sosis cocktail:1 Jamur enoki:1 Bolado:1 Sosis:2 Bakso tahu:1,8,21000,Lunas
+inv-2596,2026-10-30,19:56,245,Bolado:1 Ceker:1 Dumpling ayam:1 Bakso sandwich:1 Ceker mercon:3 Jamur enoki:1 Cuangki:1,9,32500,Lunas
+inv-2597,2026-10-30,19:58,246,Ceker:2 Cikuwa besar:1 Fish roll:1 Dumpling ayam:3 Crabstik:2 Jamur kuping:1 Crabstik besar:2,12,32500,Lunas
+inv-2598,2026-10-30,19:59,247,Baso udang:2 Dumpling ayam:1 Ceker:3 Jamur enoki:2 Bakso mercon:1 Kwetiaw:1 Sawi:1,11,23000,Lunas
+inv-2599,2026-10-30,20:01,248,Baso udang:1 Cuangki:1 Jamur salju:1 Sosis:2 Markuni:2 Cireng isi:1,8,13500,Lunas
+inv-2600,2026-10-30,20:03,249,Ceker:3 Mi kecil:1 Telur:1,5,10000,Lunas
+inv-2601,2026-10-30,20:17,250,Cuangki:1 Jamur kuping:1 Mi kecil:1 Gooday:1 Crabstik besar:1,5,13000,Lunas
+inv-2602,2026-10-30,20:19,251,Cuangki:2 Cumi mekar:2 Bakso tahu:3 Krupuk:1,8,13000,Lunas
+inv-2603,2026-10-30,20:19,252,Jamur enoki:1 Jamur salju:2 Tahu bakso:1 Bolado:1 Sosis besar:1 Sosis:1 Mi besar:2 Bakso tahu:2 Mi kecil:1,12,26500,Lunas
+inv-2604,2026-10-30,20:33,253,Dumpling ayam:1 Markuni:1 Es jeruk:1 Bakso tahu:2,5,12000,Lunas
+inv-2605,2026-10-30,20:34,254,Baso udang:1 Crabstik:1 Jamur salju:1 Crabstik besar:1 Sosis besar:2 Mi besar:2 Jamur kuping:1,9,25500,Lunas
+inv-2606,2026-10-30,20:35,255,Baso udang:1 Dumpling ayam:1 Crabstik besar:2 Dimsum:1 Bola lobster:1,6,17000,Lunas
+inv-2607,2026-10-30,20:36,256,Baso udang:1 Cireng:1 Bakso koin:1 Jamur enoki:2 Cireng isi:1 Tempura:1,7,12500,Lunas
+inv-2608,2026-10-30,20:36,257,Jasuke:1 Es teh:1 Bakso mercon:1 Jamur enoki:1,4,14000,Lunas
+inv-2609,2026-10-30,20:57,258,Baso udang:2 Dumpling ayam:1 Mi kecil:1 Bakso tahu:1,5,9000,Lunas
+inv-2610,2026-10-30,21:20,259,Baso udang:2 Dumpling ayam:1 Fish roll:1 Jamur kuping:1 Krupuk:1,6,12500,Lunas
+inv-2611,2026-10-31,11:37,260,Cuangki:2 Dumpling ayam:2 Krupuk:1,5,11000,Lunas
+inv-2612,2026-10-31,11:42,261,Baso udang:2 Krupuk:1 Mi kecil:1 Dimsum:1 Jamur kuping:1 Sosis:1,7,13000,Lunas
+inv-2613,2026-10-31,11:44,262,Baso udang:2 Cumi mekar:2 Jamur salju:1 Stik salmon:1 Bakso jumbo:2,8,22500,Lunas
+inv-2614,2026-10-31,12:03,263,Baso udang:2 Cumi mekar:1 Crabstik besar:2 Crabstik:3 Tempura:1,9,22500,Lunas
+inv-2615,2026-10-31,12:04,264,Crabstik besar:1 Cumi mekar:1 Beng-beng:1 Bolado:1 Bakso mercon:2,6,22500,Lunas
+inv-2616,2026-10-31,12:05,265,Baso udang:2 Cikuwa:1 Sosis:2 Bakso mercon:1 Ceker:3 Telur:1 Markuni:3 Pilus:1 Cireng:1,15,28000,Lunas
+inv-2617,2026-10-31,12:13,266,Baso udang:1 Dumpling ayam:1 Crabstik besar:1 Cuangki:1 Jamur enoki:3 Krupuk:2 Markuni:1,10,19000,Lunas
+inv-2618,2026-10-31,12:14,267,Baso udang:2 Cikuwa:1 Chocolatos:1 Fish roll:1 Tempura:2,7,16500,Lunas
+inv-2619,2026-10-31,13:00,267,Baso udang:2 Bola lobster:1 Bakso koin:1 Jamur kuping:2 Crabstik besar:1,7,16500,Lunas
+inv-2620,2026-10-31,13:03,268,Bakso sandwich:1 Cikuwa:1 Ceker:3 Jamur enoki:3 Krupuk:3,11,21500,Lunas
+inv-2621,2026-10-31,13:06,269,Baso udang:2 Cikuwa:1 Crabstik:3 Telur:3 Dumpling ayam:1 Jamur kuping:2 Cireng isi:1,13,34000,Lunas
+inv-2622,2026-10-31,13:08,270,Baso udang:1 Cumi mekar:1 Stik salmon:2 Crabstik besar:1 Cireng isi:1 Sawi:1 Tempura:1,8,15500,Lunas
+inv-2623,2026-10-31,13:12,271,Cuangki:1 Jamur enoki:1 Capcin:1 Bakso mercon:2 Ceker:3 Crabstik besar:1 Tempura:2 Mi kecil:1,12,28000,Lunas
+inv-2624,2026-10-31,14:58,272,Mi besar:1 Jamur enoki:1 Bakso sandwich:1 Bakso mercon:1 Cikuwa:1 Jamur kuping:1 Pilus:1,7,16500,Lunas
+inv-2625,2026-10-31,14:59,273,Baso udang:1 Cireng:1 Cumi mekar:1 Sosis besar:2 Tempura:1,6,16500,Lunas
+inv-2626,2026-10-31,15:25,274,Sawi:2 Pilus:2 Jamur kuping:1 Bola lobster:2 Telur:1 Cikuwa:2 Crabstik besar:1 Krupuk:3,14,27000,Lunas
+inv-2627,2026-10-31,16:41,275,Sosis:1 Telur:1 Baso udang:1 Es milo:1 Jamur salju:1 Bakso tahu:2,7,14500,Lunas
+inv-2628,2026-10-31,16:46,276,Cuangki:5 Crabstik besar:1 Sosis:3 Bolado:1 Ceker:2 Tempura:1,13,29000,Lunas
+inv-2629,2026-10-31,16:49,277,Cuangki:8 Dumpling ayam:2 Crabstik:2 Telur:1 Jamur kuping:2 Bakso tahu:1,16,36000,Lunas
+inv-2630,2026-10-31,16:52,278,Jamur enoki:1 Jamur shimeji:1 Gooday:1 Jamur salju:1 Ceker mercon:2 Cireng isi:2 Bakso jumbo:1 Bakso mercon:1 Cireng:3 Mi besar:1,14,37500,Lunas
+inv-2631,2026-10-31,16:54,279,Mi besar:1 Sosis:1 Fish roll:1 Jamur salju:1 Bakso jumbo:2,6,18000,Lunas
+inv-2632,2026-10-31,16:54,280,Sosis besar:1 Tempura:3 Bakso koin:1,5,10500,Lunas
+inv-2633,2026-10-31,17:33,281,Jamur shimeji:1 Kwetiaw:1 Gooday:1 Bolado:2 Baso besar:2 Cireng isi:2,9,33000,Lunas
+inv-2634,2026-10-31,17:34,282,Jamur kuping:2 Jamur salju:1 Crabstik:2 Dimsum:2 Tempura:3 Mi kecil:1,11,21500,Lunas
+inv-2635,2026-10-31,17:49,283,Ceker:3 Cireng:1 Cumi mekar:1 Tempura:2,7,11500,Lunas
+inv-2636,2026-10-31,18:20,284,Jamur enoki:1 Sawi:1 Es teh:1 Bakso sandwich:1 Bakso mercon:1 Jamur kuping:1 Ceker:1 Cuangki:2,9,21500,Lunas
+inv-2637,2026-10-31,18:23,285,Kwetiaw:1 Pilus:1 Mi bihun:1 Chocolatos:1 Crabstik:2 Sosis:3 Cikuwa:2 Stik salmon:1 Sawi:1,13,31000,Lunas
+inv-2638,2026-10-31,18:25,286,Kwetiaw:1 Mi kecil:1 Es susu:1 Bakso sandwich:1 Tempura:1,5,11500,Lunas
+inv-2639,2026-10-31,18:28,287,Telur:1 Fish roll:2 Baso udang:1 Jamur salju:1,5,11500,Lunas
+inv-2640,2026-10-31,18:30,288,Sawi:1 Cumi mekar:1 Fish roll:1 Baso besar:2 Bakso mercon:2,7,22000,Lunas
+inv-2641,2026-10-31,18:32,289,Pilus:1 Fish roll:1 Sosis:1 Gooday:1 Telur:1 Dimsum:1,6,16500,Lunas
+inv-2642,2026-10-31,18:34,290,Mi besar:1 Telur:1 Sawi:1 Bakso koin:1 Cireng isi:2 Crabstik:1 Pilus:1,8,16500,Lunas
+inv-2643,2026-10-31,18:38,291,Cikuwa:2 Dumpling ayam:1 Bakso koin:1 Ceker mercon:1 Telur:1 Krupuk:2 Markuni:1 Cireng:1,10,23500,Lunas
+inv-2644,2026-10-31,18:40,292,Baso udang:1 Cumi mekar:1 Es jeruk:1 Jamur salju:1,4,12000,Lunas
+inv-2645,2026-10-31,18:42,293,Baso udang:4 Cikuwa:1 Bola lobster:1 Cuangki:3 Crabstik besar:2 Bakso mercon:2 Mi kecil:1,14,33000,Lunas
+inv-2646,2026-10-31,18:45,294,Cikuwa:1 Dumpling ayam:1 Dimsum:2 Baso udang:2,6,16000,Lunas
+inv-2648,2026-10-31,18:45,295,Cikuwa:1 Dumpling ayam:1 Sosis cocktail:1 Baso udang:2 Sawi:1,6,14500,Lunas
+inv-2649,2026-10-31,,296,Dimsum:3 Bola lobster:2 Crabstik besar:1,6,18000,Lunas
+inv-2650,2026-10-31,,297,Jamur shimeji:2 Ceker:1 Dumpling ayam:3 Baso udang:2 Bakso mercon:2,10,25000,Lunas
+inv-2651,2026-10-31,19:13,298,Pilus:1 Bakso tahu:2 Es susu:1 Mi besar:1 Ceker mercon:1 Jamur enoki:3 Tempura:1,10,21000,Lunas
+inv-2652,2026-10-31,19:45,90,Bakso sandwich:1 Cikuwa:1 Fish roll:1 Baso udang:2,5,13000,Lunas
+inv-2653,2026-10-31,19:50,299,Kornet:1 Cireng:1 Tahu:1 Crabstik besar:2,5,13000,Lunas
+inv-2654,2026-10-31,19:55,300,Jamur enoki:1 Tempura:1 Bakso sandwich:1 Jamur kuping:3 Telur:1 Ceker:1 Baso udang:2 Bakso tahu:2,12,23500,Lunas
+inv-2655,2026-10-31,19:56,301,Jamur salju:3 Cumi mekar:2 Mi besar:1,6,11500,Lunas
+inv-2656,2026-10-31,19:57,302,Jamur salju:1 Cumi mekar:1 Es teh:1 Fish roll:1 Krupuk:1,5,11500,Lunas
+inv-2657,2026-10-31,20:01,303,Sosis:1 Jamur enoki:1 Bakso sandwich:1 Cuangki:2 Cikuwa:1 Kwetiaw:2 Krupuk:1,9,19500,Lunas
+inv-2658,2026-10-31,20:03,304,Telur:1 Pilus:1 Sawi:1 Gooday:1 Bakso koin:1 Sosis besar:2 Bola lobster:1 Stik salmon:1 Kwetiaw:1 Tempura:1,11,30500,Lunas
+inv-2659,2026-10-31,20:05,305,Dumpling ayam:2 Telur:1 Sawi:1 Sosis cocktail:1 Bakso mercon:1 Dimsum:1 Bola lobster:1 Baso udang:1 Kwetiaw:1 Stik salmon:2,12,30500,Lunas
+inv-2660,2026-10-31,20:07,306,Jamur enoki:1 Dumpling ayam:1 Sosis besar:1 Bakso mercon:2 Crabstik besar:1 Sawi:2 Mi kecil:1,9,22000,Lunas
+inv-2661,2026-10-31,20:09,307,Cuangki:2 Jamur enoki:1 Ceker:1 Cikuwa:2 Stik salmon:2 Pilus:1,9,19000,Lunas
+inv-2662,2026-10-31,20:11,308,Sawi:1 Jamur enoki:1 Bola lobster:1 Crabstik:2 Dumpling ayam:1 Cikuwa:1 Baso udang:1,8,20000,Lunas
+inv-2663,2026-10-31,20:15,309,Jamur enoki:1 Dumpling ayam:1 Cikuwa:2 Baso udang:1,5,13000,Lunas
+inv-2664,2026-10-31,20:20,310,Jamur enoki:1 Fish roll:1 Bakso koin:1 Telur:3 Sawi:1,7,17000,Lunas
+inv-2665,2026-10-31,20:22,311,Jamur shimeji:1 Jamur enoki:1 Dumpling ayam:2 Crabstik:2 Kwetiaw:2 Crabstik besar:1 Ceker:1 Cuangki:1,11,27000,Lunas
+inv-2666,2026-10-31,20:25,312,Jamur enoki:1 Twister dumpling:1 Crabstik:1 Sosis besar:3 Sosis:1 Sawi:1 Pilus:1,9,27000,Lunas
+inv-2669,2026-10-31,20:39,313,Sosis besar:1 Telur:1 Beng-beng:1 Jamur salju:1 Baso udang:1 Cikuwa:1,6,20500,Lunas
+inv-2670,2026-10-31,20:40,314,Jamur salju:2 Telur:1 Bakso sandwich:1 Jamur enoki:2 Cikuwa:2 Jamur kuping:1 Sawi:2,11,23500,Lunas
+inv-2671,2026-10-31,20:50,315,Teh panas:1 Gooday:1,2,9000,Lunas
+inv-2672,2026-10-31,20:50,316,Es teh:2,2,8000,Lunas
+inv-2673,2026-10-31,21:12,317,Jamur salju:1 Twister dumpling:1 Beng-beng:1 Bakso tahu:2 Markuni:1,6,13500,Lunas
+inv-2674,2026-10-31,21:14,318,Dimsum:1 Twister dumpling:1 Mi kecil:1 Sosis cocktail:1 Sosis:2 Krupuk:1,7,15500,Lunas
+inv-2675,2026-10-31,21:17,319,Capcin:1 Ceker:1 Burger:1 Jamur salju:1,4,18500,Lunas
+inv-2676,2026-10-31,21:21,320,Bola mie:1,1,5000,Lunas
+inv-2677,2026-11-01,11:44,321,Baso udang:2 Crabstik:1 Es teh:1 Jamur salju:1 Sawi:2,7,14500,Lunas
+inv-2678,2026-11-01,11:45,322,Baso udang:2 Crabstik:1 Mi kecil:1 Cuangki:2 Dimsum:1,7,15000,Lunas
+inv-2679,2026-11-01,11:47,323,Baso udang:2 Krupuk:1 Mi kecil:1 Markuni:2,6,8000,Lunas
+inv-2680,2026-11-01,12:02,24,Baso udang:2 Cikuwa:2 Gooday:1 Dimsum:1 Bakso mercon:1,7,21000,Lunas
+inv-2681,2026-11-01,12:02,324,Bolado:1 Bola lobster:1 Cumi mekar:1 Jamur salju:1,4,12000,Lunas
+inv-2682,2026-11-01,12:03,324,Baso udang:5 Krupuk:1 Mi kecil:1,7,12000,Lunas
+inv-2683,2026-11-01,12:04,325,Bolado:1 Bola lobster:1 Cumi mekar:1 Sosis cocktail:1,4,14000,Lunas
+inv-2684,2026-11-01,12:11,326,Sawi:1 Telur:1 Dumpling ayam:1 Tahu bakso:1 Crabstik:3 Pilus:1,8,19500,Lunas
+inv-2685,2026-11-01,12:13,327,Jamur enoki:1 Telur:1 Es milo:1 Crabstik besar:3 Ceker:3 Tempura:1,10,25000,Lunas
+inv-2686,2026-11-01,12:18,328,Krupuk:1 Baso udang:3,4,7000,Lunas
+inv-2687,2026-11-01,12:25,329,Dumpling ayam:2 Baso udang:1 Jamur enoki:3,6,14000,Lunas
+inv-2688,2026-11-01,12:29,330,Jamur enoki:1 Telur:1 Pilus:1 Dumpling ayam:3 Cikuwa:1 Stik salmon:2,9,22000,Lunas
+inv-2689,2026-11-01,12:32,331,Jamur enoki:1 Sawi:1 Sosis:1 Capcin:1 Jamur salju:1 Jamur kuping:1 Dumpling ayam:3 Tempura:1 Bakso tahu:1,11,25500,Lunas
+inv-2690,2026-11-01,12:45,332,Bolado:1 Ceker:1 Crabstik:1 Beng-beng:1 Jamur salju:1,5,17500,Lunas
+inv-2691,2026-11-01,12:47,332,Dumpling ayam:1 Ceker:1 Es nutrisari:1 Sosis cocktail:1 Pilus:3 Baso udang:1,8,17500,Lunas
+inv-2692,2026-11-01,12:49,333,Crabstik besar:1 Dumpling ayam:1 Kwetiaw:1 Baso besar:2 Mi besar:1 Bakso tahu:2 Mi kecil:1,9,23000,Lunas
+inv-2693,2026-11-01,12:50,261,Cuangki:2 Cikuwa:1 Bola lobster:2 Baso besar:1 Jamur enoki:1 Dimsum:1,8,23000,Lunas
+inv-2694,2026-11-01,12:51,334,Baso udang:1 Crabstik besar:1 Cuangki:1 Baso besar:1 Dimsum:2 Bola lobster:1 Jamur enoki:1,8,23000,Lunas
+inv-2695,2026-11-01,12:52,335,Baso udang:2 Dumpling ayam:1 Es susu:1 Jamur salju:1 Sosis:1,6,14500,Lunas
+inv-2696,2026-11-01,13:28,336,Jamur enoki:1 Dumpling ayam:1 Ceker:3 Bola lobster:2 Bakso mercon:3 Cikuwa:1,11,29000,Lunas
+inv-2697,2026-11-01,13:29,337,Baso udang:2 Cikuwa:1 Jamur salju:1 Dimsum:1 Bola lobster:2 Stik salmon:1 Crabstik besar:3 Kwetiaw:1 Mi besar:1,13,32500,Lunas
+inv-2698,2026-11-01,13:30,338,Baso udang:1 Cumi mekar:1 Telur:1 Kwetiaw:3 Cireng isi:3 Baso besar:2 Pilus:3 Tempura:1,15,33500,Lunas
+inv-2699,2026-11-01,13:44,339,Cikuwa:1 Cumi mekar:1 Jamur salju:1 Bakso mercon:2 Bolado:1 Ceker mercon:2 Mi kecil:1,9,29000,Lunas
+inv-2700,2026-11-01,13:54,340,Baso udang:1 Crabstik:1 Cikuwa:3 Bola lobster:1 Mi besar:2 Stik salmon:1 Ceker:1 Tempura:2 Bakso tahu:2,14,29000,Lunas
+inv-2701,2026-11-01,13:55,341,Bola lobster:1 Cikuwa:1 Es milo:1 Cuangki:3 Pilus:2,8,18000,Lunas
+inv-2702,2026-11-01,13:57,342,Bola lobster:1 Cikuwa:1 Bakso sandwich:1 Bakso mercon:1 Baso udang:1 Bakso tahu:1,6,15500,Lunas
+inv-2703,2026-11-01,14:11,343,Bola lobster:1 Cikuwa:1 Dimsum:1 Crabstik besar:2 Sosis:1,6,17000,Lunas
+inv-2704,2026-11-01,14:22,344,Cikuwa:1 Crabstik besar:1 Bola lobster:2 Jamur enoki:2 Ceker mercon:2 Sawi:1,9,27000,Lunas
+inv-2705,2026-11-01,,345,Baso udang:2 Cikuwa:1 Es milo:1 Jamur salju:1 Cireng isi:2,7,16500,Lunas
+inv-2706,2026-11-01,13:57,346,Jamur salju:1 Krupuk:2 Ceker:1 Crabstik besar:2 Baso udang:2,8,15500,Lunas
+inv-2707,2026-11-01,14:41,347,Bolado:1 Dumpling ayam:3 Capcin:1 Bakso koin:1 Markuni:1,7,23500,Lunas
+inv-2708,2026-11-01,14:41,348,Baso udang:1 Cikuwa:2 Chocolatos:1 Cireng isi:1 Markuni:3 Ceker:1,9,20000,Lunas
+inv-2709,2026-11-01,14:43,349,Crabstik besar:1 Cumi mekar:1 Tahu bakso:1 Baso udang:2 Crabstik:2 Cikuwa:1 Dimsum:1 Kwetiaw:1,10,26000,Lunas
+inv-2710,2026-11-01,15:47,350,Baso udang:2 Cikuwa:2 Jamur salju:1 Stik salmon:2 Markuni:1,8,16500,Lunas
+inv-2711,2026-11-01,15:53,351,Bolado:1 Dumpling ayam:1 Jamur salju:1 Mi besar:1 Crabstik:2 Sawi:2,8,19500,Lunas
+inv-2712,2026-11-01,16:15,352,Sawi:1 Baso udang:1 Bakso sandwich:1 Jamur kuping:1 Telur:3 Mi besar:2 Dumpling ayam:1,10,24500,Lunas
+inv-2713,2026-11-01,16:17,353,Baso udang:1 Crabstik:1 Jamur salju:1 Sosis besar:1 Bakso mercon:2 Krupuk:1 Pilus:1,8,19500,Lunas
+inv-2714,2026-11-01,16:17,354,Sosis besar:2,2,10000,Lunas
+inv-2715,2026-11-01,16:29,355,Baso udang:1 Dumpling ayam:1 Jamur salju:1 Kwetiaw:3 Krupuk:1,7,13500,Lunas
+inv-2716,2026-11-01,16:32,226,Baso udang:1 Cikuwa besar:1 Es milo:1 Bolado:2 Baso besar:1 Ceker:2 Cireng isi:3 Jamur enoki:3,14,40000,Lunas
+inv-2717,2026-11-01,16:34,356,Baso udang:1 Bolado:1 Capcin:1 Sosis cocktail:1 Telur:2,6,22500,Lunas
+inv-2718,2026-11-01,,357,Bolado:1 Dumpling ayam:1 Otak-otak singapore:1 Sosis cocktail:1 Dimsum:2 Markuni:1,7,22500,Lunas
+inv-2722,2026-11-01,16:57,358,Sawi:2 Telur:1 Markuni:1 Cumi mekar:1 Cikuwa:2 Jamur kuping:1 Pilus:1 Cireng:1,10,18500,Lunas
+inv-2723,2026-11-01,17:18,359,Jamur enoki:1 Baso udang:1 Dimsum:1 Stik salmon:1 Telur:3 Bakso jumbo:2 Markuni:1,10,29000,Lunas
+inv-2724,2026-11-01,17:21,183,Jamur enoki:1 Sawi:1 Baso udang:1 Capcin:1 Jamur salju:1 Dimsum:1 Stik salmon:1 Dumpling ayam:1 Bakso mercon:2 Bola lobster:1 Markuni:1,12,30500,Lunas
+inv-2725,2026-11-01,17:43,183,Sawi:1 Stik salmon:1 Telur:1 Chocolatos:1 Jamur salju:1 Cikuwa:3 Dimsum:3,11,30500,Lunas
+inv-2726,2026-11-01,17:45,360,Pop Mie seduh:1 Es teh:1 Jamur salju:1 Dumpling ayam:1 Ceker:1 Pilus:2 Mi kecil:2,9,19500,Lunas
+inv-2727,2026-11-01,17:47,361,Jamur enoki:1 Sawi:1 Telur:1 Jamur salju:1 Cireng isi:2 Crabstik besar:1 Mi besar:2 Sosis:2,11,22500,Lunas
+inv-2728,2026-11-01,17:49,362,Jamur salju:1 Dumpling ayam:2 Telur:1 Es nutrisari:1 Tahu bakso:1 Jamur enoki:1 Crabstik besar:1 Jamur kuping:1 Markuni:2,11,26000,Lunas
+inv-2729,2026-11-01,17:50,363,Telur:1 Jamur salju:1 Baso udang:1 Bola lobster:1 Dumpling ayam:3 Pilus:1,8,19500,Lunas
+inv-2730,2026-11-01,18:07,364,Cikuwa:1 Fish roll:1 Jamur enoki:1 Baso besar:1 Bola lobster:1 Cireng isi:2,7,19500,Lunas
+inv-2731,2026-11-01,18:12,365,Cuangki:1 Fish roll:1 Jamur enoki:1 Sosis cocktail:1 Cireng isi:3 Sosis:1 Jamur kuping:1 Krupuk:1,10,21000,Lunas
+inv-2732,2026-11-01,18:27,366,Mi kecil:1 Fish roll:1 Bolado:3,5,18500,Lunas
+inv-2733,2026-11-01,18:29,367,Cikuwa besar:1 Odeng:1 Bolado:3 Sosis besar:1 Mi besar:2 Krupuk:1,9,29000,Lunas
+inv-2734,2026-11-01,18:32,368,Crabstik besar:2 Sosis:1 Baso udang:1 Jamur kuping:2,6,14000,Lunas
+inv-2735,2026-11-01,18:35,369,Crabstik besar:1 Dumpling ayam:1 Dimsum:2 Krupuk:2,6,14000,Lunas
+inv-2736,2026-11-01,19:14,370,Sosis:1 Dumpling ayam:2 Baso udang:1,4,10000,Lunas
+inv-2737,2026-11-01,20:18,371,Sosis cocktail:1 Bolado:1 Fish roll:1 Cuangki:3 Telur:1 Bakso tahu:1,8,21000,Lunas
+inv-2738,2026-11-01,20:58,372,Sawi:1 Telur:1 Sosis:1 Stik salmon:1 Crabstik besar:1 Bolado:1 Cireng:2 Pilus:3,11,21000,Lunas
+inv-2739,2026-11-01,21:55,373,Sawi:1 Telur:1 Jamur enoki:1 Es teh:1 Bakso tahu:1,5,11000,Lunas
+inv-2740,2026-11-01,22:05,374,Sawi:1 Telur:1 Dumpling ayam:2 Cuangki:2 Cireng:1,7,15000,Lunas
+inv-2741,2026-11-02,13:41,375,Jamur enoki:1 Sawi:2 Tahu:1 Es milo:1 Tahu bakso:1 Dumpling ayam:3 Telur:1 Bakso tahu:1,11,24500,Lunas
+inv-2742,2026-11-02,14:05,376,Jamur enoki:1 Jamur kuping:1 Bola lobster:2 Baso udang:1 Bakso mercon:3 Ceker:1,9,23000,Lunas
+inv-2743,2026-11-02,14:17,377,Sawi:1 Jamur kuping:1 Cumi mekar:1 Bakso sandwich:1 Crabstik:1 Bakso mercon:1 Stik salmon:1,7,17000,Lunas
+inv-2744,2026-11-02,14:27,378,Jamur enoki:1 Mi kecil:1 Bakso koin:1 Sosis besar:1 Bolado:2 Ceker mercon:1 Tempura:2 Baso udang:1 Cireng:1,11,30500,Lunas
+inv-2745,2026-11-02,14:51,379,Jamur shimeji:1 Mi bihun:1 Capcin:1 Kwetiaw:1 Telur:3 Sawi:1,8,22000,Lunas
+inv-2746,2026-11-02,17:02,380,Bakso 2k:1 Baso udang:1 Es teh:1 Jamur salju:1 Bakso jumbo:1 Bakso mercon:2 Pilus:1,8,21500,Lunas
+inv-2747,2026-11-02,,381,Jamur enoki:5 Sawi:1 Jamur salju:1,7,12500,Lunas
+inv-2748,2026-11-02,,382,Sawi:1 Dumpling ayam:2 Sosis cocktail:1 Bola lobster:1 Stik salmon:1 Jamur enoki:2 Cikuwa:1 Tempura:1,10,23500,Lunas
+inv-2751,2026-11-02,,383,Chocolatos:1 Jamur salju:1 Telur:2 Sosis:2 Cuangki:1 Crabstik:1,8,21500,Lunas
+inv-2752,2026-11-02,,384,Fish roll:1 Ceker mercon:1 Cuangki:1 Cireng isi:1 Pilus:1,5,12500,Lunas
+inv-2753,2026-11-02,18:40,385,Tempura:2 Sawi:1 Sosis:1 Gooday:1 Jamur salju:1 Bakso mercon:2 Bola lobster:1 Crabstik:1,10,23500,Lunas
+inv-2754,2026-11-02,18:54,386,Dumpling ayam:3 Ekor udang:1 Es jeruk:1 Jamur salju:1 Mi besar:1 Cireng:1,8,23500,Lunas
+inv-2755,2026-11-02,18:55,387,Dumpling ayam:1 Krupuk:1 Beng-beng:1 Bakso sandwich:1 Dimsum:3 Sawi:1,8,23500,Lunas
+inv-2756,2026-11-02,19:00,388,Bola lobster:1 Crabstik:1 Es jeruk:1 Ceker:2 Telur:2 Crabstik besar:3 Jamur kuping:1 Dumpling ayam:1,12,36000,Lunas
+inv-2757,2026-11-02,19:02,389,Baso udang:1 Cumi mekar:1 Cikuwa:1 Jamur enoki:3 Bola lobster:3 Sosis:1 Ceker:2 Cireng:1,13,29500,Lunas
+inv-2758,2026-11-02,19:18,390,Jamur kuping:1 Telur:1 Sawi:1 Crabstik besar:3 Sosis:1,7,17000,Lunas
+inv-2759,2026-11-02,19:22,391,Kwetiaw:1 Mi kecil:1 Pilus:1 Bola lobster:3 Markuni:1,7,14000,Lunas
+inv-2760,2026-11-02,19:25,392,Dumpling ayam:1 Krupuk:2 Sosis cocktail:1 Telur:1 Bola lobster:3 Jamur enoki:1,9,22500,Lunas
+inv-2761,2026-11-02,19:29,393,Baso udang:1 Bolado:1 Stik salmon:3 Bola lobster:2 Crabstik:2 Mi besar:1 Telur:1 Crabstik besar:2 Pilus:1,14,37000,Lunas
+inv-2762,2026-11-02,19:31,394,Baso udang:1 Jamur salju:1 Mi besar:2 Bola lobster:3 Jamur enoki:2 Cireng:1,10,21500,Lunas
+inv-2763,2026-11-02,19:32,395,Bakso 2k:1 Cuangki:3 Cumi mekar:1 Dumpling ayam:1 Bolado:2,8,23500,Lunas
+inv-2764,2026-11-02,20:18,396,Tempura:5,5,5000,Lunas
+inv-2765,2026-11-02,20:21,397,Baso udang:2 Cikuwa:1 Tahu bakso:1 Bolado:1 Bakso jumbo:1 Ceker:1 Crabstik:2,9,27500,Lunas
+inv-2766,2026-11-02,20:22,398,Ceker:1 Cuangki:1 Mi bihun:1 Chocolatos:1 Pilus:1,5,12000,Lunas
+inv-2767,2026-11-02,20:23,399,Ceker:1 Telur:1 Jamur salju:1 Es teh:1,4,10500,Lunas
+inv-2768,2026-11-02,20:32,400,Bolado:1 Beng-beng:1 Sosis cocktail:1 Bola lobster:2 Bakso mercon:2 Crabstik:1,8,29500,Lunas
+inv-2769,2026-11-02,20:36,401,Bolado:1 Bakso sandwich:1 Dumpling ayam:2 Sosis besar:1 Telur:1 Cikuwa:1 Mi besar:2,9,29500,Lunas
+inv-2770,2026-11-02,21:34,402,Tahu bakso:1 Bakso jumbo:1 Crabstik:2 Cikuwa:1 Dimsum:1,6,19500,Lunas
+inv-2771,2026-11-02,21:35,403,Jamur enoki:1 Telur:1 Sosis:1 Jamur kuping:2 Dimsum:2 Crabstik:1,8,20000,Lunas
+inv-2772,2026-11-02,21:37,404,Pilus:2 Telur:1 Dumpling ayam:1 Es teh:1 Baso besar:1 Stik salmon:1 Sawi:1 Jamur enoki:1,9,22000,Lunas
+inv-2773,2026-11-02,21:45,405,Gooday:2 Es krim:1 Telur:1 Krupuk:1 Cireng:1,6,20000,Lunas
+inv-2774,2026-11-03,16:29,78,Baso udang:2 Bolado:1 Sosis besar:1 Bola lobster:1 Cireng:3,8,20000,Lunas
+inv-2775,2026-11-03,16:30,406,Cikuwa:1 Bakso koin:1 Baso udang:3 Baso besar:2 Tempura:1,8,22500,Lunas
+inv-2776,2026-11-03,18:08,407,Sawi:2 Mi kecil:2 Mi bihun:2 Dumpling ayam:1 Markuni:1,8,12000,Lunas
+inv-2777,2026-11-03,18:09,408,Bola lobster:1 Crabstik:1 Sosis cocktail:1 Telur:2,5,15500,Lunas
+inv-2778,2026-11-03,18:15,409,Baso udang:4 Cikuwa:2 Jamur salju:1,7,15500,Lunas
+inv-2779,2026-11-03,19:05,410,Bakso mercon:1 Bakso sandwich:1 Jamur salju:1 Jamur kuping:2 Bakso tahu:3 Cireng:2,10,17000,Lunas
+inv-2780,2026-11-03,19:05,411,Bakso sandwich:1 Baso udang:2 Gooday:1 Jamur salju:1 Mi besar:1,6,16000,Lunas
+inv-2781,2026-11-03,19:09,412,Baso udang:2 Crabstik:1 Crabstik besar:3 Bolado:1 Kwetiaw:2 Ceker:1 Tempura:1,11,28000,Lunas
+inv-2782,2026-11-03,19:10,412,Cikuwa:1 Dumpling ayam:1 Es milo:1 Telur:3 Mi besar:1 Cireng isi:1 Crabstik besar:1 Mi kecil:1 Pilus:1,11,28000,Lunas
+inv-2783,2026-11-03,19:19,413,Baso udang:4 Crabstik besar:1 Es nutrisari:1 Bola lobster:1 Cuangki:1 Krupuk:2,10,22000,Lunas
+inv-2784,2026-11-03,19:48,414,Cikuwa:1 Cuangki:1 Cumi mekar:1 Sosis cocktail:1 Baso besar:2 Markuni:1,7,22000,Lunas
+inv-2785,2026-11-03,20:29,415,Baso udang:1 Cuangki:3 Jamur salju:1 Crabstik:2 Jamur kuping:2 Sosis:2,11,23500,Lunas
+inv-2786,2026-11-03,20:29,416,Ceker mercon:2,2,10000,Lunas
+inv-2787,2026-11-03,20:30,417,Baso udang:1 Cuangki:7 Sosis cocktail:1 Stik salmon:2 Sawi:1 Pilus:2,14,26500,Lunas
+inv-2788,2026-11-03,20:55,418,Cumi mekar:1 Dumpling ayam:1 Cuangki:1 Sosis:1 Krupuk:2,6,11500,Lunas
+inv-2789,2026-11-03,20:56,419,Bakso mercon:1 Dumpling ayam:1 Beng-beng:1 Jamur salju:1 Markuni:1,5,14500,Lunas
+inv-2790,2026-11-04,11:53,420,Baso udang:1 Bolado:1 Fish roll:1 Jamur enoki:2 Pilus:1,6,14500,Lunas
+inv-2791,2026-11-04,11:58,421,Ekor udang:1 Tahu bakso:1 Cumi mekar:1 Sawi:1 Tempura:1,5,11000,Lunas
+inv-2792,2026-11-04,11:59,422,Baso udang:1 Cikuwa:1 Dumpling ayam:1 Kwetiaw:2,5,12000,Lunas
+inv-2793,2026-11-04,13:25,423,Bolado:1 Mi besar:1 Cikuwa:2 Dumpling ayam:3 Tempura:2 Cireng:1,10,25000,Lunas
+inv-2794,2026-11-04,13:26,424,Crabstik:1 Cuangki:2 Baso besar:1 Ceker mercon:1 Kwetiaw:2 Mi besar:1 Markuni:2,10,25000,Lunas
+inv-2795,2026-11-04,13:28,425,Baso udang:1 Bolado:1 Bola lobster:1 Baso besar:1 Bakso mercon:1 Crabstik:1 Pilus:1,7,22000,Lunas
+inv-2796,2026-11-04,13:54,426,Tempura:12 Tahu bakso:2 Baso udang:2 Bola lobster:1 Jamur kuping:1,18,26000,Lunas
+inv-2797,2026-11-04,14:31,427,Cikuwa:1 Dumpling ayam:2 Mi kecil:1 Ceker:1 Crabstik:1 Markuni:1,7,16000,Lunas
+inv-2798,2026-11-04,14:50,428,Baso udang:2 Dumpling ayam:1 Ceker mercon:2,5,17000,Lunas
+inv-2799,2026-11-04,14:56,429,Cumi mekar:2 Jamur enoki:1 Fish roll:1 Pilus:1,5,10500,Lunas
+inv-2800,2026-11-04,15:35,430,Cuangki:2 Mi besar:1 Gooday:1,4,11000,Lunas
+inv-2801,2026-11-04,16:50,431,Baso udang:2 Cikuwa:1 Crabstik:1 Cireng:1,5,11000,Lunas
+inv-2802,2026-11-04,16:51,432,Baso udang:4 Krupuk:2 Sawi:1,7,11000,Lunas
+inv-2803,2026-11-04,18:11,433,Crabstik besar:1 Dumpling ayam:1 Jamur salju:1 Telur:3 Bola lobster:1 Bakso tahu:3,10,22500,Lunas
+inv-2804,2026-11-04,18:12,325,Baso udang:1 Cumi mekar:1 Crabstik:2 Telur:3,7,19500,Lunas
+inv-2805,2026-11-04,18:27,434,Cikuwa:1 Cumi mekar:1 Gooday:1 Bakso mercon:1 Crabstik:1 Bakso tahu:1,6,17500,Lunas
+inv-2806,2026-11-04,18:36,435,Baso udang:1 Markuni:1 Bakso jumbo:1 Cireng isi:3 Mi kecil:1,7,15000,Lunas
+inv-2807,2026-11-04,18:36,436,Seblak:2,2,20000,Lunas
+inv-2808,2026-11-04,18:39,437,Baso udang:2 Bolado:1 Cikuwa:3 Bakso mercon:1 Stik salmon:1 Pilus:1,9,24000,Lunas
+inv-2809,2026-11-04,19:37,438,Baso udang:1 Cumi mekar:1 Bakso koin:1 Markuni:1 Ceker:1,5,10000,Lunas
+inv-2810,2026-11-04,19:38,439,Baso udang:2 Ceker:1 Gooday:1,4,11000,Lunas
+inv-2811,2026-11-04,20:07,440,Ceker:1 Bolado:1 Dumpling ayam:2 Crabstik besar:3,7,22000,Lunas
+inv-2812,2026-11-04,20:11,441,Baso udang:3 Cuangki:2 Mi kecil:1 Sawi:1,7,12000,Lunas
+inv-2813,2026-11-04,20:32,442,Seblak:2 Es teh:3,5,32000,Lunas
+inv-2814,2026-11-04,20:33,443,Cikuwa:1 Cumi mekar:1 Sosis cocktail:1 Cireng isi:1 Bola lobster:1 Crabstik:1 Dumpling ayam:2 Tempura:1,9,24000,Lunas
+inv-2815,2026-11-04,20:34,444,Baso udang:2 Cikuwa:1 Bakso mercon:2 Crabstik besar:2 Telur:1 Mi kecil:2,10,24000,Lunas
+inv-2816,2026-11-04,20:35,235,Crabstik besar:1 Cuangki:1 Cumi mekar:1 Jamur salju:1 Cireng:2,6,11000,Lunas
+inv-2817,2026-11-04,20:51,325,Cuangki:1 Bakso mercon:1 Cireng isi:2 Sosis besar:1 Sosis:3,8,20000,Lunas
+inv-2818,2026-11-04,20:52,445,Cuangki:1 Jamur enoki:1 Es nutrisari:1 Ceker:2 Baso udang:1 Bakso tahu:1,7,15000,Lunas
+inv-2819,2026-11-04,20:53,446,Cuangki:3 Jamur enoki:1 Telur:2 Kwetiaw:1 Ceker:1 Sawi:1,9,19000,Lunas
+inv-2820,2026-11-04,20:54,447,Bola lobster:2 Cuangki:4,6,14000,Lunas
+inv-2821,2026-11-04,21:27,448,Bolado:1 Dumpling ayam:1 Bakso sandwich:1 Mi besar:2 Jamur kuping:1,6,17500,Lunas
+inv-2822,2026-11-05,14:51,449,Crabstik:1 Dumpling ayam:2 Es susu:1 Baso udang:1 Mi kecil:1,6,16000,Lunas
+inv-2823,2026-11-05,14:52,449,Dumpling ayam:1 Mi besar:1 Es milo:1 Cireng isi:1 Cuangki:1 Crabstik besar:1,6,16000,Lunas
+inv-2824,2026-11-05,14:56,450,Bolado:1 Dumpling ayam:1 Tahu bakso:1,3,10500,Lunas
+inv-2825,2026-11-05,14:58,451,Crabstik besar:1 Cikuwa:1 Es milo:1 Jamur salju:1 Bolado:1 Crabstik:3,8,25500,Lunas
+inv-2826,2026-11-05,15:18,452,Baso udang:2 Cumi mekar:3,5,11500,Lunas
+inv-2827,2026-11-05,15:20,453,Cuangki:1 Jamur shimeji:1 Crabstik:1 Ceker:3 Kwetiaw:1,7,15000,Lunas
+inv-2828,2026-11-05,15:20,454,Dumpling ayam:1 Krupuk:1 Mi kecil:1 Pilus:3 Jamur kuping:1,7,10000,Lunas
+inv-2829,2026-11-05,16:14,455,Cuangki:1 Krupuk:1 Sawi:1 Bakso mercon:3 Kwetiaw:1 Sosis:1 Cireng:1,9,18000,Lunas
+inv-2830,2026-11-05,16:16,456,Jamur kuping:1 Jamur shimeji:1 Bakso jumbo:1 Mi besar:3 Sosis besar:1 Crabstik:2 Jamur enoki:1,10,28000,Lunas
+inv-2831,2026-11-05,17:56,457,Cikuwa:2 Baso udang:2 Beng-beng:1 Tahu bakso:1 Dumpling ayam:2 Pilus:1,9,25500,Lunas
+inv-2832,2026-11-05,17:56,458,Seblak:1 Jamur enoki:1 Sawi:2,4,14000,Lunas
+inv-2833,2026-11-05,18:18,459,Ceker mercon:1,1,5000,Lunas
+inv-2834,2026-11-05,18:20,460,Bola lobster:1 Bolado:1 Bakso koin:1 Ceker:1 Dimsum:3 Bakso jumbo:2,9,31500,Lunas
+inv-2835,2026-11-05,18:22,461,Bolado:1 Cumi mekar:1 Ceker mercon:2 Jamur enoki:1,5,19500,Lunas
+inv-2836,2026-11-05,18:35,462,Bolado:1 Baso udang:1 Es jeruk:1 Sosis cocktail:1 Jamur kuping:1 Ceker:1,6,20500,Lunas
+inv-2837,2026-11-05,18:50,463,Cumi mekar:2 Cuangki:1 Bakso mercon:1 Crabstik besar:3 Tempura:1,8,20000,Lunas
+inv-2838,2026-11-05,18:51,464,Crabstik besar:2 Cumi mekar:1 Tahu bakso:1 Sosis:2 Cikuwa:1,7,18000,Lunas
+inv-2839,2026-11-05,19:44,465,Bola lobster:1 Dumpling ayam:1 Tahu bakso:1 Telur:1 Kwetiaw:3 Bakso tahu:2,9,19500,Lunas
+inv-2840,2026-11-05,19:46,296,Bola lobster:2 Cuangki:1 Bolado:2,5,18000,Lunas
+inv-2841,2026-11-05,19:55,466,Baso udang:4 Jamur enoki:1 Crabstik besar:1 Sosis besar:2 Stik salmon:1,9,25000,Lunas
+inv-2842,2026-11-05,19:56,102,Jamur enoki:1 Baso udang:1 Cumi mekar:1 Crabstik besar:1 Bakso mercon:1 Dimsum:3 Telur:1 Stik salmon:1,10,26500,Lunas
+inv-2843,2026-11-05,20:16,467,Baso udang:5 Dumpling ayam:1 Sosis cocktail:1 Kwetiaw:2 Cuangki:3 Jamur enoki:1,13,28500,Lunas
+inv-2844,2026-11-05,20:25,468,Ceker mercon:4 Bakso mercon:3 Krupuk:3 Cireng:1,11,33000,Lunas
+inv-2845,2026-11-05,20:25,469,Es nutrisari:2,2,8000,Lunas
+inv-2846,2026-11-06,12:08,470,Baso udang:1 Bola lobster:1 Dumpling ayam:3 Mi besar:2 Bakso mercon:1,8,21000,Lunas
+inv-2847,2026-11-06,12:09,471,Baso udang:1 Jamur salju:1 Crabstik besar:1 Ceker mercon:1 Bakso jumbo:2 Dumpling ayam:1,7,24500,Lunas
+inv-2848,2026-11-06,13:25,472,Baso udang:1 Cikuwa:1 Chocolatos:1 Jamur salju:1 Bola lobster:2 Sosis:1 Mi kecil:1 Dumpling ayam:1 Sawi:1,10,24500,Lunas
+inv-2849,2026-11-06,13:26,473,Baso udang:1 Cikuwa:1 Chocolatos:1 Jamur salju:1 Cireng isi:1 Cuangki:1 Bakso tahu:1,7,16500,Lunas
+inv-2850,2026-11-06,13:27,474,Baso udang:1 Cikuwa:1 Bakso jumbo:1 Bakso mercon:3 Cireng isi:1 Sawi:1,8,22000,Lunas
+inv-2851,2026-11-06,13:28,475,Cumi mekar:1 Dumpling ayam:1 Gooday:1 Tempura:1,4,11500,Lunas
+inv-2852,2026-11-06,13:28,476,Markuni:1 Mi kecil:1 Sosis:1 Es susu:1 Cuangki:1,5,10000,Lunas
+inv-2853,2026-11-06,13:29,477,Baso udang:1 Dimsum:1 Telur:1,3,8000,Lunas
+inv-2854,2026-11-06,14:00,221,Baso udang:2 Cikuwa:2 Chocolatos:1 Cireng:2,7,17000,Lunas
+inv-2855,2026-11-06,14:06,478,Baso udang:1 Bola lobster:1 Tahu bakso:1 Ceker mercon:1 Crabstik besar:2,6,18500,Lunas
+inv-2856,2026-11-06,14:17,479,Baso udang:1 Chocolatos:1 Sosis cocktail:1 Dumpling ayam:1 Bola lobster:1,5,16500,Lunas
+inv-2857,2026-11-06,14:17,480,Cumi mekar:1 Crabstik:1 Sosis besar:2 Stik salmon:2 Krupuk:1,7,20500,Lunas
+inv-2858,2026-11-06,14:23,481,Baso besar:1 Cikuwa:1 Bola lobster:2 Crabstik besar:3 Markuni:1,8,24000,Lunas
+inv-2859,2026-11-06,14:24,482,Baso udang:2 Bola lobster:1 Jamur salju:1 Telur:1 Kwetiaw:1,6,13500,Lunas
+inv-2860,2026-11-06,14:45,245,Baso udang:1 Cikuwa:1 Bola lobster:2 Mi besar:1 Bakso tahu:1,6,14000,Lunas
+inv-2861,2026-11-06,14:46,483,Dumpling ayam:1 Dimsum:1 Es jeruk:1 Fish roll:1,4,14500,Lunas
+inv-2862,2026-11-06,14:47,484,Baso udang:2 Crabstik:1 Bola lobster:2 Jamur enoki:3 Cireng:2,10,21000,Lunas
+inv-2863,2026-11-06,14:49,485,Baso udang:2 Cikuwa:2 Bakso mercon:3 Bola lobster:1 Crabstik besar:1 Cireng isi:1 Tempura:1,11,28000,Lunas
+inv-2864,2026-11-06,15:19,486,Baso udang:1 Bola lobster:2 Cuangki:1 Stik salmon:1 Dumpling ayam:1 Telur:1 Cireng:1,8,19000,Lunas
+inv-2865,2026-11-06,16:52,487,Cuangki:1 Bola lobster:1 Cireng isi:1 Cikuwa:2 Kwetiaw:2 Stik salmon:3 Dumpling ayam:1,11,26000,Lunas
+inv-2866,2026-11-06,17:11,488,Baso besar:1 Baso udang:1 Cikuwa:3 Cuangki:2 Kwetiaw:2 Tempura:1,10,25000,Lunas
+inv-2873,2026-11-06,19:10,489,Baso udang:1 Dumpling ayam:1 Bakso sandwich:1 Bola lobster:2 Sawi:1,6,15500,Lunas
+inv-2874,2026-11-06,19:11,490,Baso besar:1 Baso udang:1 Gooday:1 Ceker mercon:1 Bola lobster:3 Krupuk:1,8,27000,Lunas
+inv-2875,2026-11-06,19:20,491,Ceker:1 Dumpling ayam:3 Jamur enoki:1 Jamur kuping:2 Mi kecil:1,8,18000,Lunas
+inv-2876,2026-11-06,19:21,1,Baso besar:1 Tahu bakso:1 Dimsum:1 Bola lobster:2 Markuni:2 Bakso mercon:1,8,21500,Lunas
+inv-2877,2026-11-06,19:22,492,Ceker:2 Cikuwa:2 Bolado:2,6,20000,Lunas
+inv-2878,2026-11-06,19:53,493,Ceker:1 Jamur enoki:1 Bakso mercon:2 Dimsum:2 Cuangki:1,7,18000,Lunas
+inv-2879,2026-11-06,19:54,494,Ceker:1 Dumpling ayam:1 Cumi mekar:1 Tahu bakso:1 Bakso mercon:1 Pilus:1 Bakso tahu:2 Sosis:1,9,18000,Lunas
+inv-2880,2026-11-06,19:55,495,Bola lobster:1 Baso udang:1 Bolado:3 Sosis:1,6,22000,Lunas
+inv-2881,2026-11-06,19:56,496,Baso besar:1 Baso udang:1 Bakso mercon:2 Bakso jumbo:3 Crabstik:1,8,31000,Lunas
+inv-2882,2026-11-06,20:09,497,Baso udang:1 Dumpling ayam:2 Crabstik:1 Jamur kuping:1 Kwetiaw:2 Mi besar:1 Krupuk:1,9,20000,Lunas
+inv-2883,2026-11-06,20:09,498,Baso udang:1 Ceker:2 Jamur salju:1 Bakso mercon:2 Cuangki:2 Tempura:3 Bakso tahu:2,13,22500,Lunas
+inv-2884,2026-11-06,20:39,499,Jamur crispy:2,2,10000,Lunas
+inv-2885,2026-11-06,21:05,500,Jasuke:2 Tela-tela:1 Es teh:1,4,19000,Lunas
+inv-2886,2026-11-06,21:11,335,Dumpling ayam:3 Krupuk:2 Mi kecil:1 Es teh:1 Bakso sandwich:1 Telur:1 Tempura:1,10,23500,Lunas
+inv-2888,2026-11-07,,501,Dumpling ayam:1 Jamur enoki:1 Crabstik besar:1 Baso besar:2 Pilus:3 Bakso tahu:1,9,22000,Lunas
+inv-2889,2026-11-07,11:29,502,Krupuk:1 Kwetiaw:1 Mi kecil:1 Es teh:1 Sosis cocktail:1 Cireng isi:3 Crabstik:1 Mi besar:1 Jamur kuping:1,11,24500,Lunas
+inv-2890,2026-11-07,11:31,503,Baso udang:2 Cumi mekar:1 Sosis cocktail:1 Ceker mercon:2 Ceker:1,7,22000,Lunas
+inv-2891,2026-11-07,11:37,504,Dumpling ayam:1 Es teh:1 Tahu bakso:1 Bakso tahu:1,4,10500,Lunas
+inv-2892,2026-11-07,11:40,505,Baso besar:1 Baso udang:2 Bakso mercon:3 Mi kecil:1,7,19000,Lunas
+inv-2893,2026-11-07,11:41,506,Cikuwa:3 Crabstik besar:1 Beng-beng:1 Bakso koin:1 Mi kecil:2,8,22500,Lunas
+inv-2894,2026-11-07,11:42,507,Baso udang:2 Cikuwa:1 Jamur salju:1 Jamur enoki:3 Stik salmon:1 Jamur kuping:1 Bakso tahu:1 Cuangki:1,11,21500,Lunas
+inv-2895,2026-11-07,11:43,346,Baso udang:2 Cikuwa:1 Capcin:1 Cuangki:1 Krupuk:1 Tempura:2 Sawi:2,10,20000,Lunas
+inv-2896,2026-11-07,11:44,508,Baso udang:2 Cikuwa:1 Jamur salju:1 Cuangki:3 Mi kecil:1 Sosis:1 Cireng:1,10,18500,Lunas
+inv-2897,2026-11-07,11:53,509,Jamur enoki:1 Sawi:1 Telur:1 Bola lobster:1 Jamur kuping:2 Stik salmon:2 Cireng:1,9,18000,Lunas
+inv-2898,2026-11-07,11:55,510,Jamur enoki:1 Telur:1 Bakso mercon:3 Jamur kuping:1 Bakso tahu:2,8,18000,Lunas
+inv-2899,2026-11-07,11:56,511,Cireng:3 Krupuk:1 Kwetiaw:1 Sosis:3,8,12000,Lunas
+inv-2900,2026-11-07,11:58,512,Telur:1 Krupuk:3 Cumi mekar:1 Sosis cocktail:1 Dimsum:1,7,15000,Lunas
+inv-2901,2026-11-07,11:59,513,Dumpling ayam:3 Cikuwa:3 Cumi mekar:1 Krupuk:3 Cireng:1,11,24500,Lunas
+inv-2902,2026-11-07,12:01,514,Jamur enoki:1 Pilus:2 Telur:1 Capcin:1 Markuni:2,7,15000,Lunas
+inv-2903,2026-11-07,12:03,515,Pilus:1 Telur:1 Jamur salju:2 Jamur kuping:3 Cikuwa:2 Krupuk:1,10,20000,Lunas
+inv-2904,2026-11-07,12:05,516,Cuangki:2 Bola lobster:1 Cumi mekar:1 Sosis:1 Bolado:2 Markuni:1,8,22500,Lunas
+inv-2905,2026-11-07,12:30,517,Baso udang:4 Bola lobster:1 Jamur salju:1 Markuni:3,9,15500,Lunas
+inv-2906,2026-11-07,12:31,518,Krupuk:2 Markuni:1 Mi kecil:1 Chocolatos:1 Dumpling ayam:1 Sosis:1,7,14000,Lunas
+inv-2907,2026-11-07,12:32,519,Baso udang:2 Cikuwa:1 Beng-beng:1 Mi besar:3,7,19000,Lunas
+inv-2908,2026-11-07,12:39,520,Cuangki:2 Cikuwa:1 Bola lobster:1 Capcin:1 Markuni:2,7,18000,Lunas
+inv-2909,2026-11-07,12:42,521,Baso udang:2 Dumpling ayam:1 Fish roll:1 Baso besar:3,7,24500,Lunas
+inv-2910,2026-11-07,12:43,522,Baso udang:1 Cikuwa:2 Es milo:1 Crabstik:1 Bola lobster:2 Crabstik besar:2,9,27000,Lunas
+inv-2911,2026-11-07,13:02,523,Cumi mekar:1 Dumpling ayam:3 Cuangki:3 Stik salmon:3 Markuni:1 Pilus:1,12,25500,Lunas
+inv-2912,2026-11-07,13:04,524,Baso udang:1 Cikuwa:1 Bakso mercon:2 Cireng isi:2 Sosis:3,9,21000,Lunas
+inv-2913,2026-11-07,13:07,525,Baso udang:1 Cuangki:1 Sosis cocktail:1 Stik salmon:1 Cikuwa:1 Jamur enoki:1 Krupuk:1 Ceker:1,8,17500,Lunas
+inv-2914,2026-11-07,13:10,526,Baso udang:1 Crabstik besar:1 Dimsum:2 Kwetiaw:1 Ceker:2,7,17000,Lunas
+inv-2915,2026-11-07,13:42,527,Baso udang:2 Crabstik besar:1 Cumi mekar:1 Sosis:1 Mi besar:1,6,13500,Lunas
+inv-2916,2026-11-07,13:43,528,Baso udang:2 Cikuwa:1 Ceker:2 Pilus:1,6,12000,Lunas
+inv-2917,2026-11-07,,529,Baso besar:3 Jamur enoki:2 Sosis besar:1 Stik salmon:1 Markuni:1 Cuangki:2,10,31000,Lunas
+inv-2918,2026-11-07,,530,Baso udang:1 Cikuwa:1 Dimsum:2 Bolado:3 Cireng isi:1 Jamur enoki:1 Bakso mercon:1 Markuni:1,11,34000,Lunas
+inv-2919,2026-11-07,14:36,531,Cireng:2 Dumpling ayam:2 Crabstik besar:3 Cikuwa:3 Jamur enoki:1,11,28000,Lunas
+inv-2920,2026-11-07,15:31,532,Baso udang:2 Cumi mekar:1 Jamur salju:1 Cuangki:1 Mi besar:2 Jamur kuping:3 Jamur enoki:1 Bakso mercon:1,12,25000,Lunas
+inv-2921,2026-11-07,16:11,533,Baso udang:2 Cikuwa:1 Kwetiaw:3,6,13000,Lunas
+inv-2922,2026-11-07,16:30,534,Crabstik besar:1 Krupuk:2 Fish roll:1 Ceker:3 Tempura:1,8,14500,Lunas
+inv-2923,2026-11-07,16:32,535,Cumi mekar:2 Cikuwa:1 Mi besar:3 Dimsum:2 Mi kecil:1,9,21000,Lunas
+inv-2924,2026-11-07,16:33,536,Cikuwa:3 Dumpling ayam:3 Tahu bakso:1 Jamur kuping:3 Sawi:1,11,27500,Lunas
+inv-2925,2026-11-07,16:57,537,Baso udang:2 Dumpling ayam:1 Jamur salju:1 Mi besar:2 Jamur enoki:1,7,14500,Lunas
+inv-2926,2026-11-07,16:59,538,Cireng:1 Crabstik:1 Chocolatos:1 Sosis cocktail:1 Cikuwa:1 Dimsum:3,8,24500,Lunas
+inv-2930,2026-11-07,18:16,539,Sosis besar:1 Bola lobster:1 Dumpling ayam:2 Jamur kuping:3 Dimsum:1 Pilus:3 Sosis:1,12,28000,Lunas
+inv-2931,2026-11-07,18:17,540,Cikuwa:1 Cumi mekar:1 Jamur salju:1 Bolado:3 Mi kecil:1,7,23000,Lunas
+inv-2932,2026-11-07,18:41,541,Baso udang:3 Cikuwa:1 Jamur salju:1 Bakso jumbo:2 Bola lobster:1 Pilus:1,9,24500,Lunas
+inv-2933,2026-11-07,19:44,542,Baso udang:2 Cuangki:2 Gooday:1 Jamur salju:1,6,14500,Lunas
+inv-2934,2026-11-07,19:46,543,Cikuwa:1 Crabstik:1 Jamur kuping:2 Baso udang:2 Markuni:1,7,15000,Lunas
+inv-2935,2026-11-07,19:47,544,Ceker:1 Baso udang:2 Bola lobster:2,5,12000,Lunas
+inv-2936,2026-11-07,18:56,545,Baso udang:3 Cikuwa:1 Gooday:1 Cuangki:1 Kwetiaw:2 Telur:2,10,26000,Lunas
+inv-2937,2026-11-07,20:11,546,Bola lobster:1 Bolado:1 Baso udang:1 Jamur salju:1 Crabstik:2 Dumpling ayam:1 Sosis:3,10,26500,Lunas
+inv-2938,2026-11-07,20:12,547,Dumpling ayam:2 Cumi mekar:1 Es milo:1 Jamur salju:1 Dimsum:2,7,20000,Lunas
+inv-2939,2026-11-07,20:14,548,Baso udang:2 Cikuwa:2 Bola lobster:3 Pilus:1 Cireng isi:1 Tempura:1,10,23000,Lunas
+inv-2940,2026-11-07,20:15,549,Jamur salju:2 Krupuk:1 Mi kecil:1 Dumpling ayam:1 Bakso tahu:1,6,9000,Lunas
+inv-2941,2026-11-07,20:16,550,Cikuwa:1 Cumi mekar:1 Beng-beng:1 Tahu bakso:1 Crabstik:1 Markuni:1 Krupuk:1,7,19000,Lunas
+inv-2942,2026-11-07,20:17,551,Baso besar:1 Cikuwa:1 Bola lobster:1 Dumpling ayam:2 Cuangki:2,7,21000,Lunas
+inv-2943,2026-11-07,20:34,551,Cuangki:2 Dimsum:1 Jamur kuping:3 Stik salmon:1 Cireng isi:1 Bakso mercon:1 Tempura:1,10,21000,Lunas
+inv-2944,2026-11-07,20:34,552,Dumpling ayam:1 Markuni:1 Bakso sandwich:1 Baso besar:2 Dimsum:1 Krupuk:1,7,21500,Lunas
+inv-2945,2026-11-07,21:09,553,Baso udang:1 Bola lobster:1 Es teh:1 Bakso koin:1 Mi kecil:1,5,12500,Lunas
+inv-2946,2026-11-07,21:11,554,Baso udang:1 Cikuwa:1 Jamur salju:1 Cuangki:2 Bakso mercon:1 Stik salmon:1 Krupuk:1,8,16500,Lunas
+inv-2947,2026-11-07,21:31,555,Cuangki:2 Dumpling ayam:1 Jamur salju:1 Bakso mercon:2 Dimsum:1 Cikuwa:1,8,20500,Lunas
+inv-2948,2026-11-07,21:35,556,Cuangki:3 Dumpling ayam:2 Mi kecil:1,6,13000,Lunas
+inv-2949,2026-11-07,22:16,557,Kopi hitam:1 Es teh:2 Baso besar:1 Bolado:1 Crabstik:1 Sosis:1 Telur:2 Kwetiaw:1,10,35000,Lunas
+inv-2950,2026-11-07,23:15,558,Telur:1 Stik salmon:2 Fish roll:1 Cumi mekar:1 Baso besar:3 Bakso mercon:1 Kwetiaw:2 Pilus:1,12,35000,Lunas
+inv-2951,2026-11-08,11:42,559,Cikuwa:2 Crabstik besar:1 Sosis cocktail:1 Dumpling ayam:2 Telur:3 Jamur enoki:2,11,31500,Lunas
+inv-2952,2026-11-08,11:43,560,Bolado:1 Jamur enoki:1 Crabstik besar:2 Ceker:1 Cikuwa:3 Cireng isi:1,9,26000,Lunas
+inv-2953,2026-11-08,11:57,561,Dumpling ayam:1 Krupuk:2 Tahu bakso:1 Ceker:2 Markuni:3,9,14500,Lunas
+inv-2954,2026-11-08,12:01,562,Bolado:1 Dumpling ayam:1 Mi kecil:1 Fish roll:1 Cuangki:2 Kwetiaw:1 Crabstik:1 Stik salmon:1,9,22500,Lunas
+inv-2955,2026-11-08,12:03,563,Mi kecil:3 Sosis cocktail:2,5,10000,Lunas
+inv-2956,2026-11-08,12:38,564,Baso udang:1 Cuangki:1 Baso besar:1 Telur:2 Krupuk:2 Pilus:1,8,18000,Lunas
+inv-2957,2026-11-08,12:39,565,Crabstik besar:2 Dumpling ayam:1 Bola lobster:2 Cireng isi:3 Bakso tahu:1 Mi kecil:1,10,23000,Lunas
+inv-2958,2026-11-08,12:45,566,Dumpling ayam:2 Krupuk:2 Mi kecil:1 Beng-beng:1 Cireng isi:1 Bola lobster:1,8,20000,Lunas
+inv-2959,2026-11-08,12:55,567,Bolado:2 Dumpling ayam:1 Gooday:1 Sosis cocktail:1 Jamur kuping:1 Baso udang:2 Krupuk:1,9,28500,Lunas
+inv-2960,2026-11-08,12:58,568,Baso udang:2 Dumpling ayam:1 Cumi mekar:1 Dimsum:3 Markuni:1,8,19500,Lunas
+inv-2961,2026-11-08,13:01,569,Pilus:1 Baso udang:3 Sosis cocktail:1 Telur:2 Bakso tahu:1 Cireng:1,9,18500,Lunas
+inv-2962,2026-11-08,13:36,56,Baso udang:1 Bola lobster:1 Chocolatos:1 Telur:3 Mi besar:1,7,21000,Lunas
+inv-2963,2026-11-08,13:37,3,Baso udang:1 Cikuwa:1 Sosis besar:2 Stik salmon:3 Ceker:1,8,23000,Lunas
+inv-2964,2026-11-08,13:39,325,Bola lobster:1 Cumi mekar:1 Jamur salju:1 Cikuwa:3 Ceker mercon:1 Baso udang:3 Bakso tahu:1,11,28000,Lunas
+inv-2965,2026-11-08,13:41,570,Bola lobster:1 Crabstik besar:1 Sosis cocktail:1 Bolado:1 Ceker mercon:1 Dimsum:1 Baso besar:2,8,32500,Lunas
+inv-2966,2026-11-08,13:48,571,Baso udang:1 Cumi mekar:1 Dimsum:1 Sosis:1 Krupuk:1,5,10500,Lunas
+inv-2967,2026-11-08,13:49,572,Baso udang:2 Krupuk:2 Mi kecil:1 Cireng:1,6,8000,Lunas
+inv-2968,2026-11-08,13:50,573,Baso udang:1 Crabstik:1 Jamur salju:1 Bola lobster:1 Telur:2,6,15500,Lunas
+inv-2969,2026-11-08,14:06,574,Es jeruk:1 Crabstik:2,3,12000,Lunas
+inv-2970,2026-11-08,14:26,575,Tahu bakso:1 Bakso koin:1 Stik salmon:1 Crabstik:2,5,13000,Lunas
+inv-2971,2026-11-08,14:34,576,Baso udang:2 Cikuwa:1 Sosis:1 Dimsum:1,5,12000,Lunas
+inv-2972,2026-11-08,15:16,577,Bola lobster:1 Cumi mekar:1 Es jeruk:1 Jamur salju:1 Mi besar:1 Bakso mercon:1 Pilus:1,7,19000,Lunas
+inv-2973,2026-11-08,15:17,578,Baso udang:1 Bola lobster:1 Gooday:1 Jamur salju:1 Telur:1 Bakso jumbo:2 Markuni:1,8,25500,Lunas
+inv-2974,2026-11-08,15:18,579,Mi kecil:3 Sosis besar:1 Bakso mercon:1 Pilus:1 Markuni:1,7,13000,Lunas
+inv-2975,2026-11-08,15:19,580,Bola lobster:1 Dumpling ayam:1 Jamur salju:1 Telur:2 Crabstik:3 Stik salmon:1 Mi kecil:1 Pilus:1 Bakso tahu:1,12,27500,Lunas
+inv-2976,2026-11-08,15:20,581,Crabstik:1 Dumpling ayam:2 Gooday:1 Telur:3 Crabstik besar:1 Tempura:1,9,27000,Lunas
+inv-2977,2026-11-08,15:21,582,Bola lobster:1 Cireng:1 Kwetiaw:3 Sosis besar:1 Dumpling ayam:2 Stik salmon:1 Bakso tahu:1,10,24000,Lunas
+inv-2978,2026-11-08,16:02,583,Baso udang:1 Cikuwa:1 Tahu bakso:1 Crabstik besar:2 Jamur kuping:1 Sawi:1,7,16500,Lunas
+inv-2979,2026-11-08,16:03,584,Baso udang:1 Dumpling ayam:1 Chocolatos:1 Jamur salju:1 Crabstik besar:1 Mi besar:2 Krupuk:2,9,20500,Lunas
+inv-2980,2026-11-08,16:49,585,Pilus:2 Sawi:1 Odeng:1 Ceker:3 Telur:1 Bakso jumbo:1 Bola lobster:1 Baso udang:2 Krupuk:1,13,26000,Lunas
+inv-2981,2026-11-08,16:52,586,Jamur enoki:1 Sawi:2 Pilus:1 Capcin:1 Jamur salju:1 Crabstik besar:1 Bakso mercon:1 Baso udang:2 Markuni:1 Cikuwa:1,12,26500,Lunas
+inv-2982,2026-11-08,16:55,587,Ceker:2 Jamur enoki:1 Bakso tahu:1 Cikuwa:3 Bolado:1 Sawi:1 Dumpling ayam:1 Cireng:1,11,26000,Lunas
+inv-2983,2026-11-08,16:56,588,Jamur enoki:1 Sawi:2 Stik salmon:1 Dumpling ayam:2 Bakso mercon:2 Dimsum:1 Crabstik besar:1 Ceker:1 Sosis:2 Pilus:2,15,32000,Lunas
+inv-2984,2026-11-08,17:27,589,Telur puyuh:1 Jamur salju:1 Ceker:1 Sosis cocktail:1 Cireng isi:1 Pilus:1 Stik salmon:1 Cuangki:1,8,16000,Lunas
+inv-2985,2026-11-08,17:28,590,Crabstik:1 Cikuwa:1 Fish roll:1 Jamur kuping:1 Stik salmon:1 Bakso tahu:1,6,13500,Lunas
+inv-2986,2026-11-08,17:30,591,Jamur enoki:1 Fish roll:1 Beng-beng:1 Crabstik:1 Jamur kuping:3 Sosis:1,8,21500,Lunas
+inv-2987,2026-11-08,17:31,592,Stik salmon:1 Telur:3 Mi kecil:1 Bola lobster:1 Pilus:1,7,16000,Lunas
+inv-2988,2026-11-08,17:33,593,Sawi:2 Telur:1 Sosis:1 Mi kecil:1 Es teh:1 Krupuk:3 Cireng:1,10,16000,Lunas
+inv-2989,2026-11-08,17:34,594,Sawi:1 Telur:1 Sosis:1 Beng-beng:1 Jamur salju:1 Bakso mercon:1 Bakso tahu:2,8,18500,Lunas
+inv-2990,2026-11-08,17:35,595,Mi besar:1 Dumpling ayam:2 Gooday:1 Sosis:3,7,19000,Lunas
+inv-2991,2026-11-08,17:36,596,Mi besar:2 Markuni:1 Es teh:1,4,9000,Lunas
+inv-2992,2026-11-08,17:38,597,Dumpling ayam:2 Cuangki:3 Baso udang:1 Sawi:1,7,15000,Lunas
+inv-2993,2026-11-08,17:39,598,Jamur salju:2 Stik kepiting:1 Telur:1 Chocolatos:1 Cireng isi:3 Markuni:1,9,20500,Lunas
+inv-2994,2026-11-08,17:41,599,Baso udang:1 Dumpling ayam:1 Tahu bakso:1 Bakso mercon:2,5,13500,Lunas
+inv-2995,2026-11-08,17:42,600,Odeng:1 Cuangki:4 Tahu:1 Crabstik besar:2 Sawi:1 Mi kecil:1,10,18000,Lunas
+inv-2996,2026-11-08,18:28,601,Baso udang:2 Cikuwa:1 Jamur salju:1 Ceker:1 Markuni:2,7,12500,Lunas
+inv-2997,2026-11-08,18:29,602,Baso udang:2 Ceker:1 Crabstik besar:2 Jamur enoki:1 Sawi:1,7,15000,Lunas
+inv-2998,2026-11-08,18:35,603,Baso udang:3 Es nutrisari:1 Tahu bakso:1 Jamur kuping:1,6,14500,Lunas
+inv-2999,2026-11-08,18:47,604,Mi besar:1 Baso udang:1 Cireng isi:1 Mi kecil:1 Markuni:3,7,10000,Lunas
+inv-3000,2026-11-08,18:48,605,Jamur enoki:1 Mi kecil:1 Crabstik besar:1 Bola lobster:1 Mi besar:3 Cuangki:1 Pilus:1,9,18000,Lunas
+inv-3001,2026-11-08,18:49,606,Jamur enoki:1 Sawi:1 Telur:1 Bakso koin:1 Kwetiaw:1 Cireng isi:1 Cuangki:1,7,14500,Lunas
+inv-3002,2026-11-08,18:50,607,Mi kecil:2 Sosis:1 Baso udang:1,4,6000,Lunas
+inv-3003,2026-11-08,18:56,608,Baso udang:5 Cireng:2 Chocolatos:1 Cumi mekar:1 Mi besar:1 Markuni:1,11,22500,Lunas
+inv-3004,2026-11-08,18:57,609,Baso udang:2 Cikuwa:1 Bola lobster:2 Sosis:1 Tempura:1,7,16000,Lunas
+inv-3005,2026-11-08,19:32,610,Baso besar:1 Jamur salju:1 Bakso koin:1 Cikuwa:2 Tempura:1 Pilus:1,7,17000,Lunas
+inv-3006,2026-11-08,19:33,611,Cireng:1 Cikuwa:1 Cuangki:1 Capcin:1 Crabstik besar:2,6,18000,Lunas
+inv-3007,2026-11-08,21:50,612,Ceker:3 Mi kecil:3 Telur:1 Jamur salju:1,8,13500,Lunas
+inv-3008,2026-11-09,16:06,613,Fish roll:1 Telur:1 Bakso tahu:1 Jamur salju:1 Tempura:2 Bakso mercon:1,7,13000,Lunas
+inv-3009,2026-11-09,16:07,614,Fish roll:1 Telur:1 Bakso tahu:1 Stik salmon:2 Mi kecil:3,8,13500,Lunas
+inv-3010,2026-11-09,16:08,615,Bola lobster:1 Bola mie:1 Mi besar:2 Krupuk:1,5,13000,Lunas
+inv-3011,2026-11-09,16:08,616,Bakso tahu:1 Bakso 2k:1 Jamur salju:1 Cikuwa:3,6,13500,Lunas
+inv-3012,2026-11-09,16:10,617,Jamur enoki:1 Dumpling ayam:1 Bakso mercon:1 Crabstik:1 Sawi:1,5,12000,Lunas
+inv-3013,2026-11-09,16:13,618,Sawi:2 Mi kecil:1 Dumpling ayam:1 Markuni:1 Pilus:1,6,8000,Lunas
+inv-3014,2026-11-09,16:49,619,Mi besar:1 Cuangki:1 Sosis:1 Crabstik besar:2 Baso udang:2 Bolado:2,9,26000,Lunas
+inv-3015,2026-11-09,16:50,620,Mi besar:1 Cuangki:1 Jamur enoki:1 Bakso sandwich:1 Crabstik besar:1 Sawi:1,6,13500,Lunas
+inv-3016,2026-11-09,13:12,621,Jamur enoki:1 Mi kecil:1 Sosis cocktail:1 Sosis:2 Cikuwa:1 Sawi:1 Markuni:1,8,15500,Lunas
+inv-3017,2026-11-09,17:15,622,Jamur enoki:1 Telur:3 Cuangki:2 Bakso tahu:1,7,16000,Lunas
+inv-3018,2026-11-09,17:16,623,Jamur enoki:1 Sawi:1 Telur:1 Jamur salju:1 Dumpling ayam:1 Krupuk:2,7,12500,Lunas
+inv-3019,2026-11-09,17:29,624,Pilus:1 Sawi:1 Jamur salju:1 Telur:1 Fish roll:1 Cikuwa:3 Dumpling ayam:2 Kwetiaw:1,11,26000,Lunas
+inv-3020,2026-11-09,17:32,625,Pilus:1 Sawi:1 Jamur salju:2 Telur:1 Crabstik:2 Bolado:1 Cikuwa:2 Tempura:1,11,26000,Lunas
+inv-3021,2026-11-09,17:35,626,Tempura:2 Cumi mekar:1 Sosis besar:1 Telur:1 Crabstik:3 Bakso tahu:2 Pilus:1,11,24500,Lunas
+inv-3022,2026-11-09,17:36,627,Baso udang:2 Dumpling ayam:1 Cikuwa:1,4,10000,Lunas
+inv-3023,2026-11-09,17:42,628,Odeng:1 Sosis:1 Fish roll:1 Baso besar:1 Bakso mercon:1 Krupuk:2 Pilus:1,8,16500,Lunas
+inv-3024,2026-11-09,17:52,629,Sawi:2 Tempura:1 Telur:1 Bolado:1 Bakso mercon:2 Cuangki:1 Cikuwa:2 Crabstik besar:1 Stik salmon:1,12,30000,Lunas
+inv-3025,2026-11-09,18:23,630,Cumi mekar:1 Gooday:1 Bakso sandwich:1 Sosis besar:2 Markuni:1 Jamur enoki:1 Pilus:1,8,25000,Lunas
+inv-3026,2026-11-09,18:25,631,Sawi:1 Sosis:1 Baso udang:1 Fish roll:1 Cuangki:2 Jamur kuping:2 Cireng:1,9,16500,Lunas
+inv-3027,2026-11-09,18:54,632,Sawi:2 Telur:1 Jamur enoki:1 Bakso mercon:3 Dumpling ayam:1 Tempura:1,9,20000,Lunas
+inv-3028,2026-11-09,18:56,633,Baso udang:2 Cireng:2 Bola lobster:1 Sosis:2 Kwetiaw:1 Sawi:3,11,18000,Lunas
+inv-3029,2026-11-09,18:58,634,Cuangki:2 Fish roll:1 Mi kecil:1 Markuni:2 Bola lobster:1,7,12500,Lunas
+inv-3030,2026-11-09,19:00,635,Baso udang:1 Bola lobster:1 Jamur salju:1 Cikuwa:2,5,12500,Lunas
+inv-3031,2026-11-09,19:02,636,Bola lobster:1 Crabstik:1 Cumi mekar:1 Chocolatos:1 Sosis cocktail:1 Crabstik besar:3 Pilus:1,9,27000,Lunas
+inv-3032,2026-11-09,19:03,637,Jamur enoki:1 Jamur kuping:1 Jamur salju:1 Dumpling ayam:3 Telur:2 Crabstik:1,9,23500,Lunas
+inv-3033,2026-11-09,19:03,638,Dumpling ayam:3 Jamur enoki:1 Tahu bakso:1 Crabstik besar:1,6,16500,Lunas
+inv-3034,2026-11-09,20:05,639,Jamur enoki:1 Mi besar:1 Sosis cocktail:1 Bolado:1 Bakso mercon:1 Cireng isi:1,6,17500,Lunas
+inv-3035,2026-11-09,20:08,640,Jamur enoki:1 Jamur salju:1 Bakso sandwich:1 Cuangki:3 Jamur kuping:2 Markuni:1,9,18000,Lunas
+inv-3036,2026-11-09,20:10,641,Jamur enoki:1 Jamur salju:1 Dimsum:1 Baso udang:3 Ceker:2 Krupuk:1,9,17500,Lunas
+inv-3037,2026-11-09,21:15,642,Jamur salju:2 Jamur enoki:1 Baso udang:1 Bakso mercon:2 Mi besar:1 Bakso tahu:1,8,16000,Lunas
+inv-3038,2026-11-10,11:37,643,Ceker:1 Dumpling ayam:3 Mi kecil:1 Bola lobster:1,6,15000,Lunas
+inv-3039,2026-11-10,13:48,644,Baso udang:1 Cumi mekar:1 Sosis cocktail:1 Kwetiaw:3 Cireng isi:1 Mi kecil:1,8,17000,Lunas
+inv-3040,2026-11-10,14:14,645,Cuangki:2 Jamur enoki:1 Cikuwa:1 Dumpling ayam:2 Sosis:1,7,17000,Lunas
+inv-3041,2026-11-10,14:22,646,Cuangki:2 Jamur enoki:1 Jamur salju:1 Bakso jumbo:1 Ceker:3 Cikuwa:2 Dimsum:1,11,27500,Lunas
+inv-3042,2026-11-10,14:24,647,Baso udang:1 Cikuwa:1 Jamur salju:1 Crabstik besar:2 Sosis besar:2 Mi besar:1 Bola lobster:1,9,27500,Lunas
+inv-3043,2026-11-10,15:21,648,Crabstik:2 Cumi mekar:1 Kwetiaw:1 Dimsum:2 Baso udang:1 Bakso tahu:1,8,19500,Lunas
+inv-3044,2026-11-10,15:57,649,Cumi mekar:1 Dumpling ayam:1 Cikuwa:1 Dimsum:3 Stik salmon:1 Bola lobster:1 Sawi:1,9,23500,Lunas
+inv-3045,2026-11-10,16:26,650,Crabstik:1 Cumi mekar:2 Crabstik besar:1 Cuangki:2,6,15000,Lunas
+inv-3046,2026-11-10,16:59,651,Crabstik:1 Cuangki:4 Jamur salju:1 Bola lobster:1,7,15500,Lunas
+inv-3047,2026-11-10,17:00,652,Baso udang:2 Bola lobster:1 Chocolatos:1 Cikuwa:1 Tempura:1 Krupuk:1,7,17000,Lunas
+inv-3048,2026-11-10,17:01,517,Baso udang:2 Cireng:2 Bola lobster:1 Gooday:1,6,14000,Lunas
+inv-3049,2026-11-10,17:11,653,Sawi:2 Telur:1 Bola lobster:1 Ceker:1 Jamur enoki:2 Tempura:1,8,15000,Lunas
+inv-3050,2026-11-10,17:13,654,Sawi:1 Cuangki:1 Telur:1 Gooday:1 Jamur salju:1 Mi kecil:3 Markuni:2,10,17500,Lunas
+inv-3051,2026-11-10,17:18,655,Ceker:2 Cuangki:2 Dumpling ayam:1 Jamur salju:1 Crabstik:2 Cireng:1,9,19500,Lunas
+inv-3052,2026-11-10,17:26,656,Baso udang:2 Cuangki:3 Jamur enoki:1 Krupuk:1 Bakso tahu:1,8,14000,Lunas
+inv-3053,2026-11-10,18:43,657,Ceker:2 Cuangki:2 Krupuk:2 Mi kecil:3,9,13000,Lunas
+inv-3054,2026-11-10,18:44,658,Bola lobster:1 Cumi mekar:1 Sosis cocktail:1 Dumpling ayam:2 Dimsum:1,6,18000,Lunas
+inv-3055,2026-11-10,18:46,659,Baso udang:1 Cumi mekar:1 Tahu bakso:1 Dumpling ayam:2,5,13000,Lunas
+inv-3056,2026-11-10,18:48,660,Baso udang:1 Crabstik besar:1 Sosis cocktail:1 Dimsum:2 Cikuwa:2 Bakso mercon:3,10,29500,Lunas
+inv-3057,2026-11-10,18:57,661,Baso udang:2 Cumi mekar:1 Cikuwa:2 Crabstik besar:2,7,18500,Lunas
+inv-3058,2026-11-10,19:15,662,Bola lobster:1 Cikuwa:1 Cumi mekar:1 Mi besar:3 Kwetiaw:1 Jamur kuping:2,9,20500,Lunas
+inv-3059,2026-11-10,19:47,663,Bakso mercon:1 Krupuk:2 Mi besar:2 Jamur enoki:2 Sawi:3 Pilus:1,11,17000,Lunas
+inv-3060,2026-11-10,19:48,664,Seblak:3,3,30000,Lunas
+inv-3061,2026-11-10,19:57,665,Baso udang:2 Bola lobster:1 Sosis cocktail:1 Cikuwa:2 Bakso jumbo:2 Jamur enoki:1 Baso besar:2,11,38500,Lunas
+inv-3062,2026-11-10,20:15,666,Cuangki:7 Baso udang:1 Dimsum:2 Bola lobster:1 Mi besar:1,12,27000,Lunas
+inv-3063,2026-11-10,20:16,667,Bebek:1 Cuangki:6 Es milo:1 Jamur salju:1 Sawi:3,12,24500,Lunas
+inv-3064,2026-11-10,20:35,668,Baso udang:2 Cikuwa:1 Mi besar:1 Baso besar:2 Crabstik:1,7,22000,Lunas
+inv-3065,2026-11-10,20:36,669,Ceker:1 Cuangki:1 Crabstik:1 Cumi mekar:1 Baso udang:1 Jamur kuping:2 Cireng:2 Bakso tahu:2 Mi kecil:1,12,20500,Lunas
+inv-3066,2026-11-10,20:37,670,Cikuwa:1 Cuangki:3 Capcin:1 Bola lobster:2 Jamur enoki:1,8,23000,Lunas
+inv-3067,2026-11-10,20:39,671,Cikuwa:1 Cuangki:3 Cumi mekar:1 Jamur salju:1 Pilus:2,8,15000,Lunas
+inv-3068,2026-11-10,20:59,672,Baso udang:2 Cumi mekar:1 Es susu:1 Ceker mercon:2 Cikuwa:3 Jamur enoki:1,10,31500,Lunas
+inv-3069,2026-11-10,21:00,673,Baso udang:2 Bola lobster:1 Es nutrisari:1 Bakso sandwich:1 Ceker mercon:1 Crabstik besar:1 Telur:1 Mi kecil:2,10,27500,Lunas
+inv-3070,2026-11-11,16:13,674,Cikuwa:1 Crabstik besar:1 Jamur salju:1 Jamur kuping:1,4,9500,Lunas
+inv-3071,2026-11-11,16:13,674,Baso udang:1 Cumi mekar:2 Jamur salju:1 Pilus:1,5,9500,Lunas
+inv-3072,2026-11-11,16:20,675,Baso udang:1 Cumi mekar:1 Bakso sandwich:1 Bakso mercon:2 Sawi:1 Telur:1,7,18000,Lunas
+inv-3073,2026-11-11,16:31,676,Jamur kuping:1 Kwetiaw:1 Dumpling ayam:1 Telur:2 Bakso mercon:3 Jamur enoki:2 Crabstik:1 Sosis:1,12,31000,Lunas
+inv-3074,2026-11-11,17:48,677,Baso udang:2 Crabstik:1 Kwetiaw:1 Ceker mercon:1 Telur:2 Bola lobster:2 Krupuk:1 Jamur enoki:2,12,31000,Lunas
+inv-3075,2026-11-11,18:06,678,Dumpling ayam:2 Crabstik besar:1 Gooday:1 Crabstik:1 Bakso mercon:3 Bola lobster:1 Cireng isi:2 Krupuk:1,12,34000,Lunas
+inv-3076,2026-11-11,18:07,679,Dumpling ayam:2 Es krim:2 Bola lobster:3 Sawi:2 Krupuk:1,10,28000,Lunas
+inv-3077,2026-11-11,18:12,680,Baso udang:1 Bola lobster:1 Bolado:1 Sosis:1 Crabstik:1 Cireng:1 Stik salmon:1,7,18000,Lunas
+inv-3078,2026-11-11,18:58,681,Cikuwa:1 Cuangki:1 Kornet:1 Jamur salju:1 Crabstik besar:1 Baso udang:2,7,18500,Lunas
+inv-3079,2026-11-11,18:59,682,Jamur enoki:1 Dumpling ayam:1 Sosis cocktail:1 Cuangki:3 Jamur kuping:3 Tempura:2,11,22500,Lunas
+inv-3080,2026-11-11,19:47,683,Dumpling ayam:1 Fish roll:1 Sosis cocktail:1 Baso besar:1 Sosis:1 Dimsum:2 Pilus:1,8,23000,Lunas
+inv-3081,2026-11-11,19:49,684,Cikuwa:1 Dumpling ayam:3 Jamur salju:1 Crabstik:3 Cuangki:1 Bakso mercon:2 Dimsum:2 Krupuk:1,14,37500,Lunas
+inv-3082,2026-11-11,20:41,684,Dumpling ayam:2 Fish roll:1 Mi kecil:1 Es susu:1 Baso besar:1 Bakso mercon:2 Crabstik besar:1 Bola lobster:2 Krupuk:2 Pilus:1 Sawi:1,15,37500,Lunas
+inv-3083,2026-11-11,20:41,685,Dumpling ayam:2 Jamur kuping:1 Es milo:1 Jamur salju:1,5,13500,Lunas
+inv-3084,2026-11-11,20:53,11,Baso udang:2 Bola lobster:1 Tahu bakso:1 Jamur enoki:2 Kwetiaw:1 Sawi:2,9,17500,Lunas
+inv-3085,2026-11-11,20:54,686,Baso udang:1 Cikuwa:1 Dumpling ayam:1 Sosis:1 Cireng isi:1 Kwetiaw:3 Jamur enoki:1 Sawi:1,10,21000,Lunas
+inv-3086,2026-11-11,20:55,687,Baso udang:2 Cikuwa:2 Ceker:1 Dimsum:1 Sosis besar:1 Cireng isi:1 Jamur enoki:1 Stik salmon:2 Markuni:1,12,29000,Lunas
+inv-3087,2026-11-11,21:45,686,Cuangki:7 Dumpling ayam:2 Tempura:1,10,21000,Lunas
+inv-3088,2026-11-11,21:48,688,Jamur kuping:2 Jamur enoki:1 Kwetiaw:1 Dumpling ayam:1 Cuangki:1 Mi kecil:1,7,14000,Lunas
+inv-3089,2026-11-12,17:06,689,Baso udang:1 Cikuwa:1 Es susu:1 Dumpling ayam:2 Telur:2 Mi kecil:1 Krupuk:2,10,24000,Lunas
+inv-3090,2026-11-12,,690,Krupuk:1 Otak-otak singapore:1 Kwetiaw:2 Bakso mercon:2 Mi besar:2 Cuangki:3,11,25000,Lunas
+inv-3091,2026-11-12,17:06,691,Cikuwa:1 Sosis besar:1 Jamur enoki:1 Sosis:1 Jamur kuping:3 Kwetiaw:1 Cuangki:1 Cireng:3,12,25000,Lunas
+inv-3092,2026-11-12,18:45,692,Gooday:1 Baso besar:1 Cuangki:1 Crabstik:3 Kwetiaw:2,8,25000,Lunas
+inv-3093,2026-11-12,18:46,693,Gooday:1 Fish roll:2 Crabstik besar:1 Ceker:2 Bola lobster:2 Cireng isi:1 Bakso tahu:1,10,26000,Lunas
+inv-3094,2026-11-12,18:47,694,Baso udang:4 Bolado:1 Ceker:3 Kwetiaw:2 Mi besar:1 Bakso mercon:2 Sawi:3 Stik salmon:1,17,36000,Lunas
+inv-3095,2026-11-12,18:48,695,Baso besar:2 Cikuwa:1 Cireng isi:1 Bakso mercon:1 Dimsum:3 Baso udang:1 Dumpling ayam:1 Ceker:1 Sosis:1,12,36000,Lunas
+inv-3097,2026-11-12,18:49,696,Dumpling ayam:1 Krupuk:1 Bakso sandwich:1 Ceker:1 Cikuwa:1 Cireng:2,7,14500,Lunas
+inv-3098,2026-11-12,18:51,697,Dumpling ayam:1 Krupuk:3 Jamur salju:1 Sosis:2 Jamur enoki:2 Pilus:1,10,16500,Lunas
+inv-3099,2026-11-12,19:19,698,Krupuk:1 Mi bihun:2 Telur:1 Mi besar:1 Cuangki:1,6,12000,Lunas
+inv-3100,2026-11-12,19:20,699,Baso udang:1 Dumpling ayam:2 Cikuwa:1 Jamur enoki:1 Cireng:1,6,14000,Lunas
+inv-3101,2026-11-12,19:22,700,Bola lobster:1 Cuangki:4 Bakso sandwich:1,6,14500,Lunas
+inv-3102,2026-11-12,19:24,701,Cikuwa:1 Bola lobster:1 Jamur enoki:2 Bakso jumbo:3,7,25000,Lunas
+inv-3103,2026-11-12,19:42,702,Sawi:1 Mi kecil:1 Crabstik besar:1 Sosis:2 Dumpling ayam:1,6,12000,Lunas
+inv-3104,2026-11-12,19:45,703,Sawi:1 Telur:1 Kwetiaw:1 Tahu bakso:1 Sosis:1 Jamur kuping:1 Markuni:1 Pilus:1,8,14500,Lunas
+inv-3105,2026-11-12,19:52,704,Sawi:1 Tahu:1 Telur:1 Baso besar:2 Cuangki:1 Dumpling ayam:1 Krupuk:3 Cireng:1,11,24000,Lunas
+inv-3106,2026-11-12,19:54,705,Jamur enoki:1 Jamur kuping:1 Telur:3 Stik salmon:1 Cireng isi:2 Baso udang:1,9,21000,Lunas
+inv-3107,2026-11-12,20:57,243,Baso udang:1 Cuangki:2 Cireng isi:3 Sawi:2,8,14000,Lunas
+inv-3108,2026-11-12,20:58,243,Baso udang:4 Cuangki:1 Mi kecil:1 Cireng:1,7,12000,Lunas
+inv-3109,2026-11-12,20:59,243,Baso udang:1 Cuangki:2 Jamur salju:1 Krupuk:3 Kwetiaw:1,8,12500,Lunas
+inv-3110,2026-11-13,11:49,522,Baso udang:2 Cikuwa:1 Bakso jumbo:2 Crabstik:1 Crabstik besar:2 Cuangki:1,9,28000,Lunas
+inv-3111,2026-11-13,11:50,522,Beng-beng:1 Cikuwa:2 Bakso jumbo:2 Telur:1 Mi kecil:3,9,28000,Lunas
+inv-3112,2026-11-13,11:52,706,Baso udang:1 Bola lobster:1 Sosis besar:1 Bolado:2 Dimsum:1 Jamur enoki:1,7,25000,Lunas
+inv-3113,2026-11-13,11:58,707,Cikuwa:1 Cumi mekar:1 Bakso koin:1 Sosis:3 Telur:1 Ceker:3 Mi kecil:2,12,25000,Lunas
+inv-3114,2026-11-13,12:22,655,Jamur enoki:1 Jamur shimeji:1 Bakso koin:1 Sosis:1 Mi besar:2 Bakso mercon:1 Crabstik:1 Ceker:3 Jamur kuping:1,12,26500,Lunas
+inv-3115,2026-11-13,13:34,708,Baso udang:2 Cikuwa:1 Bakso sandwich:1 Crabstik:3 Stik salmon:2,9,23500,Lunas
+inv-3116,2026-11-13,14:08,709,Gooday:2,2,10000,Lunas
+inv-3117,2026-11-13,14:09,710,Seblak:2 Es teh:2,4,28000,Lunas
+inv-3118,2026-11-13,14:22,711,Dumpling ayam:2 Jamur enoki:1 Jamur kuping:1 Cuangki:2 Ceker:1 Kwetiaw:2 Sawi:1,10,21000,Lunas
+inv-3119,2026-11-13,14:23,712,Baso udang:1 Dumpling ayam:2 Bakso mercon:2 Crabstik besar:2,7,20000,Lunas
+inv-3120,2026-11-13,15:32,713,Baso udang:2 Jamur enoki:1 Dimsum:2 Bolado:2 Jamur kuping:1 Bakso tahu:3,11,27000,Lunas
+inv-3121,2026-11-13,15:35,714,Jamur enoki:1 Krupuk:1 Mi kecil:1 Sosis besar:2 Stik salmon:2 Cireng:1 Cireng isi:2,10,23000,Lunas
+inv-3122,2026-11-13,15:36,715,Baso udang:5 Cikuwa:2 Jamur enoki:1 Baso besar:3 Jamur kuping:1,12,35000,Lunas
+inv-3123,2026-11-13,15:37,715,Jamur enoki:1 Mi besar:1 Dimsum:1 Bakso mercon:2 Jamur kuping:3 Baso besar:2 Cikuwa:1 Mi kecil:3,14,35000,Lunas
+inv-3124,2026-11-13,16:40,716,Ekor udang:3 Krupuk:1 Mi kecil:1,5,14000,Lunas
+inv-3125,2026-11-13,16:41,717,Bola lobster:1 Dumpling ayam:1 Fish roll:1 Jamur kuping:1,4,10500,Lunas
+inv-3126,2026-11-13,17:14,718,Dumpling ayam:1 Cumi mekar:1 Mi besar:3 Sosis:1 Jamur kuping:1,7,15500,Lunas
+inv-3127,2026-11-13,17:15,719,Cuangki:2 Dumpling ayam:2 Jamur kuping:2,6,14000,Lunas
+inv-3128,2026-11-13,18:22,720,Mi kecil:2 Sosis cocktail:3 Bakso koin:1 Baso udang:3 Sawi:1,10,22000,Lunas
+inv-3129,2026-11-13,18:23,721,Dumpling ayam:4 Krupuk:1 Mi kecil:1 Bakso tahu:1 Pilus:1 Cireng:1,9,17000,Lunas
+inv-3130,2026-11-13,18:23,722,Cuangki:4 Mi besar:2 Sawi:1 Ceker:2,9,17000,Lunas
+inv-3131,2026-11-13,18:24,723,Markuni:1 Sosis cocktail:2 Crabstik:1 Dimsum:1 Crabstik besar:1,6,17000,Lunas
+inv-3132,2026-11-13,18:34,724,Baso udang:2 Cikuwa:1 Bakso mercon:3 Bakso tahu:2 Mi besar:1,9,20000,Lunas
+inv-3133,2026-11-13,18:46,725,Baso udang:1 Bolado:1 Es nutrisari:1 Jamur salju:1 Bola lobster:2 Telur:1,7,21500,Lunas
+inv-3134,2026-11-13,18:46,726,Crabstik besar:1 Crabstik:1 Bakso sandwich:1 Ceker mercon:2 Bakso tahu:3,8,22500,Lunas
+inv-3135,2026-11-13,18:55,727,Jasuke:2 Krupuk:1 Cumi mekar:1,4,13500,Lunas
+inv-3136,2026-11-13,18:59,728,Baso udang:2 Krupuk:3 Bola lobster:2 Crabstik:1 Cuangki:1,9,18000,Lunas
+inv-3137,2026-11-13,18:59,729,Baso udang:2 Cikuwa:1 Cuangki:1 Mi besar:1,5,11000,Lunas
+inv-3138,2026-11-13,19:26,245,Baso udang:2 Cikuwa:1 Gooday:1 Fish roll:1 Bola lobster:1 Jamur kuping:2 Mi kecil:1,9,22500,Lunas
+inv-3139,2026-11-13,19:27,245,Baso udang:2 Bolado:1 Tahu bakso:1 Telur:1 Cireng isi:3 Kwetiaw:1,9,22500,Lunas
+inv-3140,2026-11-13,19:45,21,Baso udang:2 Bola lobster:1 Bolado:1 Sosis besar:2 Mi kecil:2 Bakso tahu:1,9,25000,Lunas
+inv-3141,2026-11-13,19:47,730,Baso udang:2 Crabstik besar:1 Beng-beng:1 Jamur enoki:1,5,15000,Lunas
+inv-3142,2026-11-13,19:48,69,Bolado:1 Cikuwa:2 Crabstik:1 Gooday:1 Ceker:2 Crabstik besar:1 Dumpling ayam:3 Pilus:1,12,36000,Lunas
+inv-3143,2026-11-13,20:22,229,Bola lobster:1 Cikuwa:1 Bolado:1 Telur:3 Dumpling ayam:2 Cuangki:1,9,28000,Lunas
+inv-3144,2026-11-13,20:23,731,Cumi mekar:2 Cuangki:1 Cireng isi:2 Bola lobster:2,7,17000,Lunas
+inv-3145,2026-11-13,20:50,732,Gooday:4 Seblak:1,5,30000,Lunas
+inv-3146,2026-11-13,20:56,733,Baso udang:1 Cikuwa:1 Sosis cocktail:1 Mi besar:3 Telur:1 Bakso mercon:1 Krupuk:1,9,21500,Lunas
+inv-3147,2026-11-13,20:23,734,Baso udang:3 Cireng:1 Telur:1 Jamur kuping:2 Mi kecil:1 Markuni:1,9,16000,Lunas
+inv-3148,2026-11-13,21:19,735,Cireng:1 Bola lobster:1 Ceker mercon:2 Jamur kuping:2 Mi besar:1 Baso udang:1,8,22000,Lunas
+inv-3149,2026-11-13,21:22,736,Baso udang:2 Cireng:1 Es nutrisari:1 Fish roll:1 Ceker:2 Tempura:1,8,16500,Lunas
+inv-3150,2026-11-13,21:23,737,Crabstik:1 Otak-otak singapore:1 Tahu:1 Es teh:1,4,12000,Lunas
+inv-3151,2026-11-13,21:26,738,Seblak:2,2,20000,Lunas
+inv-3152,2026-11-13,21:27,739,Bola lobster:1 Jamur enoki:1 Baso besar:1 Mi kecil:1 Sawi:1 Pilus:2 Markuni:1,8,15000,Lunas
+inv-3153,2026-11-13,21:28,740,Baso udang:1 Cikuwa:1 Es susu:1 Cumi mekar:1 Bakso jumbo:2 Tempura:1 Sosis:1,8,24500,Lunas
+inv-3154,2026-11-13,21:41,741,Cuangki:2 Telur:1 Sosis:1 Cumi mekar:1 Sosis besar:2 Bakso mercon:2,9,27500,Lunas
+inv-3155,2026-11-13,21:46,102,Cuangki:3 Cireng:1 Otak-otak singapore:1 Sosis cocktail:1 Sosis:2 Cikuwa:1 Crabstik:3 Pilus:1,13,31500,Lunas
+inv-3156,2026-11-14,13:00,742,Cuangki:2 Krupuk:1 Cireng:3,6,8000,Lunas
+inv-3157,2026-11-14,13:02,743,Baso udang:1 Gooday:1 Jamur salju:1 Cuangki:2 Crabstik:1 Dimsum:1 Cireng:1 Sawi:1,9,20500,Lunas
+inv-3158,2026-11-14,13:04,744,Baso udang:2 Dumpling ayam:1 Cireng isi:3 Ceker:2 Jamur kuping:2 Sosis:3 Kwetiaw:1 Bakso tahu:1,15,30000,Lunas
+inv-3159,2026-11-14,13:05,745,Crabstik:1 Cikuwa:1 Cumi mekar:1 Jamur salju:1 Bola lobster:1 Sawi:2,7,15000,Lunas
+inv-3160,2026-11-14,13:26,746,Baso udang:2 Cumi mekar:1 Bakso sandwich:1 Cireng:1,5,11000,Lunas
+inv-3161,2026-11-14,13:38,747,Baso udang:2 Dumpling ayam:1 Gooday:1 Jamur salju:1,5,13500,Lunas
+inv-3162,2026-11-14,13:42,748,Dumpling ayam:2 Cuangki:4 Cikuwa:3 Bakso mercon:1 Crabstik:1 Pilus:1,12,30000,Lunas
+inv-3163,2026-11-14,14:54,749,Bola lobster:1 Bolado:1 Jamur enoki:1 Jamur salju:1 Dimsum:1 Bakso mercon:2 Sosis besar:2 Markuni:1 Pilus:2,12,33500,Lunas
+inv-3164,2026-11-14,14:55,750,Bolado:1 Dumpling ayam:2 Es susu:1 Bola lobster:3 Jamur kuping:1,8,26000,Lunas
+inv-3165,2026-11-14,16:28,751,Baso udang:2 Fish roll:1 Chocolatos:1 Crabstik:1 Stik salmon:1 Cireng isi:1 Pilus:1,8,19500,Lunas
+inv-3166,2026-11-14,16:31,752,Bolado:1 Cikuwa:1 Cumi mekar:1 Es jeruk:1 Bakso sandwich:1 Bola lobster:2 Tempura:1,8,27000,Lunas
+inv-3167,2026-11-14,17:01,519,Cikuwa:1 Cumi mekar:1 Fish roll:1 Telur:3 Stik salmon:1 Crabstik:1 Mi kecil:2 Cuangki:1,11,26000,Lunas
+inv-3168,2026-11-14,17:02,753,Seblak:1 Es teh:4,5,26000,Lunas
+inv-3169,2026-11-14,17:03,754,Dumpling ayam:1 Fish roll:1 Sosis cocktail:1 Bakso mercon:1 Baso besar:1 Mi besar:1 Krupuk:3,9,22000,Lunas
+inv-3170,2026-11-14,18:33,755,Krupuk:2 Mi besar:1 Mi kecil:1 Es teh:1,5,9000,Lunas
+inv-3171,2026-11-14,18:34,756,Baso udang:1 Cikuwa:1 Bakso tahu:3 Kwetiaw:1,6,10000,Lunas
+inv-3172,2026-11-14,18:41,96,Jamur enoki:1 Cuangki:1 Gooday:1 Bakso sandwich:1 Telur:3 Baso udang:1 Kwetiaw:1,9,25500,Lunas
+inv-3173,2026-11-14,18:42,96,Cuangki:4 Dumpling ayam:1 Gooday:1 Jamur salju:1,7,17500,Lunas
+inv-3174,2026-11-14,18:43,96,Jamur enoki:1 Cumi mekar:1 Bakso koin:1 Telur:3 Jamur kuping:1 Sawi:2 Stik salmon:1 Pilus:1,11,23000,Lunas
+inv-3175,2026-11-14,19:06,742,Baso udang:1 Cireng:1 Bola lobster:1 Chocolatos:1 Bakso jumbo:2,6,21000,Lunas
+inv-3176,2026-11-14,19:06,757,Dumpling ayam:2 Jamur salju:1 Bakso koin:1,4,10000,Lunas
+inv-3177,2026-11-14,19:08,758,Baso udang:1 Cikuwa:1 Sosis besar:2 Dumpling ayam:1 Mi kecil:2,7,20000,Lunas
+inv-3178,2026-11-14,19:30,759,Baso udang:2 Crabstik besar:1 Crabstik:2 Cireng isi:3 Bakso tahu:1,9,20000,Lunas
+inv-3179,2026-11-14,19:31,760,Baso udang:1 Ceker:1 Es teh:1 Cumi mekar:1 Cireng:3,7,13500,Lunas
+inv-3180,2026-11-14,20:02,761,Cumi mekar:3 Sosis:1,4,9500,Lunas
+inv-3181,2026-11-14,20:09,762,Dumpling ayam:1 Jamur salju:1 Mi kecil:1 Baso udang:1 Mi besar:1,5,9500,Lunas
+inv-3182,2026-11-14,20:11,763,Baso udang:3 Crabstik besar:1 Chocolatos:1 Bakso mercon:1 Krupuk:1,7,18000,Lunas
+inv-3183,2026-11-14,21:15,764,Jamur enoki:1 Jamur salju:1 Cuangki:3 Bakso jumbo:2 Baso besar:1 Cikuwa:2 Crabstik besar:1 Baso udang:2 Cireng:1,14,38500,Lunas
+inv-3184,2026-11-14,22:15,765,Beng-beng:2,2,12000,Lunas
+inv-3185,2026-11-15,11:25,766,Baso udang:1 Crabstik:1 Bola lobster:2 Tempura:1 Sawi:1,6,13000,Lunas
+inv-3186,2026-11-15,11:26,767,Ceker:1 Dumpling ayam:1 Dimsum:2 Baso udang:2 Cireng:2 Mi besar:1 Tempura:1,10,20000,Lunas
+inv-3187,2026-11-15,16:25,768,Baso udang:1 Dumpling ayam:1 Es susu:1 Cikuwa:1 Jamur enoki:2 Ceker mercon:1 Stik salmon:1 Ceker:1 Cireng:1,10,26000,Lunas
+inv-3188,2026-11-15,11:54,769,Baso udang:2 Cikuwa:1 Dimsum:2 Bakso mercon:1 Telur:1 Cuangki:2 Sosis:1,10,25000,Lunas
+inv-3189,2026-11-15,13:17,470,Dumpling ayam:2 Mi besar:1 Cikuwa:3 Bola lobster:2 Markuni:1,9,24000,Lunas
+inv-3190,2026-11-15,13:19,347,Baso udang:2 Cikuwa:1 Bakso mercon:2 Bola lobster:1 Ceker:2,8,20000,Lunas
+inv-3191,2026-11-15,13:49,770,Baso udang:2 Cikuwa:1 Baso besar:1 Stik salmon:2 Bola lobster:2 Jamur enoki:3 Kwetiaw:1,12,30000,Lunas
+inv-3192,2026-11-15,14:28,771,Baso udang:1 Dumpling ayam:1 Bakso mercon:3 Jamur enoki:2 Jamur kuping:3,10,24000,Lunas
+inv-3193,2026-11-15,14:29,772,Baso udang:1 Dumpling ayam:1 Stik salmon:3 Crabstik:1 Bakso tahu:1,7,15000,Lunas
+inv-3194,2026-11-15,15:07,773,Dumpling ayam:2 Fish roll:1 Cikuwa:1 Bola lobster:1 Bakso jumbo:3 Cireng:2,10,31500,Lunas
+inv-3195,2026-11-15,15:46,774,Cuangki:3 Dumpling ayam:1 Jamur salju:1,5,10500,Lunas
+inv-3196,2026-11-15,15:47,774,Cuangki:2 Dumpling ayam:1 Jamur salju:1 Jamur kuping:1 Markuni:1 Krupuk:1,7,12500,Lunas
+inv-3197,2026-11-15,16:25,775,Baso udang:1 Ceker mercon:1 Jamur kuping:2 Jamur enoki:1 Pilus:1,6,14000,Lunas
+inv-3198,2026-11-15,16:25,537,Baso udang:1 Dumpling ayam:1 Sosis cocktail:1 Cireng isi:1 Stik salmon:1 Bakso tahu:2,7,14500,Lunas
+inv-3199,2026-11-15,16:26,776,Baso udang:1 Dumpling ayam:1 Jamur salju:1 Krupuk:3,6,9500,Lunas
+inv-3200,2026-11-15,,777,Dumpling ayam:1 Krupuk:2 Jamur salju:1 Baso besar:1 Bakso mercon:1 Cuangki:1 Telur:1 Jamur kuping:1,9,21500,Lunas
+inv-3201,2026-11-15,16:37,778,Cuangki:2 Dumpling ayam:1 Sosis cocktail:1 Crabstik:1 Cireng isi:2,7,17500,Lunas
+inv-3202,2026-11-15,18:19,779,Baso udang:5 Cikuwa:3 Chocolatos:1 Crabstik:1 Dimsum:1 Markuni:1,12,31000,Lunas
+inv-3203,2026-11-15,18:27,780,Dumpling ayam:1 Jamur salju:1 Cuangki:1 Cireng:1,4,7500,Lunas
+inv-3204,2026-11-15,18:28,781,Cuangki:1 Fish roll:1 Krupuk:1 Pilus:1 Bakso tahu:2,6,8500,Lunas
+inv-3205,2026-11-15,18:37,782,Fish roll:3 Mi kecil:2 Bakso tahu:1 Krupuk:1,7,11500,Lunas
+inv-3206,2026-11-15,18:50,783,Dumpling ayam:1 Mi besar:1 Es teh:1,3,9000,Lunas
+inv-3207,2026-11-15,19:04,784,Baso udang:1 Cikuwa:1 Jamur salju:1 Mi besar:2 Cireng isi:1 Sosis:1,7,14500,Lunas
+inv-3208,2026-11-15,19:05,785,Cikuwa:1 Crabstik besar:1 Cumi mekar:1 Sosis cocktail:1 Stik salmon:1,5,14000,Lunas
+inv-3209,2026-11-15,19:32,786,Dumpling ayam:1 Krupuk:1 Es susu:1 Fish roll:1 Mi besar:3 Cuangki:2,9,20500,Lunas
+inv-3210,2026-11-15,19:33,787,Baso udang:1 Cumi mekar:1 Cikuwa:3 Kwetiaw:1 Cuangki:2 Markuni:1,9,20500,Lunas
+inv-3211,2026-11-15,19:42,788,Cuangki:1 Jamur enoki:1 Es milo:1 Telur:1 Bakso jumbo:2 Dimsum:2 Tempura:1 Krupuk:1,10,29000,Lunas
+inv-3212,2026-11-15,19:56,789,Cuangki:4 Dumpling ayam:2 Dimsum:3 Cikuwa:2 Pilus:1,12,30000,Lunas
+inv-3213,2026-11-15,20:01,790,Cuangki:2 Dumpling ayam:1 Es jeruk:1 Dimsum:3 Bakso mercon:1,8,25000,Lunas
+inv-3214,2026-11-15,20:08,791,Crabstik besar:3 Cumi mekar:1 Sosis cocktail:1 Crabstik:2 Cireng:1,8,22000,Lunas
+inv-3215,2026-11-15,20:27,792,Nugget krispi:1 Tempura:5,6,8000,Lunas
+inv-3216,2026-11-15,20:29,793,Baso udang:1 Dumpling ayam:1 Crabstik:3 Sosis besar:3 Dimsum:1 Bakso tahu:1,10,33000,Lunas
+inv-3217,2026-11-15,20:30,794,Cuangki:2 Bolado:1 Bola lobster:1 Sosis:1 Jamur enoki:1 Cikuwa:2 Cireng:1,9,23000,Lunas
+inv-3218,2026-11-15,20:54,795,Cikuwa:1 Cuangki:2 Bola lobster:1 Es susu:1,5,14000,Lunas
+inv-3219,2026-11-15,20:54,796,Cikuwa:1 Cuangki:2 Bola lobster:1 Fish roll:1 Telur:2 Kwetiaw:2 Pilus:1,10,23500,Lunas
+inv-3220,2026-11-15,20:59,797,Dumpling ayam:2 Krupuk:2 Es milo:1 Mi kecil:2,7,14000,Lunas
+inv-3221,2026-11-15,21:26,798,Crabstik besar:1 Dumpling ayam:1 Fish roll:1 Jamur enoki:3 Bakso tahu:3 Sawi:2,11,19500,Lunas
+inv-3222,2026-11-16,16:40,799,Crabstik besar:1 Fish roll:1 Es susu:1 Markuni:1,4,10500,Lunas
+inv-3223,2026-11-16,17:01,800,Mi kecil:3 Baso udang:3 Cireng:1,7,10000,Lunas
+inv-3224,2026-11-16,17:04,801,Jamur enoki:1 Ekor udang:1 Dumpling ayam:1 Krupuk:1,4,10000,Lunas
+inv-3225,2026-11-16,17:10,802,Jamur enoki:1 Krupuk:1 Ceker mercon:1 Bakso jumbo:3 Markuni:1,7,24000,Lunas
+inv-3226,2026-11-16,17:12,803,Bakso tahu:5 Jamur enoki:1 Baso besar:2 Bakso jumbo:2 Markuni:1,11,28000,Lunas
+inv-3227,2026-11-16,19:08,804,Jamur enoki:1 Ceker:1 Chocolatos:1 Bakso sandwich:1 Dimsum:2 Crabstik:1 Cikuwa:3 Bakso tahu:1,11,31500,Lunas
+inv-3228,2026-11-16,19:08,805,Krupuk:5,5,5000,Lunas
+inv-3229,2026-11-16,19:09,806,Mi kecil:10,10,10000,Lunas
+inv-3230,2026-11-16,19:21,807,Jamur enoki:1 Tahu bakso:1 Crabstik:3 Bola lobster:2 Bakso mercon:1 Markuni:1 Telur:1,10,26500,Lunas
+inv-3231,2026-11-16,19:25,808,Cuangki:2 Cumi mekar:1 Bakso sandwich:1 Dimsum:2 Cireng isi:3 Sawi:1,10,23000,Lunas
+inv-3232,2026-11-16,19:29,809,Krupuk:3 Sosis:1,4,5000,Lunas
+inv-3233,2026-11-16,19:31,810,Mi kecil:1 Sosis:1 Twister dumpling:1 Gooday:1 Jamur salju:1,5,12500,Lunas
+inv-3234,2026-11-16,19:35,811,Mi kecil:1 Stik salmon:1 Es jeruk:1 Pilus:1 Markuni:1 Jamur kuping:1 Tempura:1,7,14000,Lunas
+inv-3235,2026-11-16,19:38,812,Telur:1 Dumpling ayam:2 Fish roll:1 Ceker mercon:1 Kwetiaw:2 Bakso tahu:1,8,21500,Lunas
+inv-3239,2026-11-16,20:12,813,Gooday:1 Bakso tahu:1,2,6000,Lunas
+inv-3240,2026-11-16,20:16,814,Dumpling ayam:2 Krupuk:3 Crabstik besar:1 Bakso mercon:2 Mi kecil:1 Tempura:1,10,20000,Lunas
+inv-3241,2026-11-16,20:17,815,Bakso tahu:1 Cireng isi:2 Chocolatos:1,4,10000,Lunas
+inv-3242,2026-11-16,20:18,816,Mi kecil:1 Krupuk:1 Sosis:1 Jamur enoki:3 Crabstik:1 Markuni:2,9,15000,Lunas
+inv-3243,2026-11-16,20:19,817,Krupuk:1 Nugget krispi:1 Sosis:1 Stik salmon:1 Bola lobster:1 Mi kecil:1,6,12000,Lunas
+inv-3244,2026-11-16,20:20,818,Bakso tahu:2 Cikuwa besar:1 Jamur salju:1 Ceker:2 Telur:3 Baso udang:1 Sawi:1,11,22500,Lunas
+inv-3245,2026-11-16,20:21,819,Ceker:1 Krupuk:1 Jamur salju:1 Mi kecil:1,4,5500,Lunas
+inv-3246,2026-11-16,21:18,820,Telur:1 Mi kecil:2 Krupuk:1 Bakso mercon:3 Cuangki:1,8,17000,Lunas
+inv-3247,2026-11-16,21:20,821,Dumpling ayam:2 Cumi mekar:1 Chocolatos:1 Sosis cocktail:1 Bakso mercon:1 Markuni:1,7,21000,Lunas
+inv-3248,2026-11-16,21:22,822,Odeng besar:1 Pilus:2 Chocolatos:1 Jamur salju:1 Bakso mercon:1 Jamur enoki:1 Dimsum:3 Bakso tahu:1 Cikuwa:1 Markuni:1,13,32500,Lunas
+inv-3249,2026-11-16,23:10,823,Jamur enoki:1 Dumpling ayam:2 Kwetiaw:3 Cuangki:2 Mi besar:2 Bakso tahu:1,11,23000,Lunas
+inv-3250,2026-11-16,23:13,824,Pilus:2 Dumpling ayam:1 Otak-otak singapore:1 Sosis cocktail:1 Telur:1 Jamur enoki:1 Cikuwa:1 Bakso tahu:1,9,21500,Lunas
+inv-3251,2026-11-17,13:40,825,Cireng isi:1 Cuangki:1 Jamur salju:1 Kwetiaw:3 Baso udang:1 Tempura:1,8,14500,Lunas
+inv-3252,2026-11-17,13:42,826,Cikuwa:2 Crabstik:1 Bolado:3 Sosis:1 Bola lobster:1,8,29000,Lunas
+inv-3253,2026-11-17,13:46,827,Cikuwa:1 Dumpling ayam:1 Bakso sandwich:1 Stik salmon:1 Telur:2,6,17500,Lunas
+inv-3254,2026-11-17,14:26,828,Baso udang:3 Dumpling ayam:1 Chocolatos:1 Bakso sandwich:1,6,17500,Lunas
+inv-3255,2026-11-17,14:27,829,Crabstik:1 Dumpling ayam:1 Bakso sandwich:1 Telur:1 Dimsum:1 Jamur kuping:1,6,17500,Lunas
+inv-3256,2026-11-17,14:50,830,Fish roll:1 Jamur enoki:1 Cuangki:2 Sosis besar:1 Dimsum:1 Pilus:2 Krupuk:2,10,20500,Lunas
+inv-3257,2026-11-17,15:45,831,Crabstik besar:2 Cumi mekar:1 Jamur salju:1 Kwetiaw:1 Cuangki:2,7,16000,Lunas
+inv-3258,2026-11-17,15:57,832,Bolado:1 Krupuk:1 Odeng:1 Chocolatos:1,4,12000,Lunas
+inv-3259,2026-11-17,15:58,833,Krupuk:1 Mi kecil:1 Sawi:1 Baso besar:3,6,18000,Lunas
+inv-3260,2026-11-17,16:57,120,Baso udang:4 Cumi mekar:1 Chocolatos:1 Jamur kuping:2 Stik salmon:1 Cireng:2,11,23500,Lunas
+inv-3261,2026-11-17,16:59,834,Baso udang:3 Cumi mekar:1 Jamur kuping:2 Cuangki:3 Jamur enoki:1,10,20500,Lunas
+inv-3262,2026-11-17,17:14,835,Jamur enoki:1 Cuangki:1 Bakso koin:1 Crabstik besar:2 Bakso mercon:3 Bakso tahu:1 Tempura:1,10,23500,Lunas
+inv-3263,2026-11-17,17:16,836,Dumpling ayam:1 Krupuk:1 Jamur salju:1 Sosis:2 Bola lobster:1 Jamur kuping:1 Sawi:1,8,15500,Lunas
+inv-3264,2026-11-17,17:20,341,Bolado:1 Dumpling ayam:1 Bakso koin:1 Kwetiaw:3 Dimsum:1 Krupuk:1,8,20500,Lunas
+inv-3265,2026-11-17,17:21,837,Cikuwa:1 Jamur kuping:1 Telur:2 Bola lobster:2 Krupuk:1,7,18000,Lunas
+inv-3266,2026-11-17,17:23,689,Cikuwa:2 Krupuk:2 Markuni:1 Stik salmon:1 Dumpling ayam:1 Sawi:2,9,16000,Lunas
+inv-3267,2026-11-17,17:57,838,Dumpling ayam:1 Crabstik:1 Mi kecil:1 Tahu bakso:1 Ceker:1 Krupuk:1 Tempura:1,7,13500,Lunas
+inv-3268,2026-11-17,18:29,839,Dumpling ayam:2 Mi kecil:1 Cuangki:2 Markuni:1 Cireng:1,7,13000,Lunas
+inv-3269,2026-11-17,18:30,59,Dumpling ayam:2 Ekor udang:1 Baso udang:2,5,14000,Lunas
+inv-3270,2026-11-17,18:38,840,Baso udang:2 Cuangki:2 Cikuwa:1 Bakso tahu:1,6,12000,Lunas
+inv-3271,2026-11-17,19:13,841,Cuangki:2 Krupuk:1 Cikuwa:1 Sosis:2 Cireng isi:2 Stik salmon:1,9,18000,Lunas
+inv-3272,2026-11-17,19:14,842,Baso udang:1 Dumpling ayam:1 Bakso sandwich:1 Crabstik:2 Kwetiaw:2 Markuni:1,8,19500,Lunas
+inv-3273,2026-11-17,19:44,843,Cumi mekar:1 Bakso jumbo:2 Crabstik:1,4,15500,Lunas
+inv-3274,2026-11-17,,844,Seblak:1 Es teh:1,2,14000,Lunas
+inv-3275,2026-11-18,14:37,845,Baso udang:2 Cuangki:2 Bola lobster:2 Bakso tahu:1,7,15000,Lunas
+inv-3276,2026-11-18,14:38,846,Baso udang:2 Cikuwa:1 Chocolatos:1 Bakso mercon:2,6,18000,Lunas
+inv-3277,2026-11-18,14:39,847,Dumpling ayam:2 Bakso jumbo:1 Crabstik:2 Mi kecil:1,6,18000,Lunas
+inv-3278,2026-11-18,14:40,848,Baso udang:2 Bola lobster:1 Sawi:1,4,8000,Lunas
+inv-3279,2026-11-18,16:09,849,Baso udang:2 Cikuwa:1 Cireng isi:2 Dimsum:3 Markuni:2,10,22000,Lunas
+inv-3280,2026-11-18,16:10,850,Baso udang:1 Mi kecil:1 Es teh:1,3,7000,Lunas
+inv-3281,2026-11-18,16:10,851,Baso udang:2 Cikuwa:1 Es teh:1 Mi besar:1 Jamur kuping:1,6,15000,Lunas
+inv-3282,2026-11-18,16:25,852,Bakso sandwich:1 Baso udang:1 Cumi mekar:1 Jamur kuping:1,4,10000,Lunas
+inv-3283,2026-11-18,17:34,853,Seblak:6 Es jeruk:5,11,90000,Lunas
+inv-3284,2026-11-18,18:23,854,Sawi:1 Mi kecil:1 Telur:1 Chocolatos:1 Mi besar:1,5,12000,Lunas
+inv-3285,2026-11-18,18:27,855,Cuangki:2 Pilus:1 Sosis:1 Baso besar:2 Bakso tahu:1,7,18000,Lunas
+inv-3286,2026-11-18,18:28,856,Markuni:1 Mi kecil:1 Sawi:1 Gooday:1,4,8000,Lunas
+inv-3287,2026-11-18,19:06,170,Jamur enoki:1 Fish roll:1 Gooday:1 Baso besar:1 Cikuwa:2,6,20500,Lunas
+inv-3288,2026-11-18,19:13,189,Jamur shimeji:1 Jamur salju:1 Sosis cocktail:1 Bolado:2 Cuangki:2 Ceker:2 Bakso tahu:1,10,26000,Lunas
+inv-3289,2026-11-18,19:25,857,Bakso mercon:1 Dumpling ayam:2 Crabstik:2 Sosis:3 Dimsum:3,11,30000,Lunas
+inv-3290,2026-11-18,19:37,858,Bakso mercon:2 Crabstik:2 Baso besar:3 Dimsum:1,8,30000,Lunas
+inv-3291,2026-11-18,20:13,859,Bakso mercon:5,5,15000,Lunas
+inv-3292,2026-11-18,21:43,860,Baso udang:1 Cumi mekar:1 Bakso sandwich:1 Dumpling ayam:1 Ceker:1 Mi kecil:1 Krupuk:2,8,16000,Lunas
+inv-3293,2026-11-19,17:56,861,Ceker:4 Mi kecil:3 Telur:1,8,14000,Lunas
+inv-3294,2026-11-19,17:56,862,Baso udang:2 Cikuwa:1 Jamur kuping:1 Ceker mercon:2 Stik salmon:1 Telur:1 Jamur enoki:1,9,26000,Lunas
+inv-3295,2026-11-19,17:57,863,Tempura:10,10,10000,Lunas
+inv-3296,2026-11-19,19:12,864,Krupuk:1 Mi kecil:1 Sosis:2,4,6000,Lunas
+inv-3297,2026-11-19,19:13,865,Dumpling ayam:1 Dimsum:1 Crabstik besar:2 Bolado:1 Bola lobster:1 Bakso mercon:1 Krupuk:1 Mi kecil:1,9,25000,Lunas
+inv-3298,2026-11-19,19:15,866,Baso udang:1 Dumpling ayam:1 Gooday:1 Cuangki:1 Dimsum:2,6,18000,Lunas
+inv-3299,2026-11-19,20:44,867,Teh panas:1,1,4000,Lunas
+inv-3300,2026-11-20,12:51,868,Cuangki:2 Cumi mekar:1 Tahu bakso:1 Telur:2 Kwetiaw:1,7,17000,Lunas
+inv-3301,2026-11-20,12:52,869,Baso udang:2 Bola lobster:1 Sosis cocktail:1 Cireng isi:1 Mi kecil:3 Bakso tahu:1,9,16500,Lunas
+inv-3302,2026-11-20,13:17,221,Baso udang:1 Cumi mekar:1 Sosis cocktail:1 Ceker:3 Krupuk:1,7,15000,Lunas
+inv-3303,2026-11-20,13:18,870,Crabstik besar:1 Krupuk:1 Pilus:1 Dumpling ayam:3,6,14000,Lunas
+inv-3304,2026-11-20,13:37,871,Mi kecil:2 Kwetiaw:1 Bola lobster:1 Markuni:1 Krupuk:1,6,9000,Lunas
+inv-3305,2026-11-20,13:40,872,Cumi mekar:1 Krupuk:2 Mi kecil:1 Bakso koin:1 Ceker mercon:1 Sosis besar:1 Stik salmon:3 Bakso tahu:1,11,25000,Lunas
+inv-3306,2026-11-20,13:54,75,Cuangki:2 Dumpling ayam:1 Tahu bakso:1 Baso udang:3 Krupuk:1 Sawi:1,9,17500,Lunas
+inv-3307,2026-11-20,13:55,873,Bola lobster:1 Cikuwa:1 Crabstik besar:2 Baso udang:2 Sosis:1 Krupuk:2 Markuni:2 Bakso tahu:1,12,23000,Lunas
+inv-3308,2026-11-20,14:01,874,Baso udang:2 Dumpling ayam:1 Mi besar:1 Cikuwa:1 Bakso mercon:3,8,21000,Lunas
+inv-3309,2026-11-20,14:02,875,Cuangki:2 Dumpling ayam:1 Gooday:1 Bakso sandwich:1 Cikuwa:1,6,18500,Lunas
+inv-3310,2026-11-20,14:21,876,Baso udang:1 Cikuwa:2 Bolado:2 Markuni:1,6,19000,Lunas
+inv-3311,2026-11-20,14:22,877,Baso udang:2 Dumpling ayam:1 Beng-beng:1 Jamur enoki:3,7,19000,Lunas
+inv-3312,2026-11-20,14:29,878,Baso udang:4 Cumi mekar:1 Jamur salju:1,6,12000,Lunas
+inv-3313,2026-11-20,14:41,120,Dumpling ayam:1 Krupuk:1 Sawi:1 Es jeruk:1 Jamur salju:1 Mi kecil:1,6,13500,Lunas
+inv-3314,2026-11-20,14:42,879,Baso udang:2 Dumpling ayam:1 Sosis cocktail:1 Cuangki:2 Stik salmon:1,7,16500,Lunas
+inv-3315,2026-11-20,14:43,880,Jamur enoki:1 Krupuk:1 Mi kecil:1 Sosis:2 Crabstik besar:1 Markuni:3 Tempura:1,10,15000,Lunas
+inv-3316,2026-11-20,14:56,881,Baso udang:1 Jamur kuping:1 Stik salmon:1 Pilus:1 Mi besar:1 Sawi:1,6,10000,Lunas
+inv-3317,2026-11-20,14:57,882,Jamur enoki:1 Krupuk:4 Mi kecil:1 Dimsum:1 Baso udang:1,8,12000,Lunas
+inv-3318,2026-11-20,14:58,3,Baso udang:1 Dumpling ayam:1 Sosis cocktail:1 Sosis:1,4,10500,Lunas
+inv-3319,2026-11-20,15:36,661,Dumpling ayam:1 Cuangki:1 Es milo:1 Bakso sandwich:1 Bola lobster:2 Crabstik:3 Tempura:1,10,28500,Lunas
+inv-3320,2026-11-20,15:37,883,Crabstik besar:1 Dumpling ayam:1 Es milo:1 Bakso koin:1 Baso udang:1 Telur:3 Stik salmon:2 Mi kecil:2,12,29500,Lunas
+inv-3321,2026-11-20,15:58,884,Baso udang:1 Fish roll:1 Mi kecil:1 Cireng:3 Krupuk:1,7,9500,Lunas
+inv-3322,2026-11-20,16:07,21,Baso udang:1 Cikuwa:1 Es teh:1 Sosis cocktail:1 Crabstik:1 Telur:3,8,24500,Lunas
+inv-3323,2026-11-20,16:08,885,Bolado:1 Dumpling ayam:1 Sosis cocktail:1 Baso udang:1 Telur:2 Krupuk:1,7,20500,Lunas
+inv-3324,2026-11-20,16:14,886,Cuangki:5 Cumi mekar:1 Beng-beng:1 Markuni:1,8,19500,Lunas
+inv-3325,2026-11-20,16:15,887,Cuangki:4 Bakso sandwich:1 Jamur salju:1 Sosis:3 Bola lobster:3 Pilus:3 Krupuk:1,16,32000,Lunas
+inv-3326,2026-11-20,17:25,888,Cireng:1 Cuangki:3 Sosis cocktail:1 Jamur kuping:2 Bakso mercon:1 Tempura:1 Mi kecil:1,10,19500,Lunas
+inv-3327,2026-11-20,17:27,889,Cuangki:3 Crabstik:1 Cumi mekar:1 Dimsum:3 Tempura:3,11,23500,Lunas
+inv-3331,2026-11-20,18:07,890,Cuangki:4 Dumpling ayam:1 Crabstik besar:3 Bakso tahu:1,9,21000,Lunas
+inv-3332,2026-11-20,18:08,891,Cikuwa:1 Crabstik:1,2,6000,Lunas
+inv-3333,2026-11-20,18:13,892,Tempura:6 Fish roll:1 Ceker:1 Cuangki:1 Bakso tahu:1,10,13500,Lunas
+inv-3334,2026-11-20,18:32,893,Bola lobster:1 Dumpling ayam:1 Bakso sandwich:1 Telur:2 Ceker:3 Cuangki:1 Markuni:1,10,24500,Lunas
+inv-3335,2026-11-20,18:33,894,Jamur enoki:1 Dumpling ayam:1 Jamur salju:1 Ceker:1 Bolado:3 Stik salmon:3 Sawi:1,11,30500,Lunas
+inv-3336,2026-11-20,18:36,895,Baso udang:1 Bolado:1 Es jeruk:1 Bakso koin:1 Cireng:1,5,16500,Lunas
+inv-3337,2026-11-20,19:06,896,Baso udang:1 Cireng:1 Sosis besar:3,5,18000,Lunas
+inv-3338,2026-11-20,19:38,58,Bola lobster:2 Cuangki:1 Mi kecil:3 Krupuk:1,7,12000,Lunas
+inv-3339,2026-11-20,20:09,897,Baso udang:2 Bakso sandwich:1 Bakso koin:1,4,10000,Lunas
+inv-3340,2026-11-20,20:31,898,Seblak:1 Dumpling ayam:1,2,13000,Lunas
+inv-3341,2026-11-20,20:59,899,Baso udang:1 Es krim:1 Ceker:1 Crabstik besar:1,4,12000,Lunas
+inv-3342,2026-11-20,21:01,900,Cuangki:2 Krupuk:1 Jamur enoki:1 Cireng isi:2 Cireng:1,7,12000,Lunas
+inv-3343,2026-11-21,12:07,901,Dumpling ayam:2 Jamur enoki:1 Dimsum:2 Baso udang:2 Tempura:1,8,19000,Lunas
+inv-3344,2026-11-21,12:08,902,Baso udang:1 Bakso sandwich:1 Sosis cocktail:1 Bola lobster:1 Crabstik:1 Jamur enoki:1 Cikuwa:1,7,20000,Lunas
+inv-3345,2026-11-21,12:09,903,Gooday:2 Es susu:1 Tempura:1,4,15000,Lunas
+inv-3346,2026-11-21,12:50,904,Cireng isi:4 Dumpling ayam:2 Mi kecil:2 Tempura:1,9,17000,Lunas
+inv-3347,2026-11-21,12:52,905,Baso udang:2 Cikuwa:1 Crabstik besar:3 Dimsum:1 Crabstik:1 Pilus:2,10,24000,Lunas
+inv-3348,2026-11-21,14:02,906,Dumpling ayam:2 Dimsum:1 Es jeruk:1 Cikuwa:1 Jamur kuping:1,6,20000,Lunas
+inv-3349,2026-11-21,14:21,907,Cireng:2 Cuangki:3 Cumi mekar:1 Jamur salju:1 Telur:2 Pilus:2,11,20000,Lunas
+inv-3350,2026-11-21,14:22,908,Cikuwa:1 Dumpling ayam:1 Es nutrisari:1 Telur:1 Jamur kuping:3 Stik salmon:1 Bakso tahu:1,9,22000,Lunas
+inv-3351,2026-11-21,14:56,909,Bolado:1 Dumpling ayam:1 Fish roll:1 Beng-beng:1 Tahu bakso:1 Krupuk:3 Mi kecil:1,9,23000,Lunas
+inv-3352,2026-11-21,14:58,910,Baso udang:2 Cuangki:1 Beng-beng:1 Jamur salju:1 Bola lobster:1 Crabstik:2 Dimsum:1 Jamur enoki:2 Sosis:1 Bakso mercon:1,13,34500,Lunas
+inv-3353,2026-11-21,17:05,911,Bola lobster:1 Cumi mekar:1 Beng-beng:1 Telur:3 Pilus:1 Sawi:1 Bakso tahu:1,9,23500,Lunas
+inv-3354,2026-11-21,17:10,912,Baso udang:1 Bola lobster:1 Beng-beng:1 Dumpling ayam:2 Crabstik:2 Mi besar:3 Krupuk:2,12,31000,Lunas
+inv-3355,2026-11-21,18:00,913,Cikuwa:1 Crabstik besar:1 Chocolatos:1 Bakso koin:1,4,13500,Lunas
+inv-3356,2026-11-21,18:02,914,Cikuwa:1 Dumpling ayam:2 Kwetiaw:3 Jamur enoki:1,7,17000,Lunas
+inv-3357,2026-11-21,18:18,242,Baso udang:1 Bolado:1 Bakso jumbo:1 Baso besar:1 Mi besar:2 Markuni:1,7,22000,Lunas
+inv-3358,2026-11-21,18:20,915,Baso udang:2 Bolado:1 Bakso mercon:3 Kwetiaw:2,8,22000,Lunas
+inv-3359,2026-11-21,18:35,916,Dumpling ayam:2 Cuangki:2 Es teh:1 Pilus:2,7,16000,Lunas
+inv-3360,2026-11-21,19:03,917,Bebek:1 Baso udang:1 Mi kecil:1 Jamur enoki:3 Cikuwa:1 Bakso tahu:2,9,18000,Lunas
+inv-3361,2026-11-21,19:04,918,Mi kecil:2 Sawi:1 Sosis:1 Es teh:1 Bakso mercon:2 Stik salmon:2,9,19000,Lunas
+inv-3362,2026-11-21,19:46,919,Es teh:1,1,4000,Lunas
+inv-3363,2026-11-21,20:03,920,Jamur salju:2 Jamur kuping:1 Crabstik:2 Stik salmon:1 Cireng:1,7,14000,Lunas
+inv-3364,2026-11-21,20:04,325,Dumpling ayam:1 Jamur salju:1 Dimsum:2 Bola lobster:3 Krupuk:1,8,20500,Lunas
+inv-3365,2026-11-21,20:05,104,Dumpling ayam:2 Jamur shimeji:1 Mi besar:2 Cuangki:3 Markuni:1 Cireng:1,10,20000,Lunas
+inv-3366,2026-11-21,20:06,921,Dumpling ayam:2 Krupuk:2 Mi kecil:1 Crabstik:2 Bakso tahu:1,8,16000,Lunas
+inv-3367,2026-11-21,20:30,505,Cuangki:6 Jamur salju:2 Telur:2 Cireng isi:3 Jamur kuping:1,14,29000,Lunas
+inv-3368,2026-11-21,20:31,922,Baso udang:2 Cikuwa:1 Gooday:1 Telur:2 Crabstik besar:1 Sawi:3 Mi kecil:1 Krupuk:1,12,26000,Lunas
+inv-3369,2026-11-21,20:32,923,Bakso sandwich:1 Crabstik:1 Sosis cocktail:1 Sawi:1 Markuni:1,5,12000,Lunas
+inv-3370,2026-11-21,20:47,924,Bolado:1 Bola lobster:1 Gooday:1 Ceker mercon:3 Markuni:1 Tempura:1,8,30000,Lunas
+inv-3371,2026-11-21,20:52,925,Baso udang:3 Dumpling ayam:1 Es teh:1 Tahu bakso:1 Sosis:1 Jamur kuping:1,8,19500,Lunas
+inv-3372,2026-11-21,20:53,926,Bola lobster:1 Crabstik:1 Jamur salju:1 Dimsum:3 Cuangki:2 Pilus:3 Tempura:1 Cireng:1,13,25500,Lunas
+inv-3373,2026-11-21,20:57,927,Dumpling ayam:5 Bakso sandwich:1 Krupuk:3 Sawi:1,10,22500,Lunas
+inv-3374,2026-11-21,21:05,928,Bola lobster:1 Bolado:1 Sosis cocktail:1 Cikuwa:1 Bakso mercon:1 Cuangki:2 Telur:2 Tempura:3,12,30500,Lunas
+inv-3375,2026-11-21,21:09,929,Baso udang:2 Bola lobster:1 Crabstik besar:2 Crabstik:1 Dumpling ayam:3 Bakso tahu:1,10,26000,Lunas
+inv-3376,2026-11-21,21:26,930,Telur:1 Stik salmon:2 Chocolatos:1 Cikuwa:2 Bakso jumbo:2 Tempura:1,9,29000,Lunas
+inv-3377,2026-11-21,21:27,700,Cuangki:2 Telur:1 Sosis:1 Fish roll:1 Stik salmon:3 Ceker:1 Krupuk:1,10,20500,Lunas
+inv-3378,2026-11-21,21:29,931,Sosis:1 Ekor udang:1 Jamur salju:1 Bakso sandwich:1 Jamur enoki:2 Mi kecil:1,7,16000,Lunas
+inv-3379,2026-11-21,21:31,932,Cuangki:2 Baso udang:1 Bakso mercon:2 Ceker:1 Tempura:1,7,15000,Lunas
+inv-3380,2026-11-21,21:32,933,Jamur kuping:1 Cuangki:2 Baso udang:2 Stik salmon:3 Pilus:1 Bola lobster:1,10,20000,Lunas
+inv-3381,2026-11-21,21:34,934,Jamur salju:1 Mi besar:1 Chocolatos:1 Dimsum:1 Baso udang:3 Sawi:2 Cireng:1,10,20500,Lunas
+inv-3382,2026-11-21,21:45,935,Mi besar:1 Cuangki:2 Jamur enoki:1 Crabstik besar:1 Bakso tahu:1 Telur:1,7,15000,Lunas
+inv-3383,2026-11-21,21:51,936,Baso udang:4 Dumpling ayam:1 Bola lobster:3 Ceker:2 Pilus:1,11,25000,Lunas
+inv-3384,2026-11-21,21:52,937,Crabstik:1 Jamur kuping:2 Jamur enoki:1 Cikuwa:1 Krupuk:3 Mi kecil:1,9,16000,Lunas
+inv-3385,2026-11-22,11:52,938,Baso udang:1 Cikuwa:1 Bakso mercon:2 Sosis:2 Crabstik besar:1 Bakso tahu:1,8,19000,Lunas
+inv-3386,2026-11-22,11:53,939,Cikuwa:1 Cumi mekar:1 Jamur salju:1 Jamur kuping:1 Sosis:1 Jamur enoki:1 Tempura:1,7,14000,Lunas
+inv-3387,2026-11-22,11:59,940,Baso udang:3 Gooday:1 Mi besar:1 Cireng:1,6,14000,Lunas
+inv-3390,2026-11-22,12:46,941,Bola lobster:1 Sosis besar:2 Cireng isi:1 Crabstik besar:1 Crabstik:1 Telur:2,8,27000,Lunas
+inv-3391,2026-11-22,13:12,942,Jamur salju:2 Sawi:1 Fish roll:1 Beng-beng:1 Cuangki:1 Baso besar:2 Dumpling ayam:2 Tempura:3,13,33500,Lunas
+inv-3392,2026-11-22,13:14,925,Cikuwa:2 Dumpling ayam:1 Gooday:1 Sosis cocktail:1 Ceker mercon:1 Dimsum:3 Crabstik:1 Tempura:1,11,35500,Lunas
+inv-3393,2026-11-22,13:14,943,Bakso sandwich:1 Jamur enoki:1 Es susu:1 Sosis cocktail:1 Telur:2 Cuangki:1 Cireng isi:1 Ceker:2 Tempura:1,11,28000,Lunas
+inv-3394,2026-11-22,13:16,944,Bola lobster:1 Dumpling ayam:1 Sosis cocktail:1 Cireng isi:3 Cuangki:1,7,17500,Lunas
+inv-3395,2026-11-22,13:39,474,Cumi mekar:1 Krupuk:1 Es nutrisari:1 Jamur salju:1 Kwetiaw:1,5,11000,Lunas
+inv-3396,2026-11-22,13:44,945,Bolado:2 Jamur salju:1 Sawi:1 Tahu bakso:1,5,15000,Lunas
+inv-3397,2026-11-22,13:53,946,Dumpling ayam:2 Ekor udang:1 Crabstik:2 Cikuwa:1 Baso udang:2 Mi besar:2,10,27000,Lunas
+inv-3398,2026-11-22,13:55,947,Baso udang:1 Cumi mekar:1 Dumpling ayam:2 Cikuwa:2,6,16500,Lunas
+inv-3399,2026-11-22,13:57,948,Cireng isi:5,5,10000,Lunas
+inv-3400,2026-11-22,13:58,9,Baso udang:2 Crabstik besar:1 Es jeruk:1 Bakso sandwich:1 Crabstik:2,7,22500,Lunas
+inv-3401,2026-11-22,14:10,471,Baso udang:1 Cikuwa:1 Bola lobster:2 Mi besar:1 Bakso mercon:1 Crabstik:3 Jamur kuping:1,10,27000,Lunas
+inv-3402,2026-11-22,14:15,261,Crabstik besar:1 Crabstik:1 Dimsum:1 Bola lobster:2 Telur:1,6,18000,Lunas
+inv-3403,2026-11-22,14:22,949,Baso udang:1 Crabstik besar:1 Bakso mercon:3 Cireng:1,6,15000,Lunas
+inv-3404,2026-11-22,14:45,950,Bola lobster:1 Dimsum:1 Es susu:1 Dumpling ayam:2,5,16000,Lunas
+inv-3405,2026-11-22,15:00,951,Cireng:1 Cuangki:1 Mi kecil:1 Dumpling ayam:1 Bola lobster:2 Sawi:1,7,14000,Lunas
+inv-3406,2026-11-22,15:03,952,Cuangki:2 Crabstik:2 Ceker:2 Tempura:1,7,15000,Lunas
+inv-3407,2026-11-22,16:05,953,Baso udang:2 Dumpling ayam:1 Ceker:1 Dimsum:3 Markuni:3 Tempura:1 Mi kecil:1,12,23000,Lunas
+inv-3408,2026-11-22,16:08,242,Baso udang:2 Fish roll:1 Bakso mercon:1 Telur:1 Baso besar:1 Kwetiaw:3 Jamur enoki:1,10,25500,Lunas
+inv-3409,2026-11-22,16:09,954,Bola lobster:1 Fish roll:1 Cikuwa:1 Baso udang:1 Markuni:1 Pilus:1,6,12500,Lunas
+inv-3410,2026-11-22,18:34,955,Jamur enoki:1 Dumpling ayam:2 Mi besar:3 Ceker:1 Cikuwa:2 Tempura:3 Sawi:1,13,26000,Lunas
+inv-3411,2026-11-22,18:38,956,Bola lobster:1 Cuangki:8 Es jeruk:1,10,25000,Lunas
+inv-3412,2026-11-22,18:38,957,Mi besar:1 Krupuk:1 Telur:1 Es teh:1 Jamur enoki:3 Bakso mercon:2 Ceker:1 Mi kecil:1 Dumpling ayam:1 Tempura:1,13,29000,Lunas
+inv-3413,2026-11-22,18:50,248,Baso udang:2 Crabstik besar:1 Crabstik:1 Ceker:2 Sosis:1 Mi besar:1 Cikuwa:1,9,21000,Lunas
+inv-3414,2026-11-22,19:28,958,Dumpling ayam:2 Cuangki:2 Cireng isi:3 Ceker mercon:2,9,26000,Lunas
+inv-3415,2026-11-22,19:29,959,Baso udang:2 Dumpling ayam:4 Bolado:1 Cikuwa:1 Pilus:2 Mi besar:1,11,28000,Lunas
+inv-3416,2026-11-22,19:54,960,Ceker:1 Dumpling ayam:1 Ceker mercon:2 Bakso tahu:1,5,16000,Lunas
+inv-3417,2026-11-22,19:54,961,Tempura:10,10,10000,Lunas
+inv-3418,2026-11-22,20:13,962,Gooday:1 Markuni:1,2,6000,Lunas
+inv-3419,2026-11-22,,345,Cuangki:5 Baso udang:1 Cumi mekar:1 Bola lobster:1 Ceker mercon:1 Sosis besar:2 Kwetiaw:1,12,34500,Lunas
+inv-3420,2026-11-22,19:54,963,Cuangki:4 Cumi mekar:1 Chocolatos:1 Jamur salju:1 Dimsum:1 Bola lobster:1 Stik salmon:2 Krupuk:1,12,28000,Lunas
+inv-3421,2026-11-23,13:10,964,Es susu:1 Sosis:3 Crabstik:3 Cireng isi:3 Jamur kuping:3 Markuni:1,14,32000,Lunas
+inv-3422,2026-11-23,13:13,965,Baso udang:4 Ceker:1 Es susu:1 Bakso mercon:3 Dumpling ayam:2,11,29000,Lunas
+inv-3423,2026-11-23,13:15,966,Ceker:3 Baso udang:1 Fish roll:1 Jamur salju:1,6,12000,Lunas
+inv-3424,2026-11-23,13:15,967,Baso udang:2 Dumpling ayam:1 Crabstik:2 Cikuwa:1 Pilus:1,7,17000,Lunas
+inv-3425,2026-11-23,13:57,551,Baso udang:4 Cikuwa:1 Sosis:3,8,17000,Lunas
+inv-3426,2026-11-23,13:58,968,Baso udang:2 Cikuwa:1 Beng-beng:1 Jamur salju:1 Dumpling ayam:2 Kwetiaw:2 Sawi:1,10,25500,Lunas
+inv-3427,2026-11-23,13:59,969,Bola lobster:1 Crabstik besar:1 Jamur salju:1 Cikuwa:3 Kwetiaw:2,8,20500,Lunas
+inv-3428,2026-11-23,14:00,970,Cikuwa:3 Dumpling ayam:3 Fish roll:1 Cuangki:1 Sosis:1 Stik salmon:1,10,26500,Lunas
+inv-3429,2026-11-23,14:01,971,Baso udang:1 Cikuwa:1 Dimsum:2 Stik salmon:2 Crabstik besar:2 Cuangki:1 Mi kecil:1,10,24000,Lunas
+inv-3430,2026-11-23,14:02,655,Cuangki:2 Dumpling ayam:1 Bakso koin:1 Bakso mercon:2 Baso udang:1 Kwetiaw:1 Krupuk:1,9,20500,Lunas
+inv-3431,2026-11-23,14:21,972,Baso udang:3 Cuangki:2 Jamur enoki:3 Mi besar:1 Jamur kuping:3 Bakso tahu:1,13,25000,Lunas
+inv-3432,2026-11-23,14:21,524,Cikuwa:1 Crabstik besar:1 Es jeruk:1 Cumi mekar:1 Cuangki:1 Bola lobster:1 Tempura:2,8,21500,Lunas
+inv-3437,2026-11-23,15:54,973,Cikuwa:2 Dumpling ayam:2 Crabstik:2 Sawi:1,7,19000,Lunas
+inv-3438,2026-11-23,15:55,974,Cikuwa:1 Dumpling ayam:2 Sawi:2 Jamur kuping:1 Cireng:1,7,14000,Lunas
+inv-3439,2026-11-23,15:55,975,Stik salmon:1,1,2000,Lunas
+inv-3440,2026-11-23,17:08,976,Cikuwa:1 Mi kecil:1 Krupuk:1 Sawi:1 Crabstik besar:1 Tempura:1,6,10000,Lunas
+inv-3441,2026-11-23,17:08,977,Es teh:1,1,4000,Lunas
+inv-3442,2026-11-23,17:25,978,Baso udang:2 Ceker:1 Es teh:1 Telur:3 Pilus:2 Tempura:1 Sawi:1,11,23000,Lunas
+inv-3443,2026-11-23,17:27,979,Baso udang:1 Cumi mekar:1 Es jeruk:1 Bakso jumbo:2 Mi kecil:1 Sawi:1,7,22500,Lunas
+inv-3444,2026-11-23,17:43,980,Baso udang:1 Dumpling ayam:1 Sosis cocktail:1 Sawi:1 Tempura:1,5,10500,Lunas
+inv-3445,2026-11-23,17:44,981,Baso udang:2 Bolado:1 Cuangki:3 Mi besar:1,7,17000,Lunas
+inv-3446,2026-11-23,17:45,982,Baso udang:2 Dumpling ayam:1 Sosis cocktail:1 Bakso mercon:1,5,13500,Lunas
+inv-3447,2026-11-23,17:52,24,Bolado:1 Ceker:2 Cikuwa:1 Jamur salju:1 Cireng isi:2 Krupuk:2,9,19500,Lunas
+inv-3448,2026-11-23,17:53,983,Baso udang:1 Ceker:1 Gooday:1 Cumi mekar:1 Mi besar:2 Dumpling ayam:1 Krupuk:2,9,20500,Lunas
+inv-3449,2026-11-23,18:05,984,Baso udang:2 Bakso sandwich:1 Jamur salju:1 Bakso mercon:2 Cuangki:2,8,19000,Lunas
+inv-3450,2026-11-23,18:06,985,Baso udang:2 Krupuk:2 Mi kecil:1 Tempura:1,6,8000,Lunas
+inv-3451,2026-11-23,18:38,986,Cikuwa:2 Cumi mekar:1 Es teh:1 Fish roll:1,5,15000,Lunas
+inv-3452,2026-11-23,18:39,987,Dimsum:1 Crabstik besar:1 Mi kecil:1 Dumpling ayam:3 Pilus:1,7,17000,Lunas
+inv-3453,2026-11-23,18:40,988,Dumpling ayam:2 Bola lobster:1 Es nutrisari:1 Telur:2 Bakso mercon:1 Stik salmon:2 Mi kecil:1,10,27000,Lunas
+inv-3454,2026-11-23,18:41,989,Kornet:1 Cireng isi:1 Cireng:1,3,8000,Lunas
+inv-3455,2026-11-23,18:48,990,Kornet:1 Krupuk:1 Mi kecil:2 Dimsum:1 Markuni:1,6,12000,Lunas
+inv-3456,2026-11-23,18:52,990,Bolado:1 Krupuk:1 Kornet:1 Sosis besar:1 Cuangki:3 Cireng:1,8,23000,Lunas
+inv-3458,2026-11-23,19:04,991,Cikuwa:1 Dumpling ayam:1 Mi kecil:1 Jamur enoki:1 Krupuk:1 Tempura:1,6,11000,Lunas
+inv-3459,2026-11-23,19:06,992,Mi kecil:1 Tempura:1 Baso udang:1 Sosis cocktail:1 Sosis:3 Cuangki:1 Bakso tahu:2 Pilus:1,11,18500,Lunas
+inv-3460,2026-11-23,19:07,993,Mi kecil:1 Telur:1,2,4000,Lunas
+inv-3461,2026-11-23,19:09,994,Bola lobster:1 Cireng isi:1 Mi besar:3,5,11000,Lunas
+inv-3462,2026-11-23,19:10,90,Crabstik besar:1 Bakso tahu:1 Es nutrisari:1 Tempura:1 Krupuk:1,5,10000,Lunas
+inv-3463,2026-11-23,19:11,995,Cireng:1 Mi kecil:3 Tahu:1 Tempura:1,6,6000,Lunas
+inv-3464,2026-11-23,19:13,996,Crabstik besar:1 Krupuk:2 Crabstik:2 Mi kecil:1,6,12000,Lunas
+inv-3465,2026-11-23,19:21,997,Mi kecil:3 Kornet:1 Tahu:1,5,9000,Lunas
+inv-3466,2026-11-23,19:24,998,Cuangki:1 Dumpling ayam:2 Sosis besar:1 Bola lobster:1 Cikuwa:1 Krupuk:3 Markuni:1,10,23000,Lunas
+inv-3467,2026-11-23,19:27,999,Jamur enoki:1 Cuangki:1 Mi besar:2 Ceker:2 Sosis:3 Bolado:1 Stik salmon:2 Baso udang:1 Krupuk:1,14,30000,Lunas
+inv-3468,2026-11-23,19:46,1000,Kwetiaw:2 Krupuk:2 Es susu:1 Bakso mercon:3 Baso udang:2 Mi kecil:1,11,24000,Lunas
+inv-3469,2026-11-23,20:24,1001,Stik salmon:1 Dumpling ayam:1 Ceker mercon:2 Crabstik:1,5,18000,Lunas
+inv-3470,2026-11-23,20:26,1002,Cuangki:2 Cireng isi:2 Ceker:1 Bola lobster:1 Baso udang:1 Mi kecil:3,10,18000,Lunas
+inv-3471,2026-11-23,20:28,1003,Es teh:1 Gooday:1,2,9000,Lunas
+inv-3472,2026-11-23,,1004,Mi besar:2 Markuni:2 Sosis:2 Jamur kuping:2,8,14000,Lunas
+inv-3473,2026-11-23,,740,Ceker:1 Dumpling ayam:1 Bola lobster:1 Crabstik:1 Telur:1 Cuangki:1 Cikuwa:1 Sawi:3 Krupuk:1,11,23000,Lunas
+inv-3474,2026-11-23,,1005,Cikuwa:2 Dumpling ayam:2 Ceker mercon:1 Kwetiaw:2 Stik salmon:1 Baso udang:1,9,25000,Lunas
+inv-3475,2026-11-23,21:24,1005,Dumpling ayam:2 Cuangki:1 Mi besar:3 Ceker:2 Sosis:1 Crabstik besar:1 Cireng:2,12,25000,Lunas
+inv-3476,2026-11-24,11:51,1006,Dumpling ayam:2 Cuangki:1 Mi besar:1 Sosis:2 Crabstik:1,7,17000,Lunas
+inv-3477,2026-11-24,11:53,1006,Cuangki:3 Sosis besar:2 Bakso tahu:1,6,17000,Lunas
+inv-3478,2026-11-24,12:31,1007,Bakso sandwich:1 Bola lobster:1 Bakso koin:1 Ceker:2 Jamur kuping:2 Cireng:1,8,18000,Lunas
+inv-3479,2026-11-24,12:39,1008,Bola lobster:2 Dumpling ayam:3 Sosis cocktail:1 Tempura:1,7,19500,Lunas
+inv-3480,2026-11-24,12:47,21,Bola lobster:1 Dumpling ayam:1 Es jeruk:1 Jamur salju:1 Cuangki:3 Krupuk:2,9,21500,Lunas
+inv-3481,2026-11-24,12:50,1009,Kwetiaw:1 Krupuk:1 Mi kecil:1 Tahu bakso:1 Cireng isi:2,6,10500,Lunas
+inv-3482,2026-11-24,13:06,1010,Dumpling ayam:1 Krupuk:1 Mi kecil:1 Sosis:1,4,7000,Lunas
+inv-3483,2026-11-24,13:07,454,Markuni:1 Mi besar:1 Telur:1 Ceker mercon:2 Cireng:1,6,17000,Lunas
+inv-3484,2026-11-24,14:26,1011,Cuangki:1 Crabstik besar:1 Dimsum:2 Baso udang:1,5,13000,Lunas
+inv-3485,2026-11-24,14:33,1012,Bolado:1 Cikuwa:1 Baso udang:1 Gooday:1 Jamur salju:1 Mi besar:1,6,18500,Lunas
+inv-3486,2026-11-24,14:34,1013,Baso udang:2 Cireng:1 Es milo:1 Telur:2 Cikuwa:1 Sawi:1,8,19000,Lunas
+inv-3487,2026-11-24,15:36,884,Baso udang:2 Tempura:3 Es teh:1 Sawi:1,7,12000,Lunas
+inv-3488,2026-11-24,16:11,325,Sawi:2 Jamur enoki:1 Stik salmon:1 Es nutrisari:1 Baso besar:1 Cireng isi:2 Bakso tahu:1,9,20000,Lunas
+inv-3489,2026-11-24,16:23,1014,Stik salmon:1 Crabstik besar:1 Chocolatos:1 Jamur kuping:1 Bakso mercon:1,5,15000,Lunas
+inv-3490,2026-11-24,16:25,1015,Mi besar:1 Cumi mekar:1 Bakso mercon:1 Telur:1 Markuni:2,6,12500,Lunas
+inv-3491,2026-11-24,20:59,1016,Cuangki:5 Krupuk:1 Jamur salju:1,7,12500,Lunas
+inv-3492,2026-11-24,21:29,1017,Bakso sandwich:1 Ceker:2 Beng-beng:1 Jamur salju:1 Baso udang:2 Bakso tahu:1,8,20000,Lunas
+inv-3493,2026-11-24,21:30,1017,Ceker:2 Dumpling ayam:4 Ekor udang:1,7,20000,Lunas
+inv-3494,2026-11-24,22:29,1018,Bakso 2k:1 Bakso tahu:1 Bola lobster:1 Mi besar:3 Pilus:1,7,13000,Lunas
+inv-3495,2026-11-24,22:30,1019,Bakso jumbo:1 Bakso mercon:1 Baso udang:1 Bola lobster:1,4,13000,Lunas
+inv-3496,2026-11-24,22:31,1020,Bakso jumbo:1 Bakso mercon:1 Ceker:2 Krupuk:1,5,13000,Lunas
+inv-3497,2026-11-24,22:32,1021,Es teh:3,3,12000,Lunas
+inv-3498,2026-11-25,12:34,59,Dumpling ayam:2 Dimsum:1 Kwetiaw:2 Ceker:1 Bakso mercon:2 Mi kecil:1,9,22000,Lunas
+inv-3499,2026-11-25,12:35,1022,Crabstik besar:1 Dimsum:1 Kwetiaw:1 Sosis besar:2 Mi kecil:1,6,19000,Lunas
+inv-3500,2026-11-25,13:57,1023,Bola lobster:1 Cikuwa:1 Jamur salju:1 Bakso mercon:1 Cireng isi:2 Cireng:1,7,15500,Lunas
+inv-3501,2026-11-25,13:58,1024,Baso udang:1 Cuangki:1 Jamur salju:1 Telur:2 Dimsum:1 Crabstik:1,7,17500,Lunas
+inv-3502,2026-11-25,15:19,1025,Bakso sandwich:1 Sosis cocktail:1 Telur:3 Bakso mercon:2,7,22000,Lunas
+inv-3503,2026-11-25,15:20,1026,Bakso sandwich:1 Dumpling ayam:3 Tahu bakso:1,5,15000,Lunas
+inv-3504,2026-11-25,15:21,1027,Baso udang:2 Cikuwa:1 Sosis cocktail:1 Crabstik besar:2,6,16500,Lunas
+inv-3505,2026-11-25,17:41,1028,Kwetiaw:1 Nugget:2 Telur:1 Cuangki:2 Markuni:1 Bakso tahu:1,8,15000,Lunas
+inv-3506,2026-11-25,18:24,1029,Ceker:1 Cikuwa:1 Cumi mekar:1 Es nutrisari:1 Telur:2 Dumpling ayam:2 Mi kecil:1,9,24500,Lunas
+inv-3507,2026-11-25,18:26,1030,Ceker:1 Dimsum:1 Kornet:1 Jamur salju:1 Bakso mercon:3 Bakso tahu:2,9,22500,Lunas
+inv-3509,2026-11-25,18:32,1031,Bola lobster:1 Bolado:1 Jamur salju:1 Sosis besar:2 Baso udang:2,7,23500,Lunas
+inv-3510,2026-11-25,18:55,1032,Baso udang:2 Cuangki:2 Sosis cocktail:1 Cikuwa:1 Pilus:1 Ceker:1,8,17500,Lunas
+inv-3511,2026-11-25,18:59,1033,Baso udang:1 Crabstik besar:1 Cumi mekar:1 Ceker:1 Stik salmon:3 Bakso tahu:3,10,18500,Lunas
+inv-3512,2026-11-25,19:04,1034,Cuangki:2 Krupuk:2 Mi kecil:1 Bola lobster:3 Stik salmon:1,9,18000,Lunas
+inv-3513,2026-11-25,19:05,1035,Cuangki:2 Krupuk:2 Mi kecil:1 Baso udang:1 Tempura:1,7,10000,Lunas
+inv-3514,2026-11-25,19:15,1036,Dumpling ayam:1 Krupuk:1 Mi kecil:1 Jamur kuping:2 Tempura:1,6,10000,Lunas
+inv-3515,2026-11-25,19:21,490,Baso udang:1 Ekor udang:1 Tahu bakso:1 Dumpling ayam:1 Bakso mercon:1 Krupuk:1 Tempura:1 Sawi:1,8,17500,Lunas
+inv-3516,2026-11-25,19:22,567,Jamur salju:2 Sawi:1 Sosis:1 Telur:1 Bola lobster:2 Dimsum:1 Jamur kuping:1,9,20000,Lunas
+inv-3517,2026-11-25,19:26,1037,Baso udang:1 Crabstik besar:1 Cireng isi:1 Dumpling ayam:1 Cuangki:2,6,14000,Lunas
+inv-3518,2026-11-25,19:54,1038,Cikuwa:1 Cireng:2 Crabstik:1 Sosis besar:1 Crabstik besar:1 Bolado:1 Dimsum:1 Telur:1,9,27000,Lunas
+inv-3519,2026-11-25,19:54,889,Baso udang:2 Dumpling ayam:1 Es nutrisari:1 Sosis cocktail:1 Kwetiaw:1 Bakso mercon:1 Sosis:1 Pilus:1,9,22500,Lunas
+inv-3520,2026-11-25,19:55,1039,Baso udang:2 Markuni:1 Cireng:2 Cuangki:1 Tempura:1,7,10000,Lunas
+inv-3521,2026-11-25,20:20,1040,Ceker:2 Bola lobster:1 Baso udang:1 Es teh:1 Jamur enoki:2 Sosis besar:3 Crabstik besar:2,12,38000,Lunas
+inv-3522,2026-11-25,21:18,1041,Baso udang:2 Mi besar:1 Sosis:1 Tempura:1 Krupuk:1,6,10000,Lunas
+inv-3523,2026-11-27,14:04,1042,Cumi mekar:1 Jamur salju:1 Es nutrisari:1 Bakso mercon:1 Dimsum:1 Ceker:1,6,16000,Lunas
+inv-3524,2026-11-27,14:06,125,Crabstik:1 Cuangki:2 Cumi mekar:1 Es teh:1 Cireng isi:2 Jamur enoki:1 Cireng:2 Mi kecil:1,11,22500,Lunas
+inv-3525,2026-11-27,14:08,1043,Cumi mekar:1 Dumpling ayam:1 Baso udang:1 Telur:3 Bola lobster:1 Jamur kuping:1 Sawi:1 Sosis:1,10,24500,Lunas
+inv-3526,2026-11-27,14:10,1043,Baso udang:1 Dumpling ayam:1 Jamur salju:1 Sosis besar:1 Dimsum:3 Cireng isi:2,9,24500,Lunas
+inv-3527,2026-11-27,14:12,1044,Crabstik besar:1 Cumi mekar:1 Jamur enoki:2 Bakso mercon:3 Tempura:3 Bakso tahu:1,11,22500,Lunas
+inv-3528,2026-11-27,14:14,20,Baso udang:1 Bola lobster:1 Ceker:3 Bolado:2 Cireng:1,8,22000,Lunas
+inv-3529,2026-11-27,14:50,689,Seblak:1 Es teh:1 Cireng:1,3,15000,Lunas
+inv-3530,2026-11-27,,1045,Chocolatos:1 Kwetiaw:2 Cuangki:1,4,11000,Lunas
+inv-3531,2026-11-27,,1046,Jamur salju:1 Dumpling ayam:3 Stik salmon:2 Crabstik besar:1,7,17500,Lunas
+inv-3540,2026-11-27,22:17,1047,Bakso mercon:3 Cuangki:6 Es nutrisari:1,10,25000,Lunas
+inv-3542,2026-11-27,22:16,1048,Ceker mercon:4 Ceker:1,5,22000,Lunas
+inv-3543,2026-11-27,22:17,1049,Ceker mercon:3 Markuni:1,4,16000,Lunas
+inv-3544,2026-11-27,22:17,1050,Bakso mercon:1 Cireng:1 Pilus:1,3,5000,Lunas
+inv-3545,2026-11-27,22:17,1051,Bakso mercon:2,2,6000,Lunas
+inv-3546,2026-11-27,22:18,1052,Bakso mercon:3 Cuangki:6,9,21000,Lunas
+inv-3547,2026-11-27,22:18,1053,Bakso mercon:5 Bola lobster:3 Markuni:1,9,25000,Lunas
+inv-3548,2026-11-28,11:42,1054,Baso udang:1 Cikuwa:2 Es teh:1 Tahu bakso:1 Dumpling ayam:1 Telur:1 Bakso tahu:1,8,21500,Lunas
+inv-3549,2026-11-28,11:43,1055,Baso udang:2 Cumi mekar:1 Jamur salju:1 Ceker:2 Bakso tahu:1,7,13000,Lunas
+inv-3550,2026-11-28,12:15,170,Ceker:2 Bolado:1 Baso udang:1 Bakso jumbo:3 Tempura:1,8,27000,Lunas
+inv-3551,2026-11-28,12:15,1056,Baso udang:2 Jamur enoki:1 Beng-beng:1 Cireng:1,5,13000,Lunas
+inv-3552,2026-11-28,12:33,1057,Cuangki:2 Jamur enoki:1 Es milo:1 Dimsum:3 Ceker:3 Tempura:2,12,27000,Lunas
+inv-3554,2026-11-28,12:35,1058,Bakso sandwich:1 Baso udang:2 Jamur salju:1 Crabstik:3 Cireng isi:3 Markuni:1 Pilus:1,12,26000,Lunas
+inv-3555,2026-11-28,12:36,1059,Baso udang:3 Bola lobster:2 Chocolatos:1 Crabstik:1,7,20000,Lunas
+inv-3556,2026-11-28,13:00,756,Baso udang:2 Dimsum:1 Stik salmon:2 Bola lobster:2 Sosis:3 Sawi:1,11,24000,Lunas
+inv-3557,2026-11-28,13:01,1060,Crabstik besar:1 Jamur enoki:1 Stik salmon:3 Cuangki:1 Dimsum:2 Telur:1 Tempura:2,11,24000,Lunas
+inv-3558,2026-11-28,13:02,1059,Baso udang:3 Dumpling ayam:1 Jamur salju:1 Crabstik besar:3 Kwetiaw:1,9,21500,Lunas
+inv-3561,2026-11-28,13:59,1061,Baso besar:2 Dimsum:1 Dumpling ayam:1 Krupuk:1,5,17000,Lunas
+inv-3562,2026-11-28,14:43,970,Cikuwa:2 Dumpling ayam:3 Bakso koin:1 Sosis:1 Telur:2,9,25500,Lunas
+inv-3563,2026-11-28,14:44,1062,Baso udang:1 Crabstik:1 Es nutrisari:1 Dimsum:1 Bola lobster:2 Dumpling ayam:1 Telur:1 Cikuwa:2 Pilus:1 Bakso tahu:1,12,32000,Lunas
+inv-3564,2026-11-28,16:16,1063,Crabstik besar:1 Sosis cocktail:2 Dimsum:1 Telur:1 Stik salmon:1,6,18000,Lunas
+inv-3565,2026-11-28,16:18,1064,Kwetiaw:1 Sawi:1 Sosis:3 Crabstik:1 Telur:1 Jamur enoki:1,8,17000,Lunas
+inv-3566,2026-11-28,16:33,1065,Telur:1 Dumpling ayam:2 Dimsum:1 Bola lobster:3 Baso besar:3,10,36000,Lunas
+inv-3567,2026-11-28,17:48,1066,Sawi:2 Jamur kuping:2 Gooday:1 Sosis cocktail:1 Bakso mercon:3 Tempura:1,10,24500,Lunas
+inv-3568,2026-11-28,18:12,1067,Baso udang:1 Crabstik:1 Bakso sandwich:1 Dumpling ayam:3 Jamur enoki:2 Telur:1,9,24500,Lunas
+inv-3569,2026-11-28,18:14,661,Crabstik besar:1 Krupuk:1 Cikuwa:3 Sosis:2,7,17000,Lunas
+inv-3570,2026-11-28,18:39,1068,Baso udang:1 Krupuk:1 Mi kecil:1 Crabstik besar:3 Sawi:1,7,14000,Lunas
+inv-3571,2026-11-28,18:41,1069,Cuangki:2 Dumpling ayam:1 Beng-beng:1 Sosis:2,6,17000,Lunas
+inv-3572,2026-11-28,18:42,226,Cuangki:3 Krupuk:1 Tahu bakso:1 Crabstik besar:2 Bola lobster:1 Markuni:3 Pilus:2,13,23500,Lunas
+inv-3573,2026-11-28,18:43,1070,Baso udang:2 Crabstik:1 Telur:3 Markuni:2,8,18000,Lunas
+inv-3574,2026-11-28,19:06,1071,Baso besar:1 Bola lobster:1 Sosis cocktail:1 Telur:1 Ceker:1 Mi kecil:1,6,17500,Lunas
+inv-3575,2026-11-28,19:08,578,Baso udang:1 Bola lobster:1 Bakso koin:1 Cikuwa:3 Kwetiaw:1 Jamur enoki:3,10,24500,Lunas
+inv-3576,2026-11-28,19:11,1072,Seblak:1 Dumpling ayam:2 Cireng isi:1,4,18000,Lunas
+inv-3577,2026-11-28,19:16,1073,Seblak:1 Sosis:1 Baso udang:1 Mi kecil:1,4,15000,Lunas
+inv-3578,2026-11-28,19:17,1074,Cuangki:2 Krupuk:1 Bolado:2 Sawi:1,6,16000,Lunas
+inv-3579,2026-11-28,19:18,1075,Baso udang:2 Bolado:1 Es teh:1 Sawi:1,5,14000,Lunas
+inv-3580,2026-11-28,19:41,1076,Mi kecil:1 Mi besar:1 Sawi:1 Es milo:1 Stik salmon:3,7,14000,Lunas
+inv-3581,2026-11-28,19:42,1077,Crabstik besar:1 Crabstik:1 Dumpling ayam:1 Bolado:2,5,19000,Lunas
+inv-3582,2026-11-28,19:43,1078,Crabstik besar:1 Mi besar:1 Stik salmon:1 Ceker:1 Dimsum:2,6,15000,Lunas
+inv-3583,2026-11-28,19:58,1079,Bola lobster:1 Crabstik besar:1 Chocolatos:1 Stik salmon:1 Bakso tahu:2,6,15000,Lunas
+inv-3584,2026-11-28,19:59,1080,Seblak:1 Sosis:2 Sawi:7,10,21000,Lunas
+inv-3585,2026-11-28,20:01,1081,Mi besar:1 Kwetiaw:2 Jamur enoki:1 Dimsum:1 Markuni:2 Sosis:1,8,15000,Lunas
+inv-3586,2026-11-28,20:02,460,Kwetiaw:1 Markuni:1 Mi kecil:1 Pilus:3 Stik salmon:1,7,9000,Lunas
+inv-3587,2026-11-28,20:23,928,Baso udang:2 Bolado:1 Crabstik besar:3 Mi besar:2 Cuangki:2 Markuni:2 Mi kecil:1,13,29000,Lunas
+inv-3588,2026-11-28,20:24,24,Baso udang:2 Bola lobster:1 Sosis cocktail:1 Cuangki:1 Crabstik:1 Bakso mercon:2 Cireng isi:2 Dumpling ayam:1,11,28500,Lunas
+inv-3589,2026-11-28,20:35,1082,Ekor udang:1 Crabstik:2,3,10000,Lunas
+inv-3590,2026-11-28,20:35,242,Dumpling ayam:1 Dimsum:1 Cumi mekar:1 Mi besar:1 Sawi:1,5,11500,Lunas
+inv-3591,2026-11-28,20:37,252,Baso udang:2 Crabstik besar:1 Bolado:1 Crabstik:2 Bakso mercon:2 Bola lobster:1 Cuangki:1,10,29000,Lunas
+inv-3592,2026-11-28,20:37,1083,Baso udang:1 Cuangki:1 Es susu:1 Bakso tahu:1,4,9000,Lunas
+inv-3593,2026-11-28,21:17,1084,Baso udang:4 Krupuk:1 Mi kecil:1,6,10000,Lunas
+inv-3594,2026-11-28,21:19,1085,Baso udang:4 Cumi mekar:1 Sosis cocktail:1 Cireng isi:1 Tempura:1,8,17000,Lunas
+inv-3595,2026-11-28,21:55,1086,Baso udang:2 Bola lobster:1 Es jeruk:1 Telur:3 Crabstik:1,8,25000,Lunas
+inv-3596,2026-11-28,21:56,1087,Cuangki:3 Kornet:2 Krupuk:1 Mi besar:2 Jamur kuping:2,10,25000,Lunas
+inv-3597,2026-11-29,11:35,603,Baso udang:2 Cumi mekar:1 Gooday:1 Jamur salju:1 Ceker:1 Cireng isi:2 Bola lobster:1,9,22000,Lunas
+inv-3598,2026-11-29,11:36,1088,Markuni:2 Kornet:3 Jamur kuping:2 Cuangki:1 Dimsum:1 Bakso mercon:1,10,29000,Lunas
+inv-3599,2026-11-29,12:55,1089,Baso udang:2 Bola lobster:1 Bakso jumbo:3 Pilus:1 Tempura:1,8,24000,Lunas
+inv-3600,2026-11-29,12:56,1090,Baso besar:1 Bolado:1 Ceker mercon:2 Mi besar:1 Bakso tahu:3 Markuni:1,9,26000,Lunas
+inv-3601,2026-11-29,13:20,1091,Baso udang:2 Crabstik besar:1 Telur:1 Ceker mercon:1 Mi kecil:3 Mi besar:1,9,20000,Lunas
+inv-3602,2026-11-29,13:22,335,Baso udang:5 Crabstik besar:1 Dimsum:2 Sosis:2,10,23000,Lunas
+inv-3603,2026-11-29,13:24,1092,Jamur kuping:2 Jamur salju:2 Cireng isi:1 Telur:1 Cikuwa:2 Cireng:2 Bakso tahu:1,11,21000,Lunas
+inv-3604,2026-11-29,13:28,1093,Baso udang:2 Crabstik besar:1 Ceker mercon:2 Cuangki:1,6,19000,Lunas
+inv-3605,2026-11-29,13:51,1093,Baso udang:2 Cuangki:1 Es teh:1 Sosis:1 Dimsum:1 Cireng isi:1 Jamur kuping:1,8,19000,Lunas
+inv-3606,2026-11-29,13:53,1094,Baso besar:1 Cuangki:2 Ceker:3,6,15000,Lunas
+inv-3607,2026-11-29,13:54,1095,Baso udang:1 Mi besar:1 Jamur enoki:2 Dumpling ayam:1,5,11000,Lunas
+inv-3608,2026-11-29,13:56,1046,Baso udang:1 Dumpling ayam:1 Jamur salju:1 Stik salmon:1 Cuangki:3 Jamur enoki:1 Tempura:1,9,17500,Lunas
+inv-3609,2026-11-29,14:13,1096,Jamur enoki:1 Cuangki:4 Mi kecil:1 Gooday:1 Bakso sandwich:1 Cikuwa:2 Krupuk:2 Jamur kuping:1,13,29500,Lunas
+inv-3610,2026-11-29,14:17,1097,Baso udang:2 Crabstik:1 Ceker:1 Bakso mercon:1 Dimsum:2,7,18000,Lunas
+inv-3611,2026-11-29,14:18,1098,Baso besar:1 Krupuk:2 Mi besar:1 Telur:2 Ceker:3 Cikuwa:2,11,27000,Lunas
+inv-3612,2026-11-29,14:20,1099,Baso udang:2 Mi besar:1 Es nutrisari:1 Jamur kuping:1 Stik salmon:2,7,16000,Lunas
+inv-3613,2026-11-29,14:20,1100,Bakso sandwich:1 Baso udang:1 Bakso koin:1 Sosis besar:2,5,18000,Lunas
+inv-3614,2026-11-29,14:50,1101,Bola lobster:1 Cuangki:2 Cumi mekar:1 Jamur salju:1,5,11000,Lunas
+inv-3615,2026-11-29,14:51,1102,Baso udang:1 Cuangki:2 Es teh:1 Markuni:1,5,11000,Lunas
+inv-3616,2026-11-29,14:59,1103,Baso udang:2 Crabstik:1 Cumi mekar:1 Bakso jumbo:2 Markuni:1,7,20500,Lunas
+inv-3617,2026-11-29,15:01,1104,Baso udang:1 Dumpling ayam:1 Gooday:1 Bakso sandwich:1 Ceker:1 Cireng:2,7,17500,Lunas
+inv-3618,2026-11-29,15:22,1105,Dumpling ayam:1 Jamur enoki:1 Es susu:1 Jamur salju:1 Sosis:2 Ceker mercon:2,8,24500,Lunas
+inv-3619,2026-11-29,15:23,108,Cumi mekar:2 Dumpling ayam:1 Bakso sandwich:1 Bola lobster:1 Bakso tahu:1 Baso udang:1,7,17500,Lunas
+inv-3620,2026-11-29,15:25,108,Jamur kuping:2 Krupuk:1 Gooday:1 Sosis cocktail:1 Cikuwa:2 Cireng isi:1 Markuni:1 Kwetiaw:1,10,24500,Lunas
+inv-3621,2026-11-29,15:39,1106,Cuangki:2 Kornet:1 Krupuk:1 Es jeruk:1 Kwetiaw:2 Dumpling ayam:2 Bakso mercon:1 Jamur enoki:1,11,31000,Lunas
+inv-3622,2026-11-29,15:40,1107,Baso udang:1 Ekor udang:1 Crabstik besar:2 Sosis:1,5,14000,Lunas
+inv-3623,2026-11-29,15:59,661,Baso udang:1 Crabstik:1 Sosis:1 Crabstik besar:2,5,13000,Lunas
+inv-3624,2026-11-29,16:01,128,Cuangki:2 Cumi mekar:2 Es milo:1 Jamur salju:1 Jamur enoki:1 Sawi:1,8,17500,Lunas
+inv-3625,2026-11-29,18:30,1108,Baso besar:1 Bola lobster:1 Es teh:1 Telur:2 Crabstik:2 Baso udang:1,8,26000,Lunas
+inv-3626,2026-11-29,19:20,1109,Baso udang:1 Cuangki:4 Cumi mekar:1 Pilus:1 Jamur kuping:2,9,17500,Lunas
+inv-3627,2026-11-29,,1110,Jamur salju:1 Telur:1 Dumpling ayam:3 Cireng isi:1 Mi besar:1 Cikuwa:1 Crabstik besar:1 Krupuk:1,10,24500,Lunas
+inv-3628,2026-11-29,,1111,Kwetiaw:3 Telur:3,6,15000,Lunas
+inv-3629,2026-11-29,19:34,686,Dumpling ayam:1 Chocolatos:1 Crabstik besar:3 Bola lobster:3 Mi kecil:1,9,27000,Lunas
+inv-3630,2026-11-29,12:24,522,Telur:1 Sawi:1 Dumpling ayam:1 Chocolatos:1 Cikuwa:2 Dimsum:3 Tempura:1,10,28000,Lunas
+inv-3631,2026-11-29,,1112,Jamur salju:1 Crabstik:3 Cikuwa:2 Tempura:3 Krupuk:1,10,20500,Lunas
+inv-3635,2026-11-29,21:12,1113,Cumi mekar:1 Bola lobster:2 Dumpling ayam:1,4,11500,Lunas
+inv-3636,2026-11-30,12:24,1114,Telur:1 Sawi:1 Dumpling ayam:1 Jamur salju:1 Kwetiaw:1 Bakso mercon:2 Crabstik besar:1,8,19500,Lunas
+inv-3637,2026-11-30,12:25,425,Telur:1 Mi bihun:1 Capcin:1 Kwetiaw:1 Cireng isi:2 Mi besar:2 Cireng:1,9,22000,Lunas
+inv-3638,2026-11-30,12:34,1115,Baso udang:2 Tofu:1 Krupuk:1,4,6000,Lunas
+inv-3639,2026-11-30,12:42,1116,Sawi:1 Kwetiaw:1 Cumi mekar:1 Ceker:3 Cireng isi:2 Cireng:1,9,16500,Lunas
+inv-3640,2026-11-30,12:44,1117,Sawi:1 Mi kecil:1 Kornet:1 Dimsum:2 Bakso mercon:1 Jamur enoki:1 Pilus:2 Markuni:1,10,21000,Lunas
+inv-3641,2026-11-30,13:11,1118,Gooday:1 Chocolatos:1 Cireng:1,3,11000,Lunas
+inv-3642,2026-11-30,16:26,887,Sawi:1 Telur:1 Tempura:1 Mi kecil:1 Cuangki:3 Pilus:2,9,14000,Lunas
+inv-3643,2026-11-30,16:28,1119,Jamur enoki:1 Cuangki:1 Jamur salju:1 Cikuwa:3 Bakso mercon:2 Cireng isi:2,10,24500,Lunas
+inv-3644,2026-11-30,18:39,229,Dumpling ayam:1 Jamur enoki:1 Chocolatos:1 Bakso koin:1 Bola lobster:2 Mi besar:1,7,20500,Lunas
+inv-3645,2026-11-30,18:46,1120,Mi besar:1 Jamur salju:1 Telur:1 Crabstik:1 Bakso jumbo:1 Kwetiaw:2 Crabstik besar:1,8,21500,Lunas
+inv-3646,2026-11-30,18:52,1121,Dumpling ayam:1 Krupuk:2 Bakso mercon:3 Ceker:1 Cireng:1,8,17000,Lunas
+inv-3647,2026-11-30,19:27,1122,Sawi:1 Cireng:1 Baso udang:1 Bakso koin:1 Jamur kuping:1 Ceker:2 Kwetiaw:1 Tempura:1,9,15500,Lunas
+inv-3648,2026-11-30,19:30,669,Jamur enoki:1 Sawi:1 Jamur salju:1 Bakso jumbo:1 Dumpling ayam:3 Krupuk:1,8,19500,Lunas
+inv-3649,2026-11-30,19:44,1123,Sawi:1 Telur:1 Tempura:2 Dumpling ayam:1 Ceker:1 Mi besar:1,7,13000,Lunas
+inv-3650,2026-11-30,20:36,1124,Baso udang:1 Mi kecil:1 Kwetiaw:1 Ceker:1,4,7000,Lunas
+inv-3651,2026-11-30,20:38,1125,Sawi:1 Telur:1 Kwetiaw:1 Tahu bakso:1 Cireng:1,5,9500,Lunas
+inv-3652,2026-11-30,20:51,1126,Baso udang:1 Crabstik:2 Jamur salju:1 Jamur enoki:2 Mi besar:1,7,15500,Lunas
+inv-3653,2026-11-30,20:56,1127,Jamur kuping:2 Jamur salju:3 Es susu:1 Pilus:1,7,13500,Lunas
+inv-3654,2026-11-30,21:03,1111,Sawi:1 Gooday:1 Kwetiaw:1 Mi besar:3 Markuni:3 Tempura:2,11,19000,Lunas
+inv-3655,2026-11-30,21:05,1128,Mi kecil:1 Telur:1 Dumpling ayam:1 Mi besar:1 Bakso mercon:1,5,12000,Lunas
+inv-3656,2026-11-30,21:06,1129,Ceker:1 Otak-otak singapore:3 Mi kecil:1 Sosis cocktail:1,6,18500,Lunas
+inv-3657,2026-11-30,21:08,1130,Cikuwa:2 Dumpling ayam:1 Jamur salju:1 Bakso mercon:2 Stik salmon:1 Markuni:1,8,19500,Lunas
+inv-3658,2026-11-30,22:40,1131,Jamur enoki:1 Sawi:1 Stik salmon:1 Capcin:1 Dimsum:3 Cikuwa:1 Baso udang:2,10,27000,Lunas
+inv-3659,2026-11-30,22:41,548,Jamur enoki:1 Jamur kuping:1 Fish roll:1 Bakso mercon:1 Cikuwa:3 Cuangki:2 Telur:1 Mi besar:1,11,27500,Lunas
+inv-3660,2026-12-01,,1132,Cikuwa:1 Bolado:1 Gooday:1 Dimsum:1 Bola lobster:2 Jamur enoki:2,8,26000,Lunas
+inv-3661,2026-12-01,13:47,1133,Cikuwa:1 Dumpling ayam:1 Chocolatos:1 Bakso koin:1 Dimsum:1 Baso udang:1 Pilus:1,7,19500,Lunas
+inv-3662,2026-12-01,14:05,1134,Baso udang:4 Krupuk:2 Mi kecil:1 Es susu:1 Pilus:2 Markuni:2,12,19000,Lunas
+inv-3663,2026-12-01,15:17,1135,Crabstik:1 Jamur kuping:2 Es susu:1 Dimsum:3 Bakso tahu:2,9,22000,Lunas
+inv-3664,2026-12-01,15:36,1136,Baso udang:1 Cikuwa:1 Bola lobster:1 Telur:1 Baso besar:1 Ceker:1 Dimsum:2 Markuni:1,9,25000,Lunas
+inv-3665,2026-12-01,15:38,1137,Baso udang:3 Cikuwa:1 Beng-beng:1 Cuangki:2,7,19000,Lunas
+inv-3666,2026-12-01,17:38,1138,Cikuwa:2 Dumpling ayam:2 Tempura:1 Cireng:1,6,14000,Lunas
+inv-3667,2026-12-01,19:41,1139,Seblak:2,2,20000,Lunas
+inv-3668,2026-12-01,19:42,21,Bakso koin:2 Baso udang:1 Fish roll:1 Ceker:2 Bakso tahu:3 Sawi:1,10,17500,Lunas
+inv-3669,2026-12-01,19:44,1140,Bolado:1 Cikuwa:2 Sosis:2 Kwetiaw:1 Crabstik:2 Cuangki:1 Cireng:1,10,26000,Lunas
+inv-3670,2026-12-01,19:44,1141,Gooday:2 Cireng:2,4,12000,Lunas
+inv-3671,2026-12-01,20:32,1142,Baso udang:1 Cikuwa:1 Bola lobster:1 Dimsum:3 Sosis:2 Cuangki:1,9,23000,Lunas
+inv-3672,2026-12-01,20:33,1143,Baso udang:2 Cikuwa:1 Mi besar:2 Telur:2 Baso besar:2,9,27000,Lunas
+inv-3673,2026-12-01,20:54,1144,Dumpling ayam:2 Cuangki:2 Es nutrisari:1 Cikuwa:1 Bakso mercon:1 Jamur kuping:1 Cireng:1,9,23000,Lunas
+inv-3674,2026-12-01,20:55,1145,Baso udang:3 Sosis:2 Krupuk:2 Pilus:2,9,14000,Lunas
+inv-3675,2026-12-02,12:55,1146,Baso udang:1 Cireng:1 Ceker:2 Sosis besar:2 Jamur kuping:1,7,19000,Lunas
+inv-3676,2026-12-02,12:57,1147,Baso udang:2 Cikuwa:1 Bakso mercon:1 Dimsum:3 Telur:2 Krupuk:1,10,26000,Lunas
+inv-3677,2026-12-02,12:59,1145,Baso udang:1 Dumpling ayam:1 Jamur kuping:1 Jamur enoki:3 Markuni:1,7,14000,Lunas
+inv-3678,2026-12-02,12:59,183,Baso udang:2 Krupuk:1 Mi besar:3 Dimsum:1 Mi kecil:1,8,15000,Lunas
+inv-3679,2026-12-02,15:07,183,Baso udang:1 Bakso koin:1 Sosis cocktail:1 Mi besar:1 Dimsum:1 Sosis:1,6,15000,Lunas
+inv-3680,2026-12-02,15:08,1148,Baso udang:1 Cuangki:1 Es jeruk:1 Jamur salju:1 Cireng:1 Jamur kuping:1,6,14500,Lunas
+inv-3681,2026-12-02,15:10,1148,Cuangki:1 Dumpling ayam:1 Es nutrisari:1 Bakso mercon:1 Bakso tahu:2,6,14000,Lunas
+inv-3682,2026-12-02,15:11,1149,Baso udang:1 Cuangki:1 Chocolatos:1 Bakso sandwich:1 Jamur kuping:1 Bakso tahu:2 Pilus:1,8,17500,Lunas
+inv-3683,2026-12-02,15:32,1150,Jamur enoki:1 Cuangki:1 Cikuwa:3 Crabstik:1,6,16000,Lunas
+inv-3685,2026-12-02,15:37,655,Cikuwa:1 Cuangki:3 Ceker:1 Sosis cocktail:1 Jamur enoki:1 Dumpling ayam:2 Krupuk:1 Bakso tahu:1,11,24500,Lunas
+inv-3686,2026-12-02,15:57,1151,Cuangki:5 Dimsum:1 Baso udang:1 Jamur enoki:1 Stik salmon:2,10,21000,Lunas
+inv-3687,2026-12-02,16:10,1152,Jamur enoki:1 Sawi:1 Baso udang:1 Es milo:1 Mi besar:1 Bolado:2,7,21000,Lunas
+inv-3688,2026-12-02,16:15,1153,Sawi:1 Telur:1 Dumpling ayam:1 Es nutrisari:1 Jamur salju:1 Ceker:2 Tempura:1,8,17500,Lunas
+inv-3689,2026-12-02,16:26,1154,Sawi:1 Telur:1 Markuni:1 Crabstik besar:2 Jamur kuping:1,6,13000,Lunas
+inv-3690,2026-12-02,16:48,1155,Es teh:1 Cuangki:1,2,6000,Lunas
+inv-3691,2026-12-02,17:03,17,Sawi:2 Jamur enoki:1 Tahu bakso:1 Cikuwa:2 Mi kecil:3,9,15500,Lunas
+inv-3692,2026-12-02,17:05,979,Mi besar:1 Jamur salju:1 Tempura:1 Bolado:3 Cireng isi:1 Markuni:1,8,22500,Lunas
+inv-3693,2026-12-02,,1156,Mi besar:1 Kwetiaw:1 Fish roll:1 Cikuwa:1 Jamur enoki:2 Sosis besar:3 Sawi:1 Sosis:1,11,31500,Lunas
+inv-3695,2026-12-02,17:48,1157,Mi kecil:1 Odeng:1 Sawi:1 Sosis cocktail:1 Bola lobster:1 Stik salmon:1 Cuangki:1 Bakso tahu:1,8,14500,Lunas
+inv-3696,2026-12-02,18:20,1057,Jamur enoki:1 Gooday:1 Bakso koin:1 Jamur kuping:1 Ceker:1 Bakso mercon:2 Bola lobster:1 Cireng isi:2 Sawi:1,11,27500,Lunas
+inv-3697,2026-12-02,18:22,1158,Mi besar:1 Sawi:1 Baso udang:1 Jamur kuping:2 Krupuk:1,6,10000,Lunas
+inv-3698,2026-12-02,19:07,17,Mi besar:1 Sawi:1 Baso udang:1 Chocolatos:1 Dumpling ayam:2 Jamur enoki:1 Kwetiaw:1 Pilus:1,9,21000,Lunas
+inv-3699,2026-12-02,19:11,944,Sawi:1 Jamur salju:1 Telur:1 Bakso jumbo:1 Kwetiaw:2 Crabstik:1,7,17500,Lunas
+inv-3700,2026-12-02,19:13,1110,Cikuwa:1 Dumpling ayam:1 Jamur salju:1 Baso besar:3 Jamur kuping:1,7,24500,Lunas
+inv-3701,2026-12-02,19:31,1111,Kwetiaw:1 Sawi:1 Tempura:1 Capcin:1 Mi kecil:2 Bakso mercon:1,7,15000,Lunas
+inv-3702,2026-12-02,19:42,686,Jamur enoki:1 Jamur salju:2 Bolado:2 Bakso mercon:3 Pilus:2 Krupuk:1,11,27000,Lunas
+inv-3703,2026-12-02,20:09,522,Sawi:1 Telur:1 Jamur salju:1 Bakso koin:1 Bola lobster:1 Baso udang:1 Sosis besar:3,9,28000,Lunas
+inv-3704,2026-12-02,20:11,1112,Cuangki:2 Cikuwa:1 Cumi mekar:1 Mi besar:3 Crabstik besar:1 Pilus:1 Sawi:1,10,20500,Lunas
+inv-3705,2026-12-02,20:42,1159,Tempura:17 Kopi hitam:2 Cuangki:2 Baso besar:3 Sosis besar:2 Crabstik:1 Sawi:1 Markuni:1,29,59000,Lunas
+inv-3706,2026-12-02,20:45,1160,Jamur enoki:1 Crabstik besar:1 Gooday:1 Fish roll:1 Ceker mercon:2,6,22500,Lunas
+inv-3707,2026-12-02,20:47,1161,Dumpling ayam:2 Dimsum:1 Markuni:1 Baso udang:1 Mi kecil:2,7,14000,Lunas
+inv-3708,2026-12-02,20:49,1162,Cikuwa:1 Dumpling ayam:1 Cumi mekar:1 Pilus:1 Bakso tahu:1,5,10500,Lunas
+inv-3709,2026-12-02,20:54,1163,Jamur enoki:1 Jamur kuping:1 Cireng isi:1 Crabstik besar:1 Kwetiaw:3,7,15000,Lunas
+inv-3710,2026-12-02,20:56,1164,Jamur enoki:1 Dumpling ayam:1 Jamur kuping:1 Crabstik besar:3 Cuangki:1 Cikuwa:1,8,21000,Lunas
+inv-3711,2026-12-02,21:00,1165,Dumpling ayam:2 Sawi:1 Bola lobster:1 Bakso mercon:2 Pilus:1 Dimsum:1,8,20000,Lunas
+inv-3712,2026-12-02,21:23,1166,Jamur enoki:1 Jamur kuping:1 Sosis cocktail:1 Stik salmon:1 Bolado:1 Sosis besar:1 Cireng isi:3 Dimsum:1,10,28500,Lunas
+inv-3713,2026-12-02,21:34,1167,Mi besar:1 Cikuwa:1 Jamur salju:1 Telur:1 Markuni:1 Bakso tahu:1,6,11500,Lunas
+inv-3714,2026-12-02,21:37,1168,Cuangki:2 Telur:1 Pilus:1 Ceker:3 Baso udang:1 Krupuk:1,9,17000,Lunas
+inv-3715,2026-12-02,21:39,1168,Bolado:1 Krupuk:1 Bakso mercon:1 Crabstik:1 Jamur kuping:1 Baso udang:1 Pilus:1,7,17000,Lunas
+inv-3716,2026-12-03,11:49,724,Mi kecil:2 Otak-otak singapore:2 Sosis:1,5,12000,Lunas
+inv-3717,2026-12-03,11:49,720,Dumpling ayam:4 Mi kecil:4 Cuangki:1 Cireng isi:1 Baso udang:1 Cireng:2,13,24000,Lunas
+inv-3718,2026-12-03,18:17,1169,Sosis besar:1 Telur:1 Es jeruk:1 Kwetiaw:3 Pilus:2 Dumpling ayam:1,9,25000,Lunas
+inv-3719,2026-12-03,18:19,1170,Dumpling ayam:3 Jamur enoki:1 Es milo:1 Jamur salju:1,6,16500,Lunas
+inv-3720,2026-12-03,18:22,1171,Jamur enoki:1 Kwetiaw:1 Sosis cocktail:1 Cireng isi:3 Mi kecil:3,9,16500,Lunas
+inv-3721,2026-12-03,18:45,999,Jamur enoki:1 Baso udang:3 Bakso sandwich:1 Mi besar:2 Cireng isi:1,8,17500,Lunas
+inv-3722,2026-12-03,18:47,999,Sawi:1 Telur:1 Jamur enoki:1 Tahu bakso:1 Jamur kuping:1 Mi besar:3 Bakso tahu:1,9,17500,Lunas
+inv-3723,2026-12-03,18:51,1172,Krupuk:2 Mi kecil:2 Pilus:1 Crabstik:1 Crabstik besar:1,7,11000,Lunas
+inv-3724,2026-12-03,18:53,1173,Gooday:1 Sawi:1 Pilus:1 Baso udang:1 Mi besar:2 Kwetiaw:1,7,15000,Lunas
+inv-3725,2026-12-03,18:55,1174,Sawi:1 Mi kecil:2 Krupuk:1 Es teh:1,5,8000,Lunas
+inv-3726,2026-12-03,19:03,1175,Telur:1 Stik salmon:1 Sosis:1 Beng-beng:1 Bakso sandwich:1 Baso udang:2 Sawi:1,8,21500,Lunas
+inv-3727,2026-12-03,19:05,1063,Sawi:2 Telur:1 Sosis:1 Fish roll:1 Bola lobster:3 Mi besar:1 Cireng:2 Cireng isi:1,12,24500,Lunas
+inv-3728,2026-12-03,19:35,982,Sawi:1 Sosis cocktail:1 Tofu:1 Ceker mercon:2 Cireng:1,6,16500,Lunas
+inv-3729,2026-12-03,19:37,760,Baso udang:2 Bola lobster:1 Crabstik:2 Mi besar:2 Jamur kuping:3 Sawi:1,11,24000,Lunas
+inv-3730,2026-12-03,19:41,1176,Jamur enoki:1 Jamur kuping:1 Es teh:1 Cumi mekar:1 Cikuwa:2 Telur:2 Krupuk:1 Bakso tahu:2 Stik salmon:1,12,27500,Lunas
+inv-3731,2026-12-03,19:42,325,Jamur enoki:1 Mi kecil:1 Es milo:1 Bakso jumbo:1 Cikuwa:1 Jamur kuping:1 Mi besar:1,7,19000,Lunas
+inv-3732,2026-12-03,19:43,1177,Sosis besar:1 Dumpling ayam:1 Chocolatos:1 Jamur salju:1,4,14500,Lunas
+inv-3733,2026-12-03,19:44,1178,Mi besar:1 Krupuk:1 Tahu bakso:1 Jamur kuping:3 Cireng:2,8,13500,Lunas
+inv-3734,2026-12-03,20:02,1054,Cuangki:2 Cikuwa:1 Cireng:1 Crabstik besar:1 Crabstik:3 Jamur enoki:3,11,26000,Lunas
+inv-3735,2026-12-03,20:04,1179,Jamur enoki:1 Sawi:1 Es jeruk:1 Bola lobster:2 Bakso mercon:2 Cireng:2 Mi kecil:1,10,24000,Lunas
+inv-3736,2026-12-03,20:08,1180,Paket seblak:1 Tahu:2 Markuni:2 Cireng:1,6,15000,Lunas
+inv-3737,2026-12-03,20:09,1181,Paket seblak:1 Gooday:1 Mi kecil:1,3,16000,Lunas
+inv-3738,2026-12-03,20:09,1182,Paket seblak:18,18,180000,Lunas
+inv-3739,2026-12-03,20:20,1183,Es batu:1 Cuangki:1 Cireng:1,3,4000,Lunas
+inv-3740,2026-12-03,20:09,1184,Paket seblak:2,2,20000,Lunas
+inv-3741,2026-12-04,16:37,261,Sawi:1 Telur:1 Sosis:1 Es jeruk:1 Jamur salju:1 Dumpling ayam:1 Pilus:1,7,17500,Lunas
+inv-3742,2026-12-04,16:40,1185,Sawi:1 Dumpling ayam:1 Telur:1 Crabstik:2 Mi kecil:2 Markuni:1,8,16000,Lunas
+inv-3743,2026-12-04,16:55,1015,Mi besar:1 Krupuk:2 Cumi mekar:1 Cikuwa:1 Tempura:1,6,10500,Lunas
+inv-3744,2026-12-04,16:56,1186,Crabstik besar:1 Cumi mekar:1 Jamur kuping:1 Sosis:1,4,9500,Lunas
+inv-3745,2026-12-04,16:57,1187,Fish roll:1 Telur:1 Mi besar:1 Capcin:1,4,13500,Lunas
+inv-3746,2026-12-04,16:58,1188,Odeng:1 Cikuwa:2 Baso udang:1 Es nutrisari:1 Krupuk:2 Kwetiaw:1 Tempura:1,9,18000,Lunas
+inv-3747,2026-12-04,17:20,185,Sawi:2 Sosis besar:1 Telur:1 Bakso sandwich:1 Crabstik besar:2 Sosis:2 Cireng isi:1 Pilus:1,11,26500,Lunas
+inv-3748,2026-12-04,17:25,1189,Sosis:1 Mi besar:1 Krupuk:2 Bakso tahu:3 Mi kecil:1,8,10000,Lunas
+inv-3749,2026-12-04,17:27,240,Sosis:1 Mi besar:1 Krupuk:3 Jamur kuping:2,7,11000,Lunas
+inv-3750,2026-12-04,17:28,1190,Mi besar:1 Markuni:2 Jamur enoki:2 Bakso tahu:3 Pilus:1 Mi kecil:1,10,13000,Lunas
+inv-3751,2026-12-04,17:34,603,Cuangki:1 Cikuwa:1 Tahu bakso:1 Baso besar:3 Bakso tahu:1,7,23500,Lunas
+inv-3752,2026-12-04,17:52,178,Sawi:1 Pilus:2 Telur:1 Beng-beng:1 Sosis besar:1 Bola lobster:1 Dumpling ayam:1 Mi kecil:1 Cireng:1,10,25000,Lunas
+inv-3753,2026-12-04,18:57,1191,Bakso 2k:8 Baso udang:1 Pilus:1,10,19000,Lunas
+inv-3754,2026-12-04,18:58,1192,Bakso jumbo:1 Bakso mercon:3 Crabstik:1 Jamur enoki:1,6,19000,Lunas
+inv-3755,2026-12-04,18:58,1193,Bakso jumbo:2 Bakso 2k:2 Tempura:2 Bakso mercon:1,7,19000,Lunas
+inv-3756,2026-12-04,18:59,1194,Bakso jumbo:2 Bakso 2k:1 Bola lobster:1 Bakso mercon:2 Bakso tahu:1,7,22000,Lunas
+inv-3757,2026-12-04,18:59,1195,Bakso jumbo:1 Bakso 2k:2 Bola lobster:2 Bakso mercon:1 Crabstik besar:1 Markuni:1,8,22000,Lunas
+inv-3758,2026-12-04,19:00,1196,Bakso jumbo:2 Bakso 2k:1 Cuangki:1,4,14000,Lunas
+inv-3759,2026-12-04,19:00,1197,Bakso jumbo:2 Bakso 2k:4 Telur:2 Ceker:1,9,26000,Lunas
+inv-3760,2026-12-04,19:01,1198,Bakso jumbo:1 Bakso 2k:3 Telur:2,6,17000,Lunas
+inv-3761,2026-12-04,19:01,1199,Bakso jumbo:1 Bakso 2k:3 Dumpling ayam:2,6,17000,Lunas
+inv-3762,2026-12-04,19:02,1200,Bakso jumbo:1 Bakso 2k:2 Crabstik:2,5,15000,Lunas
+inv-3763,2026-12-04,19:02,1201,Bakso jumbo:1 Bakso 2k:2 Crabstik:2,5,15000,Lunas
+inv-3764,2026-12-04,19:03,1202,Bakso jumbo:2 Bakso 2k:1 Baso besar:1 Tempura:3 Ceker:1,8,22000,Lunas
+inv-3765,2026-12-04,19:03,1203,Bakso jumbo:2 Bakso 2k:3 Bolado:1 Cuangki:1 Kwetiaw:2,9,27000,Lunas
+inv-3766,2026-12-04,19:04,1204,Bakso jumbo:1 Bakso 2k:2 Cireng:2 Sosis:1 Bakso tahu:1,7,14000,Lunas
+inv-3767,2026-12-04,19:04,1205,Bakso jumbo:1 Bakso 2k:3 Telur:1,5,14000,Lunas
+inv-3768,2026-12-04,19:05,1206,Bakso jumbo:1 Bakso 2k:2 Es nutrisari:1 Bakso tahu:1,5,14000,Lunas
+inv-3769,2026-12-04,19:05,1207,Bakso mercon:1 Bakso sandwich:1 Jamur salju:1 Sosis:2 Markuni:2,7,14000,Lunas
+inv-3770,2026-12-04,23:46,1208,Bola lobster:1 Jamur kuping:1,2,5000,Lunas
+inv-3771,2026-12-04,23:47,1209,Paket seblak:2 Bakso tahu:3 Mi kecil:1,6,24000,Lunas
+inv-3772,2026-12-05,15:35,1210,Telur:1 Mi bihun:1 Markuni:1 Bakso koin:1 Crabstik besar:2 Dimsum:1 Pilus:1,8,18500,Lunas
+inv-3773,2026-12-05,16:35,1211,Sawi:1 Jamur salju:1 Baso udang:1 Cumi mekar:1 Jamur kuping:3 Stik salmon:1 Sosis:3,11,21000,Lunas
+inv-3774,2026-12-05,16:38,1212,Sawi:1 Telur:1 Cireng:1 Sosis cocktail:1 Jamur enoki:3 Cuangki:2 Mi kecil:1,10,19500,Lunas
+inv-3775,2026-12-05,16:54,1213,Paket seblak:2,2,20000,Lunas
+inv-3776,2026-12-05,16:55,1214,Paket seblak:2,2,20000,Lunas
+inv-3777,2026-12-05,17:02,1215,Sawi:1 Sosis:1 Jamur enoki:1 Baso besar:3 Jamur kuping:3,9,26000,Lunas
+inv-3778,2026-12-05,17:05,1216,Jamur enoki:1 Sawi:1 Cumi mekar:1 Jamur salju:1 Stik salmon:2 Bakso mercon:3 Bola lobster:2,11,26000,Lunas
+inv-3779,2026-12-05,17:21,537,Jamur enoki:1 Mi besar:1 Sosis besar:3,5,19000,Lunas
+inv-3780,2026-12-05,17:24,537,Mi besar:1 Jamur enoki:1 Telur:3 Cikuwa:1 Tempura:3,9,19000,Lunas
+inv-3781,2026-12-05,17:27,537,Mi besar:1 Jamur enoki:1 Tahu bakso:1 Cireng isi:1,4,8500,Lunas
+inv-3782,2026-12-05,17:35,537,Jamur enoki:1 Telur:1 Ceker:1 Jamur salju:1,4,8500,Lunas
+inv-3783,2026-12-05,17:37,1217,Ceker:2 Cuangki:2 Jamur enoki:1 Telur:1 Cikuwa:1 Stik salmon:1,8,18000,Lunas
+inv-3784,2026-12-05,17:39,1218,Ceker:1 Dumpling ayam:1 Jamur enoki:1 Dimsum:2 Bakso mercon:1,6,16000,Lunas
+inv-3785,2026-12-05,17:40,1219,Baso udang:2 Otak-otak singapore:1,3,8000,Lunas
+inv-3786,2026-12-05,17:47,538,Bolado:1 Cireng:1 Dumpling ayam:1 Fish roll:1 Bakso tahu:1 Sawi:1,6,13500,Lunas
+inv-3787,2026-12-05,,1220,Dumpling ayam:1,1,3000,Lunas
+inv-3788,2026-12-05,18:06,1221,Bakso mercon:1 Bola lobster:1 Mi besar:1,3,8000,Lunas
+inv-3789,2026-12-05,18:26,1222,Baso udang:1 Fish roll:1 Jamur salju:1 Crabstik besar:3,6,15000,Lunas
+inv-3790,2026-12-05,19:00,1223,Cireng:1 Jamur salju:2 Cikuwa:1 Bola lobster:1 Mi besar:1,6,12000,Lunas
+inv-3791,2026-12-05,19:02,1224,Jamur salju:1 Sosis:1 Telur:1 Bola lobster:1 Crabstik:1 Bakso tahu:2 Dimsum:1,8,17500,Lunas
+inv-3792,2026-12-05,19:22,1225,Tempura:1 Stik salmon:1 Sosis besar:1 Dimsum:1 Cireng isi:1 Baso udang:1,6,15000,Lunas
+inv-3793,2026-12-05,19:27,1225,Telur:1 Tempura:1 Sosis:1 Chocolatos:1 Bakso sandwich:1 Bakso jumbo:1 Dimsum:1 Jamur kuping:2 Mi kecil:1,10,27500,Lunas
+inv-3794,2026-12-05,19:34,1226,Sawi:2 Cireng:2 Sosis cocktail:1 Tahu bakso:1 Crabstik besar:2 Bolado:2 Dumpling ayam:1 Tempura:1,12,30000,Lunas
+inv-3795,2026-12-05,19:53,1226,Baso udang:2 Cikuwa:1 Capcin:1 Bola lobster:1 Ceker mercon:1 Crabstik besar:3,9,30000,Lunas
+inv-3796,2026-12-05,19:55,1227,Baso udang:2 Cumi mekar:1 Capcin:1 Bakso sandwich:1 Crabstik besar:3 Ceker:1,9,27000,Lunas
+inv-3797,2026-12-05,19:58,1228,Baso udang:1 Cikuwa:1 Fish roll:1 Crabstik:3 Mi besar:1 Dumpling ayam:2 Bakso tahu:2 Mi kecil:3,14,29500,Lunas
+inv-3798,2026-12-05,19:59,1229,Baso udang:2 Dumpling ayam:1 Bakso koin:1 Telur:1 Crabstik:1,6,15500,Lunas
+inv-3799,2026-12-05,20:02,927,Cireng:1 Crabstik:1 Cumi mekar:1 Ceker mercon:1 Telur:1 Cuangki:1 Markuni:1,7,17500,Lunas
+inv-3800,2026-12-05,20:03,1230,Baso udang:1 Cireng:1 Cumi mekar:1 Dimsum:1 Jamur enoki:3 Tempura:1,8,15500,Lunas
+inv-3801,2026-12-05,20:04,1231,Baso udang:1 Cumi mekar:1 Dimsum:2 Jamur enoki:1 Crabstik besar:1 Bakso tahu:1 Tempura:1,8,17500,Lunas
+inv-3802,2026-12-05,20:05,1232,Krupuk:1 Mi besar:1 Jamur salju:2 Stik salmon:1 Kwetiaw:1,6,10000,Lunas
+inv-3803,2026-12-05,20:07,1233,Cikuwa:1 Cuangki:1 Es jeruk:1 Sosis cocktail:1 Bola lobster:1 Mi besar:1 Tempura:2,8,21500,Lunas
+inv-3804,2026-12-05,20:28,194,Baso udang:2 Ekor udang:1 Es teh:1 Cikuwa:2 Sosis:1,7,20000,Lunas
+inv-3805,2026-12-05,20:30,194,Bola lobster:1 Ekor udang:1 Telur:3 Markuni:2 Cireng isi:1,8,20000,Lunas
+inv-3806,2026-12-05,20:31,1234,Ceker:1 Dimsum:1 Mi kecil:1 Beng-beng:1 Sosis cocktail:1,5,15500,Lunas
+inv-3807,2026-12-05,20:33,107,Cikuwa:1 Crabstik:1 Ekor udang:1 Ceker mercon:3 Dumpling ayam:2,8,31000,Lunas
+inv-3808,2026-12-05,20:35,1235,Mi indomie:1 Telur:1,2,8000,Lunas
+inv-3809,2026-12-05,20:38,756,Baso udang:1 Dumpling ayam:1 Sosis cocktail:1 Dimsum:2 Telur:2 Cireng:1,8,21500,Lunas
+inv-3810,2026-12-05,20:41,756,Baso udang:1 Dimsum:1 Gooday:1 Sosis cocktail:1 Jamur kuping:3 Sawi:1,8,20500,Lunas
+inv-3811,2026-12-05,20:52,80,Jamur enoki:1 Jamur kuping:1 Jamur salju:1 Baso besar:1 Dumpling ayam:3 Ceker:2 Kwetiaw:1,10,25500,Lunas
+inv-3812,2026-12-05,20:54,1236,Krupuk:1 Jamur kuping:2 Dimsum:3,6,14000,Lunas
+inv-3813,2026-12-05,20:59,1237,Dumpling ayam:3 Crabstik besar:1 Jamur salju:1 Dimsum:1 Kwetiaw:1,7,18500,Lunas
+inv-3814,2026-12-05,21:01,1238,Cikuwa:1 Sosis cocktail:1 Bakso mercon:1 Krupuk:1,4,10500,Lunas
+inv-3815,2026-12-05,21:06,1162,Sosis:1 Telur:1 Fish roll:1 Jamur salju:1 Jamur kuping:1,5,11000,Lunas
+inv-3816,2026-12-05,21:08,1239,Kornet:1 Baso udang:1 Es milo:1 Tahu bakso:1 Jamur enoki:3 Bakso tahu:1,8,20500,Lunas
+inv-3817,2026-12-05,21:10,1240,Jamur enoki:1 Crabstik:1 Fish roll:1 Ceker mercon:2 Cireng:1 Jamur kuping:1,7,20500,Lunas
+inv-3818,2026-12-05,21:12,1241,Sosis:2 Nugget:2,4,8000,Lunas
+inv-3819,2026-12-05,21:14,1242,Cireng:2 Fish roll:1 Telur:1 Crabstik:1 Dimsum:1,6,13500,Lunas
+inv-3820,2026-12-05,21:17,1243,Mi besar:1 Sosis:1 Fish roll:1 Stik salmon:2 Pilus:1,6,11500,Lunas
+inv-3821,2026-12-05,21:21,1165,Sawi:1 Jamur salju:1 Telur:1 Es teh:1 Jamur kuping:2 Cuangki:3,9,19500,Lunas
+inv-3822,2026-12-05,21:24,1244,Jamur kuping:1 Jamur salju:2 Capcin:1 Dumpling ayam:1 Cuangki:1,6,16000,Lunas
+inv-3823,2026-12-05,21:27,1245,Sawi:1 Mi bihun:1 Jamur enoki:1 Chocolatos:1 Kwetiaw:3 Sosis:1 Pilus:1,9,19000,Lunas
+inv-3824,2026-12-05,21:51,1246,Fish roll:1 Cireng:1 Ceker:1 Bakso koin:1 Mi besar:2 Telur:1,7,15000,Lunas
+inv-3825,2026-12-05,21:52,1247,Gooday:1 Es teh:1,2,9000,Lunas
+inv-3826,2026-12-05,22:06,1248,Gooday:1 Es nutrisari:1,2,9000,Lunas
+inv-3827,2026-12-05,22:32,1249,Jamur enoki:1 Odeng besar:1 Cireng isi:2 Dimsum:2 Stik salmon:2 Sosis:1 Cireng:1,10,24000,Lunas
+inv-3828,2026-12-06,11:31,1250,Bolado:1 Cikuwa:1 Cuangki:1 Bakso sandwich:1 Stik salmon:1 Bola lobster:1 Cireng isi:1 Bakso tahu:1,8,21500,Lunas
+inv-3829,2026-12-06,11:32,1250,Bolado:2 Cikuwa:1 Cuangki:1 Jamur salju:1 Stik salmon:3,8,22500,Lunas
+inv-3830,2026-12-06,11:36,1251,Baso udang:2 Baso besar:1 Sosis cocktail:1 Cireng:2 Krupuk:1,7,15500,Lunas
+inv-3831,2026-12-06,11:40,1251,Jamur salju:2 Otak-otak singapore:4 Chocolatos:1 Bakso sandwich:1 Sawi:3,11,30500,Lunas
+inv-3832,2026-12-06,11:43,104,Telur:1 Cuangki:1 Mi besar:1 Sawi:1,4,8000,Lunas
+inv-3833,2026-12-06,11:44,14,Telur:1 Dumpling ayam:1 Bakso tahu:1 Es nutrisari:1,4,11000,Lunas
+inv-3834,2026-12-06,11:46,15,Telur:1 Baso udang:2 Pilus:1,4,8000,Lunas
+inv-3835,2026-12-06,11:47,1252,Mi besar:1 Sawi:1 Baso udang:1 Stik salmon:1 Bakso tahu:1,5,8000,Lunas
+inv-3836,2026-12-06,12:41,824,Bolado:1 Dumpling ayam:1 Jamur salju:1 Ceker:3 Dimsum:1 Tempura:1 Krupuk:1 Jamur kuping:1 Cireng:1,11,23500,Lunas
+inv-3837,2026-12-06,12:42,824,Dumpling ayam:1 Jamur salju:1 Jamur enoki:3 Crabstik besar:1 Krupuk:2,8,15500,Lunas
+inv-3838,2026-12-06,12:43,1253,Baso udang:1 Bola lobster:1 Tahu bakso:1 Dumpling ayam:1 Dimsum:1 Cireng isi:3 Cikuwa:1 Crabstik:1 Mi besar:2,12,29500,Lunas
+inv-3839,2026-12-06,12:44,998,Baso udang:1 Crabstik besar:1 Jamur salju:1 Dimsum:1 Cikuwa:3 Cireng isi:1,8,20500,Lunas
+inv-3840,2026-12-06,13:23,1254,Jamur enoki:1 Ceker:1 Bola lobster:1 Gooday:1 Bakso sandwich:1 Crabstik besar:1 Baso besar:3 Stik salmon:2 Cikuwa:1 Pilus:1,13,41500,Lunas
+inv-3841,2026-12-06,13:52,1255,Bakso koin:1 Baso udang:2 Bola lobster:1 Mi kecil:2 Tempura:1 Jamur kuping:1,8,14500,Lunas
+inv-3842,2026-12-06,14:15,1256,Baso udang:1 Cikuwa:2 Gooday:1 Sosis cocktail:1 Bola lobster:3 Crabstik besar:1,9,28500,Lunas
+inv-3843,2026-12-06,14:16,337,Bakso koin:1 Cikuwa:1 Cumi mekar:1 Bakso mercon:1 Dumpling ayam:2 Crabstik besar:2 Ceker mercon:2,10,33000,Lunas
+inv-3844,2026-12-06,14:18,1257,Cikuwa:1 Crabstik:1 Cuangki:2 Telur:2 Crabstik besar:1 Bola lobster:1 Bakso mercon:1 Dumpling ayam:1 Baso udang:1 Mi kecil:1,12,31000,Lunas
+inv-3845,2026-12-06,14:19,1258,Cikuwa:2 Dumpling ayam:2 Crabstik:1 Bakso mercon:1 Telur:3 Bolado:1 Sawi:2 Bola lobster:1,13,37000,Lunas
+inv-3846,2026-12-06,14:20,1259,Mi indomie:1,1,5000,Lunas
+inv-3847,2026-12-06,14:20,1260,Gooday:2,2,10000,Lunas
+inv-3848,2026-12-06,15:02,1261,Bolado:1 Cikuwa:1 Cumi mekar:1 Bakso sandwich:1 Telur:2 Cuangki:3 Mi besar:2,11,30000,Lunas
+inv-3849,2026-12-06,15:41,1262,Chocolatos:1 White coffee:2 Krupuk:1,4,16000,Lunas
+inv-3850,2026-12-06,15:46,1263,Cuangki:2 Fish roll:1 Kwetiaw:3 Telur:3 Cikuwa:2 Bola lobster:1,12,30500,Lunas
+inv-3851,2026-12-06,16:18,170,Jamur enoki:1 Jamur kuping:2 Cuangki:2 Crabstik:1 Mi besar:2 Dimsum:1 Bolado:1 Bakso tahu:2 Crabstik besar:1,13,30000,Lunas
+inv-3852,2026-12-06,16:23,1090,Bolado:1 Crabstik besar:1 Bakso mercon:3 Telur:1 Dumpling ayam:1 Bola lobster:1,8,26000,Lunas
+inv-3853,2026-12-06,17:04,1264,Cireng:2 Jamur enoki:1 Bola lobster:3 Bakso mercon:3 Sawi:1,10,23000,Lunas
+inv-3854,2026-12-06,17:06,1265,Jamur enoki:1 Sawi:2 Bakso sandwich:1 Bolado:2 Crabstik besar:3,9,26500,Lunas
+inv-3855,2026-12-06,17:08,1266,Sawi:1 Cireng:1 Mi kecil:2 Mi besar:2 Cuangki:1 Markuni:1,8,11000,Lunas
+inv-3856,2026-12-06,18:40,1267,Sawi:1 Krupuk:2 Mi besar:1 Es teh:1 Bolado:1 Telur:1 Jamur enoki:1,8,19000,Lunas
+inv-3857,2026-12-06,18:43,1268,Jamur enoki:1 Baso udang:1 Jamur kuping:1 Cuangki:3,6,12000,Lunas
+inv-3858,2026-12-06,18:45,1269,Baso udang:2 Ekor udang:1 Bakso koin:1 Bakso tahu:1,5,11500,Lunas
+inv-3859,2026-12-06,18:52,1270,Pilus:4 Gooday:1 Crabstik:1 Kwetiaw:2 Bakso jumbo:1 Cireng isi:3 Dumpling ayam:1 Mi besar:1,14,32000,Lunas
+inv-3860,2026-12-06,20:43,1271,Cuangki:3 Dumpling ayam:1 Gooday:1 Jamur salju:1 Bakso tahu:1 Tempura:1,8,17500,Lunas
+inv-3861,2026-12-06,20:44,1272,Cireng:1 Cuangki:1 Bola lobster:3 Kwetiaw:1 Baso udang:1 Sosis:1,8,18000,Lunas
+inv-3862,2026-12-07,14:43,571,Baso udang:3 Jamur salju:2 Mi kecil:1 Jamur kuping:1,7,12000,Lunas
+inv-3863,2026-12-07,14:43,1273,Sawi:1 Mi kecil:1 Krupuk:1 Ceker:1,4,5000,Lunas
+inv-3864,2026-12-07,14:46,1274,Cumi mekar:1 Kwetiaw:1 Jamur salju:1 Pilus:1,4,7000,Lunas
+inv-3865,2026-12-07,14:52,1275,Paket seblak:2,2,20000,Lunas
+inv-3866,2026-12-07,14:52,1276,Bakso tahu:6 Es nutrisari:1,7,10000,Lunas
+inv-3867,2026-12-07,14:53,1277,Paket seblak:2,2,20000,Lunas
+inv-3868,2026-12-07,14:53,1278,Paket seblak:2,2,20000,Lunas
+inv-3869,2026-12-07,14:53,1279,Es teh:1,1,4000,Lunas
+inv-3870,2026-12-07,15:04,1280,Baso udang:2 Crabstik:1 Baso besar:3 Mi kecil:1 Sosis:2,9,27000,Lunas
+inv-3871,2026-12-07,15:06,346,Baso udang:2 Crabstik besar:1 Chocolatos:1 Cikuwa:1 Mi kecil:2 Pilus:2,9,19000,Lunas
+inv-3872,2026-12-07,15:23,1281,Mi besar:1 Stik salmon:1 Dumpling ayam:1 Ceker:2 Mi kecil:1,6,12000,Lunas
+inv-3873,2026-12-07,15:24,1281,Mi besar:1 Stik salmon:1 Cireng isi:1 Ceker:3,6,12000,Lunas
+inv-3874,2026-12-07,15:28,1282,Crabstik besar:1 Fish roll:1 Stik salmon:1 Es nutrisari:1 Bakso sandwich:1 Ceker:2 Bakso tahu:1,8,20000,Lunas
+inv-3875,2026-12-07,15:31,1283,Cuangki:2 Bola lobster:1 Es nutrisari:1 Crabstik:3 Jamur enoki:3 Bakso mercon:2 Sosis:1,13,34000,Lunas
+inv-3876,2026-12-07,15:34,1284,Jamur enoki:1 Pilus:1 Jamur salju:1 Ceker:1 Ceker mercon:2 Kwetiaw:1 Cuangki:1 Markuni:1,9,21500,Lunas
+inv-3877,2026-12-07,15:42,1241,Tempura:5 Nugget:2,7,9000,Lunas
+inv-3878,2026-12-07,16:49,1285,Paket seblak:1,1,10000,Lunas
+inv-3879,2026-12-07,16:50,1286,Paket seblak:1,1,10000,Lunas
+inv-3880,2026-12-07,18:51,1287,Paket seblak:1,1,10000,Lunas
+inv-3881,2026-12-07,19:10,1288,Paket seblak:1,1,10000,Lunas
+inv-3882,2026-12-07,16:53,1289,Sawi:1 Pilus:1 Telur:1 Mi besar:1 Kwetiaw:1 Cireng:1,6,10000,Lunas
+inv-3883,2026-12-07,16:55,1290,Pilus:1 Tempura:1 Kornet:1 Dumpling ayam:1 Ceker:1 Cikuwa:3 Dimsum:1 Cireng:1,10,25000,Lunas
+inv-3884,2026-12-07,17:12,1291,Jamur enoki:1 Sosis:1 Sawi:1 Kwetiaw:3 Baso udang:1 Dumpling ayam:1 Pilus:1,9,17000,Lunas
+inv-3885,2026-12-07,17:17,858,Baso udang:2 Cikuwa:1 Bakso koin:1 Dimsum:3 Jamur enoki:1 Crabstik besar:1 Cireng isi:1 Bola lobster:1 Telur:3 Pilus:1,15,38500,Lunas
+inv-3886,2026-12-07,17:19,1292,Baso udang:1 Cikuwa:1 Cumi mekar:1 Dumpling ayam:2 Sosis:2 Bola lobster:1 Pilus:1,9,21500,Lunas
+inv-3887,2026-12-07,17:21,1293,Baso udang:1 Baso besar:1 Jamur salju:1 Bola lobster:3 Mi besar:1 Sawi:1,8,20500,Lunas
+inv-3888,2026-12-07,17:23,1294,Baso udang:1 Fish roll:1 Cumi mekar:1 Bolado:1 Dumpling ayam:3 Crabstik besar:1,8,24000,Lunas
+inv-3889,2026-12-07,19:03,346,Sawi:1 Telur:1 Jamur salju:1 Chocolatos:1 Bakso mercon:1 Stik salmon:1 Bakso tahu:1,7,16500,Lunas
+inv-3890,2026-12-07,19:05,1295,Sawi:1 Telur:1 Cireng isi:2,4,8000,Lunas
+inv-3891,2026-12-07,19:10,1296,Es teh:1,1,4000,Lunas
+inv-3892,2026-12-07,19:25,1297,Sawi:1 Cireng:1 Mi kecil:1 Mi besar:1 Dumpling ayam:2,6,11000,Lunas
+inv-3893,2026-12-07,19:26,1298,Sawi:1 Sosis:1 Mi kecil:5 Bakso koin:1,8,10500,Lunas
+inv-3894,2026-12-07,19:28,547,Sawi:1 Bakso koin:1 Jamur enoki:2 Cireng:3 Mi kecil:2,9,12500,Lunas
+inv-3895,2026-12-07,19:56,1299,Es teh:1,1,4000,Lunas
+inv-3896,2026-12-07,20:01,1216,Mi besar:1 Jamur enoki:1 Cikuwa:2 Dimsum:1 Markuni:3 Cireng:1,9,17000,Lunas
+inv-3897,2026-12-07,20:02,1300,Sawi:1 Fish roll:1 Sosis:1 Chocolatos:1 Bakso tahu:3,7,13500,Lunas
+inv-3898,2026-12-07,20:32,300,Sawi:1 Ceker:1 Nugget:1 Bakso koin:1 Bakso mercon:1 Stik salmon:3 Tempura:1,9,17500,Lunas
+inv-3899,2026-12-07,20:35,1301,Jamur enoki:1 Jamur salju:1 Cumi mekar:1 Bola lobster:1 Sosis besar:2 Markuni:1,7,20000,Lunas
+inv-3900,2026-12-07,20:41,1302,Telur:1 Jamur salju:1 Cumi mekar:1 Tahu bakso:1 Bakso mercon:1 Bola lobster:1,6,15500,Lunas
+inv-3901,2026-12-07,20:49,1303,Pilus:1 Jamur salju:1 Sawi:1 Sosis:2 Ceker:3 Baso udang:1 Tempura:1,10,16500,Lunas
+inv-3902,2026-12-08,13:52,1304,Baso udang:1 Cikuwa:1 Dimsum:1 Telur:3 Ceker:1,7,19000,Lunas
+inv-3903,2026-12-08,13:53,1305,Baso udang:5 Cikuwa:1 Tahu bakso:1 Tempura:1 Markuni:1,9,17500,Lunas
+inv-3904,2026-12-08,14:38,984,Sawi:1 Jamur salju:3 Ekor udang:1 Es susu:1 Sosis besar:2 Stik salmon:3 Pilus:1,12,30500,Lunas
+inv-3905,2026-12-08,15:05,1306,Jamur enoki:2 Seblak:1 Es teh:1 Telur:2 Bakso mercon:2,8,30000,Lunas
+inv-3906,2026-12-08,15:37,1307,Paket seblak:1,1,10000,Lunas
+inv-3907,2026-12-08,15:38,1308,Dumpling ayam:1 Es jeruk:1 Krupuk:1,3,10000,Lunas
+inv-3908,2026-12-08,15:38,346,Gooday:2 Es teh:2 Jamur salju:1,5,19500,Lunas
+inv-3909,2026-12-08,15:39,1309,Bakso 2k:2 Bakso mercon:1 Bakso jumbo:2 Bola lobster:1 Jamur kuping:1 Cireng isi:2,9,26000,Lunas
+inv-3910,2026-12-08,15:39,1310,Dumpling ayam:1 Es krim:2 Ceker:3 Jamur enoki:1,7,21000,Lunas
+inv-3911,2026-12-08,15:39,1311,Sosis cocktail:2 Bolado:1 Cuangki:2 Pilus:1,6,17000,Lunas
+inv-3912,2026-12-08,15:40,1312,Paket seblak:1 Es susu:1 Cireng:1,3,15000,Lunas
+inv-3913,2026-12-08,15:40,1313,Paket seblak:2 Otak-otak singapore:1 Pilus:1 Tempura:1,5,26000,Lunas
+inv-3914,2026-12-08,17:17,1314,Mi kecil:1 Krupuk:1 Nugget:1 Crabstik besar:2 Kwetiaw:1 Telur:2,8,18000,Lunas
+inv-3915,2026-12-08,17:18,1315,Krupuk:1 Mi kecil:2 Ceker:1 Es teh:1 Crabstik besar:1 Mi besar:1 Bakso tahu:1,8,15000,Lunas
+inv-3916,2026-12-08,17:19,1316,Dumpling ayam:2 Jamur enoki:1 Baso udang:1 Cikuwa:3 Sawi:1,8,20000,Lunas
+inv-3917,2026-12-08,17:54,655,Bolado:1 Baso udang:1 Crabstik besar:3 Cireng:2 Markuni:1 Tempura:2,10,21000,Lunas
+inv-3918,2026-12-08,17:55,1317,Baso udang:2 Cikuwa:1 Es teh:1 Jamur salju:1,5,12500,Lunas
+inv-3919,2026-12-08,17:56,1168,Baso udang:1 Dumpling ayam:1 Jamur salju:1 Kwetiaw:2 Mi kecil:1,6,11500,Lunas
+inv-3920,2026-12-08,17:57,570,Dumpling ayam:1 Crabstik besar:1 Sosis cocktail:1 Krupuk:1,4,10500,Lunas
+inv-3921,2026-12-08,18:21,1318,Bolado:1 Baso udang:1 Ceker mercon:2 Dumpling ayam:1 Mi besar:1 Cireng isi:1 Pilus:1,8,25000,Lunas
+inv-3922,2026-12-08,18:33,1318,Baso udang:1 Dumpling ayam:2 Cuangki:1 Sosis besar:3,7,25000,Lunas
+inv-3923,2026-12-08,18:35,1229,Baso udang:3 Cumi mekar:1 Chocolatos:1 Dimsum:2 Cireng isi:1 Krupuk:1,9,22500,Lunas
+inv-3924,2026-12-08,18:37,1319,Baso udang:4 Kornet:1 Dumpling ayam:1 Sawi:1,7,17000,Lunas
+inv-3925,2026-12-08,18:39,1320,Bola lobster:1 Bolado:1 Es jeruk:1 Krupuk:1 Tempura:2,6,17000,Lunas
+inv-3926,2026-12-08,18:41,1321,Bola lobster:1 Dumpling ayam:1 Telur:2 Jamur kuping:1 Crabstik besar:2 Markuni:1,8,21000,Lunas
+inv-3927,2026-12-08,18:42,1322,Es teh:1 Gooday:1,2,9000,Lunas
+inv-3928,2026-12-08,20:41,1323,Jamur kuping:1 Sawi:1 Tahu:1 Cumi mekar:1 Telur:3 Jamur enoki:2 Mi kecil:1,10,20500,Lunas
+inv-3929,2026-12-08,20:43,1324,Jamur kuping:1 Telur:1 Twister dumpling:1 Bola lobster:3 Krupuk:1 Mi kecil:2,9,20000,Lunas
+inv-3930,2026-12-08,21:12,1325,Sawi:1 Bola lobster:1 Sosis:1 Gooday:1 Dimsum:3,7,20000,Lunas
+inv-3931,2026-12-08,21:46,1326,Mi telur gulung:1 Gooday:3 Cireng isi:2 Cireng:1,7,25000,Lunas
+inv-3932,2026-12-09,14:08,1327,Baso udang:2 Cikuwa:1 Chocolatos:1 Bakso koin:1 Sosis:1 Bakso mercon:2 Jamur enoki:1 Mi kecil:2 Markuni:1,12,27500,Lunas
+inv-3933,2026-12-09,14:11,1328,Jamur enoki:1 Baso udang:1 Es nutrisari:1 Ceker:1 Cikuwa:3,7,19000,Lunas
+inv-3934,2026-12-09,14:12,1329,Cikuwa:1 Dumpling ayam:2 Mi kecil:1 Capcin:1,5,16000,Lunas
+inv-3935,2026-12-09,16:25,78,Baso udang:2 Dumpling ayam:2 Cumi mekar:1 Mi besar:1 Sawi:2,8,16500,Lunas
+inv-3936,2026-12-09,16:46,1330,Paket seblak:1 Gooday:1 Pilus:1,3,16000,Lunas
+inv-3937,2026-12-09,16:47,1331,Paket seblak:1 Es teh:1 Mi besar:1,3,16000,Lunas
+inv-3938,2026-12-09,16:47,1332,Paket seblak:3,3,30000,Lunas
+inv-3939,2026-12-09,16:48,1333,Es teh:4,4,16000,Lunas
+inv-3940,2026-12-09,16:48,1334,Paket seblak:2 Cuangki:1 Krupuk:3,6,25000,Lunas
+inv-3941,2026-12-09,16:49,1187,Kwetiaw:2 Telur:1 Sosis:1,4,9000,Lunas
+inv-3942,2026-12-09,16:51,1335,Telur:1 Kornet:1 Tempura:1 Bakso mercon:2 Cikuwa:2 Mi besar:1 Krupuk:1 Markuni:1,10,25000,Lunas
+inv-3943,2026-12-09,16:52,1187,Cuangki:2 Telur:1 Sawi:1 Pilus:1,5,9000,Lunas
+inv-3944,2026-12-09,17:12,1336,Mi besar:1 Telur:1 Sosis:1 Jamur enoki:2 Cuangki:1 Pilus:1,7,14000,Lunas
+inv-3945,2026-12-09,17:13,1337,Telur:1 Dumpling ayam:2 Mi kecil:1 Ceker:1 Sosis:3,8,18000,Lunas
+inv-3946,2026-12-09,17:14,1111,Sawi:1 Telur:1 Sosis cocktail:1 Bakso jumbo:1 Mi besar:3 Tempura:1 Markuni:1,9,20500,Lunas
+inv-3947,2026-12-09,17:38,835,Jamur enoki:1 Pilus:2 Es nutrisari:1 Sosis cocktail:1 Jamur kuping:3 Kwetiaw:3 Sawi:1 Cireng:1,13,25500,Lunas
+inv-3948,2026-12-09,17:56,1338,Paket seblak:6,6,60000,Lunas
+inv-3949,2026-12-09,18:06,1339,Es teh:1,1,4000,Lunas
+inv-3950,2026-12-09,18:19,1123,Sawi:1 Pilus:1 Kwetiaw:1 Sosis:3 Stik salmon:1 Jamur kuping:1 Bakso tahu:1,9,15000,Lunas
+inv-3951,2026-12-09,18:42,1340,Pilus:1 Jamur salju:1 Es jeruk:1 Cikuwa:1 Cuangki:1 Baso udang:2 Dumpling ayam:1 Sawi:1,9,21500,Lunas
+inv-3952,2026-12-09,18:43,1341,Mi besar:1 Es teh:1,2,6000,Lunas
+inv-3953,2026-12-09,19:04,250,Jamur enoki:1 Cuangki:2 Stik salmon:1 Bolado:3 Bakso mercon:2 Pilus:1,10,30000,Lunas
+inv-3954,2026-12-09,19:06,325,Jamur enoki:1 Twister dumpling:1 Tahu bakso:1 Dumpling ayam:1 Cikuwa:2 Baso besar:2,8,26500,Lunas
+inv-3955,2026-12-09,19:53,1342,Mi kecil:2 Krupuk:2 Telur:1 Jamur kuping:1 Sawi:1,7,10000,Lunas
+inv-3956,2026-12-09,19:54,1343,Mi kecil:3 Cuangki:3,6,9000,Lunas
+inv-3957,2026-12-09,19:56,350,Telur:1 Dumpling ayam:1 Jamur kuping:2 Cireng isi:1 Ceker:2,7,16000,Lunas
+inv-3958,2026-12-09,22:48,1344,Paket seblak:2,2,20000,Lunas
+inv-3959,2026-12-09,22:49,1345,Paket seblak:2 Es teh:1,3,24000,Lunas
+inv-3960,2026-12-09,22:49,1346,Paket seblak:1 Gooday:1 Stik salmon:1 Dumpling ayam:1 Pilus:3 Sawi:1,8,24000,Lunas
+inv-3961,2026-12-09,22:50,1347,Jamur enoki:2 Baso besar:3 Crabstik:3 Sawi:2,10,30000,Lunas
+inv-3962,2026-12-10,13:58,1348,Seblak:2 Sosis:2,4,24000,Lunas
+inv-3963,2026-12-10,13:58,1349,Seblak:1 Sosis cocktail:1 Jamur salju:1 Dumpling ayam:1 Jamur kuping:2,6,22000,Lunas
+inv-3964,2026-12-10,13:59,1350,Baso udang:5 Cuangki:1 Chocolatos:1 Cireng:1,8,18000,Lunas
+inv-3965,2026-12-10,14:00,1351,Baso udang:2 Jamur enoki:1 Ceker:2 Kwetiaw:2 Sosis:1 Mi besar:1 Krupuk:1,10,19000,Lunas
+inv-3966,2026-12-10,14:18,1352,Sawi:1 Telur:1 Markuni:1 Jamur enoki:3 Ceker:1 Cuangki:2 Mi kecil:2,11,19000,Lunas
+inv-3967,2026-12-10,16:17,1353,Sawi:2 Krupuk:3 Markuni:1 Sosis cocktail:1 Sosis besar:1 Bakso mercon:1 Cuangki:3 Bakso tahu:1 Mi kecil:1 Pilus:1,15,26500,Lunas
+inv-3968,2026-12-10,17:22,1354,Jamur enoki:1 Mi besar:1 Bolado:2 Crabstik:3 Bakso mercon:3 Baso besar:1 Sosis besar:1 Sosis:2 Ceker:2 Dimsum:1 Dumpling ayam:2 Telur:1 Cuangki:2 Cireng isi:1 Markuni:1,24,69000,Lunas
+inv-3969,2026-12-10,19:41,1355,Jamur enoki:1 Sawi:1 Cireng:1 Es nutrisari:1 Jamur salju:1 Pilus:1 Markuni:3 Bakso tahu:1,10,14500,Lunas
+inv-3970,2026-12-10,19:42,1356,Baso udang:1 Dumpling ayam:1 Jamur salju:1 Bakso mercon:2 Markuni:1,6,13500,Lunas
+inv-3971,2026-12-10,20:56,1357,Sawi:1 Ceker:1 Krupuk:2 Sosis cocktail:1 Sosis:2 Markuni:1,8,13500,Lunas
+inv-3972,2026-12-10,20:59,170,Jamur enoki:1 Fish roll:1 Dimsum:3 Ceker mercon:3 Krupuk:1,9,29500,Lunas
+inv-3973,2026-12-10,21:28,1358,Krupuk:2 Fish roll:1 Otak-otak singapore:1 Gooday:1 Jamur salju:1 Bola lobster:3 Dimsum:2 Pilus:1 Baso udang:1,13,33000,Lunas
+inv-3974,2026-12-10,21:40,1359,Beng-beng:1,1,6000,Lunas
+inv-3975,2026-12-10,21:53,1360,Es milo:1 Gooday:1 Markuni:1,3,10000,Lunas
+inv-3976,2026-12-11,11:33,1361,Cuangki:2 Cumi mekar:1 Es nutrisari:1 Jamur salju:1 Crabstik:2 Cireng:1,8,19000,Lunas
+inv-3977,2026-12-11,11:34,1362,Dumpling ayam:4 Cumi mekar:3 Fish roll:1,8,22000,Lunas
+inv-3978,2026-12-11,11:35,1363,Cumi mekar:1 Dumpling ayam:3 Crabstik:3,7,20500,Lunas
+inv-3979,2026-12-11,12:22,1364,Dumpling ayam:2 Fish roll:1 Es milo:1 Cikuwa:1,5,15500,Lunas
+inv-3980,2026-12-11,13:07,1365,Es buah:1 Bakso sandwich:1 Jamur enoki:1 Cikuwa:1,4,15500,Lunas
+inv-3981,2026-12-11,13:16,1366,Cireng:2 Kwetiaw:2 Telur:1 Ceker mercon:3 Cikuwa:2 Sosis besar:3 Bakso mercon:3 Mi kecil:1,17,55000,Lunas
+inv-3982,2026-12-11,13:17,1367,Baso udang:2 Cumi mekar:2,4,9000,Lunas
+inv-3983,2026-12-11,13:23,1368,Cikuwa:1 Jamur kuping:1 Mi kecil:1 Sosis:1 Mi besar:3,7,14000,Lunas
+inv-3984,2026-12-11,13:24,1369,Crabstik besar:1 Dumpling ayam:1 Cumi mekar:1 Kwetiaw:3 Krupuk:2,8,16500,Lunas
+inv-3985,2026-12-11,13:34,1370,Dumpling ayam:2 Jamur enoki:1 Es milo:1 Cikuwa:1 Telur:1,6,18000,Lunas
+inv-3986,2026-12-11,13:37,1371,Cuangki:2 Cireng:2 Fish roll:1 Cumi mekar:1 Ceker:3 Mi kecil:1 Krupuk:1,11,19000,Lunas
+inv-3987,2026-12-11,14:38,1372,Baso udang:1 Cikuwa:1 Jamur enoki:2 Dimsum:3 Crabstik:2 Dumpling ayam:1 Telur:1 Bakso tahu:3,14,33000,Lunas
+inv-3988,2026-12-11,18:23,1373,Sawi:1 Chocolatos:1 Crabstik besar:3 Jamur enoki:2 Mi kecil:1,8,20000,Lunas
+inv-3989,2026-12-11,15:17,694,Dumpling ayam:3 Crabstik besar:1 Jamur salju:1 Telur:1,6,16500,Lunas
+inv-3990,2026-12-11,15:18,1374,Dumpling ayam:1 Krupuk:1 Sawi:1 Chocolatos:1 Jamur salju:1,5,11500,Lunas
+inv-3991,2026-12-11,15:19,1375,Dumpling ayam:2 Jamur enoki:1 Kwetiaw:3 Jamur kuping:2,8,18000,Lunas
+inv-3992,2026-12-11,15:20,325,Baso udang:1 Cireng:1 Jamur salju:1 Bakso jumbo:1 Bakso mercon:1 Jamur kuping:1 Markuni:1 Bakso tahu:1,8,16500,Lunas
+inv-3993,2026-12-11,15:25,571,Krupuk:3 Cikuwa:1 Chocolatos:1 Bakso sandwich:1,6,14500,Lunas
+inv-3994,2026-12-11,15:27,1376,Cireng:1 Cuangki:2 Kwetiaw:1 Mi besar:2 Sawi:3 Bakso tahu:1 Markuni:1,11,16000,Lunas
+inv-3995,2026-12-11,16:14,1377,Es buah:2,2,14000,Lunas
+inv-3996,2026-12-11,17:18,951,Jamur enoki:1 Tahu bakso:1 Sosis besar:2 Cikuwa:3 Bakso tahu:1,8,24500,Lunas
+inv-3997,2026-12-11,17:20,1378,Ceker:1 Cireng:1 Dumpling ayam:1 Jamur salju:1 Dimsum:2 Bolado:2 Tempura:1,9,24500,Lunas
+inv-3998,2026-12-11,19:20,1379,Paket seblak:1 Ceker mercon:2 Markuni:1,4,21000,Lunas
+inv-3999,2026-12-11,19:23,944,Sawi:1 Jamur enoki:1 Odeng:1 Bolado:2 Sosis:3 Mi besar:1 Cuangki:1 Crabstik besar:1,11,27000,Lunas
+inv-4000,2026-12-11,19:25,789,Mi besar:1 Sawi:2 Telur:1 Bolado:1 Bola lobster:3 Cuangki:2,10,25000,Lunas
+inv-4001,2026-12-11,19:28,1380,Paket seblak:1 Fish roll:1 Jamur salju:1 Tempura:3,6,17000,Lunas
+inv-4002,2026-12-11,19:42,884,Cuangki:2 Cireng:1 Baso udang:1 Jamur salju:1 Cikuwa:1 Bakso tahu:3,9,14500,Lunas
+inv-4003,2026-12-11,19:44,1381,Paket seblak:6,6,60000,Lunas
+inv-4004,2026-12-11,19:46,1382,Cireng:5,5,5000,Lunas
+inv-4005,2026-12-11,19:50,189,Jamur enoki:1 Jamur salju:1 Bakso sandwich:1 Bakso mercon:1 Baso besar:1 Cuangki:1 Bola lobster:2 Sosis:1 Tempura:1,10,26000,Lunas
+inv-4006,2026-12-11,19:51,1014,Jamur kuping:1 Crabstik besar:1 Dimsum:1 Ceker mercon:2 Stik salmon:1,6,20000,Lunas
+inv-4007,2026-12-11,19:54,1383,Cireng isi:5 Cuangki:1 Pilus:1 Krupuk:1,8,14000,Lunas
+inv-4008,2026-12-11,20:15,1384,Paket seblak:1 Jamur enoki:1 Chocolatos:1 Baso udang:1,4,19000,Lunas
+inv-4009,2026-12-11,20:18,1385,Jamur enoki:1 Jamur kuping:1 Es milo:1 Bakso sandwich:1 Cireng isi:1 Sosis:1 Krupuk:1,7,16500,Lunas
+inv-4010,2026-12-11,20:26,21,Jamur enoki:1 Pilus:2 Otak-otak singapore:1 Jamur salju:1 Bolado:2 Cuangki:3 Dumpling ayam:2 Mi kecil:1,13,32500,Lunas
+inv-4011,2026-12-11,20:28,69,Sosis besar:1 Pilus:1 Chocolatos:1 Jamur salju:1 Ceker mercon:2 Crabstik:3 Sawi:1 Cireng:2 Markuni:1,13,35500,Lunas
+inv-4012,2026-12-11,20:29,1386,Es nutrisari:2,2,8000,Lunas
+inv-4013,2026-12-11,20:42,1387,Paket seblak:2,2,20000,Lunas
+inv-4014,2026-12-11,20:42,1388,Paket seblak:2,2,20000,Lunas
+inv-4015,2026-12-11,20:44,1389,Mi indomie:1 Telur:1 Jamur kuping:2 Baso udang:3 Tempura:1,8,19000,Lunas
+inv-4016,2026-12-11,20:48,325,Jamur enoki:1 Pilus:1 Tahu:1 Es nutrisari:1 Bakso sandwich:1 Bakso mercon:3 Crabstik:1 Ceker mercon:1 Dumpling ayam:2,12,34500,Lunas
+inv-4017,2026-12-11,21:12,490,Jamur enoki:1 Crabstik besar:1 Bakso sandwich:1 Baso besar:2 Kwetiaw:1,6,20500,Lunas
+inv-4018,2026-12-11,21:14,1390,Jamur enoki:1 Krupuk:3 Bakso sandwich:1 Dimsum:2 Kwetiaw:2 Mi kecil:1,10,19500,Lunas
+inv-4019,2026-12-11,21:37,1391,Gooday:1 Beng-beng:1 Bolado:2,4,21000,Lunas
+inv-4020,2026-12-12,11:34,1392,Jamur enoki:1 Krupuk:1 Mi kecil:1 Ceker:3 Sosis:1 Jamur kuping:2 Cireng isi:1 Cuangki:1,11,20000,Lunas
+inv-4021,2026-12-12,11:35,1107,Cuangki:1 Dumpling ayam:2 Jamur enoki:1 Bola lobster:2 Sawi:1 Pilus:1,8,18000,Lunas
+inv-4022,2026-12-12,11:36,1393,Cuangki:3 Jamur enoki:1 Chocolatos:1 Bola lobster:2,7,19000,Lunas
+inv-4023,2026-12-12,11:49,1394,Baso udang:2 Cikuwa:1 Bakso mercon:1 Kwetiaw:1 Pilus:1,6,13000,Lunas
+inv-4024,2026-12-12,12:02,1395,Baso udang:2 Cikuwa:1 Sosis:2 Cireng:1 Sawi:1,7,13000,Lunas
+inv-4025,2026-12-12,12:03,1396,Cumi mekar:1 Krupuk:2 Jamur salju:1 Bakso jumbo:1 Kwetiaw:3,8,17000,Lunas
+inv-4026,2026-12-12,12:04,1397,Cumi mekar:1 Dumpling ayam:1 Bakso mercon:2 Jamur kuping:1 Baso udang:2,7,17500,Lunas
+inv-4027,2026-12-12,12:26,1398,Baso udang:2 Crabstik besar:1 Cikuwa:1 Mi besar:2 Bakso tahu:2 Sosis:1 Krupuk:1,10,19000,Lunas
+inv-4028,2026-12-12,12:27,768,Baso udang:1 Cikuwa:1 Chocolatos:1 Cumi mekar:1 Dimsum:2 Sosis:1,7,20500,Lunas
+inv-4029,2026-12-12,12:32,1399,Baso udang:2 Dumpling ayam:1 Sosis cocktail:1 Telur:3 Mi kecil:1,8,20500,Lunas
+inv-4030,2026-12-12,16:33,1400,Jamur enoki:1 Odeng:1 Bakso jumbo:3 Jamur kuping:1,6,20000,Lunas
+inv-4031,2026-12-12,16:34,170,Jamur enoki:1 Sawi:1 Telur:1 Jamur salju:1 Baso udang:1 Crabstik:1 Cikuwa:1 Dumpling ayam:1 Mi besar:1,9,20500,Lunas
+inv-4032,2026-12-12,17:40,1401,Markuni:1 Bakso koin:1 Es jeruk:1 Jamur salju:1 Sosis:1,5,13000,Lunas
+inv-4033,2026-12-12,17:44,1401,Sawi:1 Jamur enoki:1 Odeng:1 Beng-beng:1 Sosis cocktail:1 Telur:2 Jamur kuping:1 Crabstik besar:1 Bola lobster:1,10,27500,Lunas
+inv-4034,2026-12-12,18:48,547,Baso udang:2 Dumpling ayam:1 Jamur salju:1 Bolado:2 Cireng:1,7,19500,Lunas
+inv-4035,2026-12-12,18:52,90,Sawi:1 Jamur salju:1 Mi kecil:2 Cumi mekar:1 Tempura:1 Baso udang:1 Mi besar:1,8,12000,Lunas
+inv-4036,2026-12-12,18:54,1402,Sawi:1 Jamur kuping:1 Tofu:1 Gooday:1 Krupuk:3 Tempura:1,8,13000,Lunas
+inv-4037,2026-12-12,18:55,997,Sawi:1 Mi besar:1 Dumpling ayam:1 Jamur salju:1,4,7500,Lunas
+inv-4038,2026-12-12,18:56,997,Sawi:1 Baso udang:2 Tahu:1 Jamur salju:1,5,7500,Lunas
+inv-4039,2026-12-12,18:58,1403,Telur:1 Dumpling ayam:1 Cireng:1 Pilus:1,4,8000,Lunas
+inv-4040,2026-12-12,19:00,1404,Sawi:1 Telur:1 Jamur enoki:1 Es milo:1 Cumi mekar:1 Bolado:1 Crabstik:1 Cuangki:1 Krupuk:1 Markuni:1,10,24500,Lunas
+inv-4041,2026-12-12,19:02,1405,Jasuke:2 Es teler:1 Ceker:3 Kwetiaw:2 Crabstik:1 Baso udang:2,11,37000,Lunas
+inv-4042,2026-12-12,19:02,1406,Jasuke:2 Es teler:1 Sosis besar:3 Ceker:1,7,37000,Lunas
+inv-4043,2026-12-12,19:07,1407,Baso udang:2 Cikuwa:1 Bakso mercon:1 Telur:2 Ceker:2 Ceker mercon:2 Stik salmon:1 Cireng isi:1 Cuangki:1 Markuni:1,14,37000,Lunas
+inv-4044,2026-12-12,19:08,1408,Krupuk:1 Mi kecil:2 Ekor udang:1 Sosis cocktail:1 Jamur enoki:1 Crabstik besar:3 Sosis:1,10,23500,Lunas
+inv-4045,2026-12-12,19:40,341,Fish roll:1 Crabstik:1 Cikuwa:1 Crabstik besar:3 Bakso tahu:2 Jamur kuping:1,9,21500,Lunas
+inv-4046,2026-12-12,19:41,1409,Cikuwa:2 Dumpling ayam:2 Es teh:1 Dimsum:1 Mi kecil:1,7,20000,Lunas
+inv-4047,2026-12-12,19:42,1410,Jamur enoki:1 Cuangki:3 Chocolatos:1 Jamur salju:1 Dumpling ayam:3,9,23500,Lunas
+inv-4048,2026-12-12,19:44,1411,Baso udang:1 Jamur enoki:1 Jamur kuping:3 Mi kecil:1,6,11000,Lunas
+inv-4049,2026-12-12,19:45,1412,Jamur enoki:1 Krupuk:1 Mi besar:3 Pilus:2 Sawi:1 Tempura:1,9,13000,Lunas
+inv-4050,2026-12-12,19:46,21,Mi besar:1 Krupuk:1 Fish roll:1 Sosis cocktail:1 Dumpling ayam:3 Cireng:3,10,21000,Lunas
+inv-4051,2026-12-12,19:54,1413,Es teler:1,1,10000,Lunas
+inv-4052,2026-12-12,20:07,1414,Es teler:1,1,10000,Lunas
+inv-4053,2026-12-12,20:17,1415,Jamur enoki:2 Mi kecil:2 Crabstik besar:1 Krupuk:1,6,10000,Lunas
+inv-4054,2026-12-12,20:21,1416,Jamur enoki:1 Sawi:1 Sosis:1 Mi besar:1 Cuangki:1 Baso besar:2 Pilus:1,8,20000,Lunas
+inv-4055,2026-12-12,21:27,1417,Cumi mekar:2 Jamur enoki:1 Cuangki:2 Cikuwa:2 Bakso mercon:3,10,26000,Lunas
+inv-4056,2026-12-12,21:30,1418,Cireng isi:1 Ekor udang:1 Es jeruk:1 Fish roll:1 Cikuwa:1 Sosis:2 Baso udang:2 Bola lobster:3 Kwetiaw:2,14,38500,Lunas
+inv-4057,2026-12-12,21:37,1419,Jamur enoki:2 Jamur kuping:1 Jamur salju:1 Dimsum:2 Mi besar:2,8,17500,Lunas
+inv-4058,2026-12-12,23:01,1420,Cireng isi:2 Baso udang:1 Bakso sandwich:1 Crabstik besar:3 Bakso mercon:1 Telur:1 Sawi:2 Krupuk:1,12,27500,Lunas
+inv-4059,2026-12-12,23:03,1421,Jamur enoki:1 Bola lobster:1 Baso besar:2 Sosis:3 Pilus:2,9,23000,Lunas
+inv-4060,2026-12-12,,1422,Baso udang:2 Cireng isi:1 Kwetiaw:1 Dumpling ayam:1 Pilus:2,7,13000,Lunas

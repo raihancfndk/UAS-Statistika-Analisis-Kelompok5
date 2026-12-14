@@ -1,0 +1,91 @@
+---
+title: "EFA, SARIMA, dan Exponential Smoothing: Penjualan Seblak Prasmanan Tandes View"
+author: "Kelompok 5 / 1.	Dwi Setyaningsih (253016009) 2. Raihan Cahya Fandika (253016018) 3.	Naomi Gracia Natalia S (253016020) - Statistika Analis (INF-1318)"
+output: html_document
+---
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE, fig.width = 8, fig.height = 4.5)
+source("fungsi.R")
+```
+
+## 1. Data dan preprocessing
+```{r}
+x <- baca_data()
+b <- bersihkan(buat_indikator(x)); ind <- b$data
+knitr::kable(head(ind), digits = 1)
+```
+Jumlah transaksi: `r nrow(x$detail)`. Hari teramati: `r nrow(ind)`. Nilai outlier yang dibatasi: `r b$n_outlier`.
+
+## 2. Analisis faktor
+```{r}
+af <- analisis_faktor(ind)
+knitr::kable(data.frame(Uji = c("KMO", "Bartlett (p-value)"),
+  Nilai = c(sprintf("%.3f", af$kmo$MSA), format.pval(af$bartlett$p.value, digits = 3))))
+knitr::kable(data.frame(Indikator = names(af$kmo$MSAi), MSA = as.numeric(af$kmo$MSAi)), digits = 3)
+plot(af$eigen, type = "b", main = "Scree plot", ylab = "Eigenvalue"); abline(h = 1, lty = 2)
+set.seed(123); invisible(capture.output(fa.parallel(af$Z, fa = "fa")))
+L <- unclass(af$fit$loadings)
+# urutkan: faktor pertama = faktor yang memuat jumlah transaksi
+i <- which.max(abs(L["transaksi", ])); urut <- c(i, setdiff(1:2, i))
+L <- L[, urut]; skor <- af$fit$scores[, urut]
+nama <- c("Volume Aktivitas Penjualan", "Nilai Belanja per Transaksi")
+colnames(L) <- nama
+knitr::kable(data.frame(L, Communality = af$fit$communality, check.names = FALSE), digits = 3)
+```
+
+```{r, results='asis'}
+for (j in 1:2) cat("- **", nama[j], "** dibentuk oleh: ",
+  paste(rownames(L)[abs(L[, j]) >= 0.4], collapse = ", "), ".\n", sep = "")
+```
+
+## 3-4. Deret waktu factor scores
+```{r, results='asis'}
+hasil <- list()
+for (j in 1:2) {
+  s <- buat_deret(ind$Tanggal, skor[, j]); y <- s$y
+  cat("\n\n### ", nama[j], "\n\n", sep = "")
+  plot(s$tanggal, as.numeric(y), type = "l", xlab = "Tanggal", ylab = "Skor", main = nama[j])
+  tr <- lm(as.numeric(y) ~ seq_along(y)); abline(h = 0, lty = 3)
+  lines(s$tanggal, fitted(tr), col = "blue")
+  dek <- decompose(y, type = "additive"); plot(dek)
+  adf <- suppressWarnings(adf.test(y))
+  Acf(y, main = "ACF"); Pacf(y, main = "PACF")
+  p <- summary(tr)$coefficients[2, 4]
+  cat("\n\nTanggal tanpa data (diinterpolasi): ", paste(s$hilang, collapse = ", "), ".  \n", sep = "")
+  cat("Trend linear: ", sprintf("%.4f", coef(tr)[2]), " per hari (p = ", sprintf("%.3f", p), "), ",
+      if (p < 0.05) "signifikan." else "tidak signifikan.", "  \n", sep = "")
+  hari <- format(s$tanggal[1:7], "%u")
+  nm <- c("Senin","Selasa","Rabu","Kamis","Jumat","Sabtu","Minggu")[as.numeric(hari)]
+  cat("Efek musiman tertinggi: ", nm[which.max(dek$figure)], "; terendah: ",
+      nm[which.min(dek$figure)], ".  \n", sep = "")
+  cat("ADF p-value = ", sprintf("%.3f", adf$p.value), ": ",
+      if (adf$p.value < 0.05) "stasioner." else "belum terbukti stasioner.", "\n\n", sep = "")
+  hasil[[j]] <- list(s = s, ev = evaluasi(y))
+}
+```
+
+## 5-6. Pemodelan dan peramalan
+Data uji: 7 hari terakhir. Model terbaik dipilih dari RMSE terkecil di antara SARIMA dan ETS. Seasonal naive hanya pembanding. MAPE tidak stabil karena factor scores berada di sekitar nol, sehingga tidak dipakai untuk memilih model.
+
+```{r, results='asis'}
+for (j in 1:2) {
+  ev <- hasil[[j]]$ev; s <- hasil[[j]]$s
+  cat("\n\n### ", nama[j], "\n\n", sep = "")
+  print(knitr::kable(data.frame(ev$akurasi, LjungBox_p = ev$ljung), digits = 3))
+  best <- names(which.min(ev$akurasi[c("SARIMA","ETS"), "RMSE"]))
+  checkresiduals(ev$fc[[best]], plot = TRUE, test = FALSE)
+  f <- daftar_model[[best]](s$y, 7)                  # latih ulang dengan seluruh data
+  plot(f, main = paste("Ramalan 7 hari:", f$method), xlab = "Minggu ke-")
+  tab <- data.frame(Tanggal = max(s$tanggal) + 1:7, Ramalan = as.numeric(f$mean),
+    Bawah95 = as.numeric(f$lower[, 2]), Atas95 = as.numeric(f$upper[, 2]))
+  print(knitr::kable(tab, digits = 3))
+  cat("\n\nModel terpilih: **", best, "** (", f$method, "). Residual ",
+      if (ev$ljung[best] > 0.05) "tidak menunjukkan autokorelasi." else "masih berautokorelasi.", sep = "")
+  if (ev$akurasi["SNaive","RMSE"] < ev$akurasi[best,"RMSE"])
+    cat(" Catatan: model ini masih kalah dari seasonal naive pada data uji.")
+  cat("\n\n")
+}
+```
+
+## Keterbatasan
+Data hanya sekitar tujuh minggu, sebagian transaksi tidak terbaca OCR, dan EFA serta pembatasan outlier memakai seluruh data (termasuk data uji).
